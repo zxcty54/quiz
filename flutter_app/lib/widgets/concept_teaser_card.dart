@@ -6,205 +6,411 @@ import '../services/concept_widget_service.dart';
 
 /// The two fast-track concept cards on the home tab.
 ///
-/// They are siblings, not one card in two colours: [TrapToTruthTeaserCard]
-/// walks into a trap question before it explains the topic, and
-/// [ConfusionBusterTeaserCard] puts two confusable names side by side. Each
-/// teases one topic a day, picked from the bundled index so the card paints on
-/// a first launch with no network at all. The hidden line behind the tap is the
-/// only part that needs the network, and a failed fetch still leaves both
+/// They are siblings, not one card in two colours, and they do not even tease
+/// the same way. [TrapToTruthTeaserCard] puts an actual trap question on the
+/// card: the student answers it right there on the home feed, usually gets it
+/// wrong, and the payoff line tells them which statement was wearing the wrong
+/// label — the curiosity is spent outside the widget, so opening it is about
+/// the topic and not about finding out what happened.
+/// [ConfusionBusterTeaserCard] keeps the quieter mechanic: one hidden line that
+/// states the difference between two confusable names.
+///
+/// Each card teases one topic a day, picked from the bundled index, so the card
+/// itself paints on a first launch with no network. Only the middle block needs
+/// the fetched file, and a failed fetch leaves the title, the counters and both
 /// buttons working.
 ///
-/// Neither card scores anything. The "N / 206 dekhe" bar is a seen-marker.
-class TrapToTruthTeaserCard extends StatelessWidget {
+/// Neither card scores anything. The "N / 206 dekhe" bar is a seen-marker, and
+/// an answer tapped on the card is forgotten the moment the card scrolls away.
+class TrapToTruthTeaserCard extends StatefulWidget {
   const TrapToTruthTeaserCard({super.key, required this.isDarkMode});
 
   final bool isDarkMode;
 
   @override
+  State<TrapToTruthTeaserCard> createState() => _TrapToTruthTeaserCardState();
+}
+
+class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
+  _TeaserData? _data;
+  TrapToTruth? _payload;
+  bool _loading = true;
+  bool _fetchFailed = false;
+
+  /// The two widgets walk the same 206 topics on different strides, so they
+  /// never tease the same subtopic on the same day.
+  static const int _step = 1;
+  static const int _offset = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _boot();
+  }
+
+  Future<void> _boot() async {
+    final data = await _loadTeaserData(ConceptWidgetKind.trapToTruth);
+    if (!mounted) return;
+    setState(() {
+      _data = data;
+      _loading = false;
+    });
+
+    final pick = _todaysPick(data.index, _step, _offset);
+    if (pick == null) return;
+    final payload = await ConceptWidgetService.fetchTrapToTruth(pick);
+    if (!mounted) return;
+    setState(() {
+      _payload = payload;
+      _fetchFailed = payload == null;
+    });
+  }
+
+  Future<void> _retryFetch(ConceptSubtopic pick) async {
+    setState(() => _fetchFailed = false);
+    final payload = await ConceptWidgetService.fetchTrapToTruth(pick);
+    if (!mounted) return;
+    setState(() {
+      _payload = payload;
+      _fetchFailed = payload == null;
+    });
+  }
+
+  Future<void> _refreshSeen() async {
+    final seen = await ConceptWidgetService.seenIds(ConceptWidgetKind.trapToTruth);
+    if (!mounted) return;
+    final current = _data;
+    if (current == null) return;
+    setState(() {
+      _data = _TeaserData(
+        index: current.index,
+        language: current.language,
+        seen: seen,
+      );
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
-    return _ConceptTeaserCard(
-      kind: ConceptWidgetKind.trapToTruth,
-      isDarkMode: isDarkMode,
-      pickStep: 1,
-      pickOffset: 0,
+    final data = _data;
+    if (_loading || data == null) return const SizedBox.shrink();
+    final pick = _todaysPick(data.index, _step, _offset);
+    if (pick == null) return const SizedBox.shrink();
+
+    final payload = _payload;
+    final questions = payload?.trapQuestions ?? const <ConceptMcq>[];
+    final theory = payload?.truthTheory;
+
+    Widget middle;
+    if (questions.isNotEmpty) {
+      middle = _TrapQuestionBlock(
+        question: questions.first,
+        remaining: questions.length - 1,
+        language: data.language,
+        truthLine: theory == null ? null : _firstSentence(theory.hook),
+      );
+    } else if (_fetchFailed) {
+      middle = _OfflineBlock(
+        text: 'Trap sawaal download nahi hua. Topic kholiye — wahan retry milega.',
+        onRetry: () => _retryFetch(pick),
+      );
+    } else {
+      middle = const _WaitingBlock(lines: 4);
+    }
+
+    return _TeaserChrome(
+      accent: ConceptHubScreen.accentFor(ConceptWidgetKind.trapToTruth),
+      isDarkMode: widget.isDarkMode,
       eyebrow: '🪤  TRAP TO TRUTH',
+      chip: _subjectOf(data.index, pick),
+      title: pick.title(data.language),
       structureLine: '2 trap  •  topic clear  •  8 rapid  •  5 min',
-      hiddenTag: 'PEHLE TRAP, PHIR SACH',
-      hiddenHint: 'Andar ek aisa sawaal hai jisme do mein se ek statement galat '
-          'lebel lekar baitha hai.',
-      revealTag: 'ASLI BAAT',
-      revealAction: 'Sach dekhein',
+      middle: middle,
+      seenCount: data.seen.length,
+      total: data.index.subtopicCount,
+      seenToday: data.seen.contains(pick.id),
       primaryLabel: 'Topic clear karein',
-      revealLoader: (subtopic) async {
-        final data = await ConceptWidgetService.fetchTrapToTruth(subtopic);
-        return data == null ? null : data.truthTheory.hook;
+      onPrimary: () async {
+        ConceptHubScreen.openSubtopic(
+          context,
+          ConceptWidgetKind.trapToTruth,
+          pick,
+        );
+        await _refreshSeen();
+      },
+      onBrowse: () async {
+        ConceptHubScreen.open(context, ConceptWidgetKind.trapToTruth);
+        await _refreshSeen();
       },
     );
   }
 }
 
 /// See [TrapToTruthTeaserCard] for how the pair behaves.
-class ConfusionBusterTeaserCard extends StatelessWidget {
+class ConfusionBusterTeaserCard extends StatefulWidget {
   const ConfusionBusterTeaserCard({super.key, required this.isDarkMode});
 
   final bool isDarkMode;
 
   @override
+  State<ConfusionBusterTeaserCard> createState() =>
+      _ConfusionBusterTeaserCardState();
+}
+
+class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
+  _TeaserData? _data;
+  bool _loading = true;
+
+  bool _revealed = false;
+  bool _fetching = false;
+  bool _fetchFailed = false;
+  String? _revealLine;
+
+  static const int _step = 5;
+  static const int _offset = 3;
+
+  @override
+  void initState() {
+    super.initState();
+    _boot();
+  }
+
+  Future<void> _boot() async {
+    final data = await _loadTeaserData(ConceptWidgetKind.confusionBuster);
+    if (!mounted) return;
+    setState(() {
+      _data = data;
+      _loading = false;
+    });
+  }
+
+  Future<void> _reveal(ConceptSubtopic pick) async {
+    if (_revealed || _fetching) return;
+    setState(() => _fetching = true);
+    final data = await ConceptWidgetService.fetchConfusionBuster(pick);
+    final line = data == null ? null : _firstSentence(data.quickAnchor);
+    if (!mounted) return;
+    setState(() {
+      _fetching = false;
+      _revealed = true;
+      _revealLine = line;
+      _fetchFailed = line == null || line.isEmpty;
+    });
+  }
+
+  Future<void> _refreshSeen() async {
+    final seen =
+        await ConceptWidgetService.seenIds(ConceptWidgetKind.confusionBuster);
+    if (!mounted) return;
+    final current = _data;
+    if (current == null) return;
+    setState(() {
+      _data = _TeaserData(
+        index: current.index,
+        language: current.language,
+        seen: seen,
+      );
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
-    return _ConceptTeaserCard(
-      kind: ConceptWidgetKind.confusionBuster,
-      isDarkMode: isDarkMode,
-      // A different stride through the same 206 topics, so the two cards on one
-      // home screen never tease the same subtopic.
-      pickStep: 5,
-      pickOffset: 3,
+    final data = _data;
+    if (_loading || data == null) return const SizedBox.shrink();
+    final pick = _todaysPick(data.index, _step, _offset);
+    if (pick == null) return const SizedBox.shrink();
+
+    return _TeaserChrome(
+      accent: ConceptHubScreen.accentFor(ConceptWidgetKind.confusionBuster),
+      isDarkMode: widget.isDarkMode,
       eyebrow: '⚖️  CONFUSION BUSTER',
+      chip: _subjectOf(data.index, pick),
+      title: pick.title(data.language),
       structureLine: 'X vs Y  •  table  •  exceptions  •  10 drill  •  5 min',
-      hiddenTag: 'DO NAAM, EK FARK',
-      hiddenHint: 'Do concepts jo exam mein ek jaise lagte hain. Ek line mein '
-          'fark chhupa hai.',
-      revealTag: 'EK LINE MEIN FARAK',
-      revealAction: 'Farak dekhein',
+      middle: _revealed
+          ? _LineBlock(
+              tag: _fetchFailed ? 'ABHI NAHI MILA' : 'EK LINE MEIN FARAK',
+              body: _fetchFailed
+                  ? 'Line download nahi hui. Topic kholiye — wahan retry milega.'
+                  : _revealLine!,
+            )
+          : _HiddenLineBlock(
+              tag: 'DO NAAM, EK FARK',
+              hint: 'Do concepts jo exam mein ek jaise lagte hain. Ek line mein '
+                  'fark chhupa hai.',
+              action: _fetching ? 'La rahe hain…' : 'Farak dekhein',
+              busy: _fetching,
+              onTap: () => _reveal(pick),
+            ),
+      seenCount: data.seen.length,
+      total: data.index.subtopicCount,
+      seenToday: data.seen.contains(pick.id),
       primaryLabel: 'Farak padhein',
-      revealLoader: (subtopic) async {
-        final data = await ConceptWidgetService.fetchConfusionBuster(subtopic);
-        return data == null ? null : data.quickAnchor;
+      onPrimary: () async {
+        ConceptHubScreen.openSubtopic(
+          context,
+          ConceptWidgetKind.confusionBuster,
+          pick,
+        );
+        await _refreshSeen();
+      },
+      onBrowse: () async {
+        ConceptHubScreen.open(context, ConceptWidgetKind.confusionBuster);
+        await _refreshSeen();
       },
     );
   }
 }
 
-class _ConceptTeaserCard extends StatefulWidget {
-  const _ConceptTeaserCard({
-    required this.kind,
-    required this.isDarkMode,
-    required this.pickStep,
-    required this.pickOffset,
-    required this.eyebrow,
-    required this.structureLine,
-    required this.hiddenTag,
-    required this.hiddenHint,
-    required this.revealTag,
-    required this.revealAction,
-    required this.primaryLabel,
-    required this.revealLoader,
+// ══════════════════════════════════════════════════════════════
+// shared
+// ══════════════════════════════════════════════════════════════
+
+class _TeaserData {
+  const _TeaserData({
+    required this.index,
+    required this.language,
+    required this.seen,
   });
 
-  final ConceptWidgetKind kind;
-  final bool isDarkMode;
-
-  /// Today's pick walks the index in steps of [pickStep] from [pickOffset], so
-  /// the two widgets show different topics on the same day.
-  final int pickStep;
-  final int pickOffset;
-
-  final String eyebrow;
-  final String structureLine;
-  final String hiddenTag;
-  final String hiddenHint;
-  final String revealTag;
-  final String revealAction;
-  final String primaryLabel;
-
-  /// Pulls the one line the card hides. Returns null when it could not be
-  /// fetched, which the card survives.
-  final Future<String?> Function(ConceptSubtopic subtopic) revealLoader;
-
-  @override
-  State<_ConceptTeaserCard> createState() => _ConceptTeaserCardState();
+  final ConceptIndex index;
+  final ConceptLanguage language;
+  final Set<String> seen;
 }
 
-class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
-  ConceptIndex _index = ConceptIndex.empty(ConceptWidgetKind.confusionBuster);
-  ConceptLanguage _language = ConceptLanguage.en;
-  Set<String> _seen = <String>{};
-  bool _loading = true;
+Future<_TeaserData> _loadTeaserData(ConceptWidgetKind kind) async {
+  final index = await ConceptWidgetService.loadIndex(kind);
+  final language = await ConceptWidgetService.language();
+  final seen = await ConceptWidgetService.seenIds(kind);
+  return _TeaserData(index: index, language: language, seen: seen);
+}
 
-  bool _revealed = false;
-  bool _fetching = false;
-  String? _revealLine;
-  bool _fetchFailed = false;
+/// Stable for the whole day, different tomorrow.
+ConceptSubtopic? _todaysPick(ConceptIndex index, int step, int offset) {
+  final all = index.allSubtopics;
+  if (all.isEmpty) return null;
+  final now = DateTime.now();
+  final epochDay = DateTime.utc(now.year, now.month, now.day)
+      .difference(DateTime.utc(2024))
+      .inDays;
+  return all[_mod(epochDay * step + offset, all.length)];
+}
 
-  Color get _accent => ConceptHubScreen.accentFor(widget.kind);
+int _mod(int value, int span) => ((value % span) + span) % span;
 
-  @override
-  void initState() {
-    super.initState();
-    _load();
+String _subjectOf(ConceptIndex index, ConceptSubtopic pick) {
+  final location = index.locationOf(pick.id);
+  final title = location?.subject.title(ConceptLanguage.en) ?? '';
+  return title.toUpperCase();
+}
+
+final RegExp _wrongWord =
+    RegExp(r'\b(wrong|incorrect|false)\b', caseSensitive: false);
+
+/// Splits on a sentence end that is followed by a space, so "R.H. Whittaker"
+/// and "(…pouch rakhta hai!)" survive as one piece.
+List<String> _sentences(String text) {
+  final out = <String>[];
+  final buffer = StringBuffer();
+  for (int i = 0; i < text.length; i++) {
+    final char = text[i];
+    buffer.write(char);
+    final ends = char == '.' || char == '।' || char == '!' || char == '?';
+    final followedBySpace =
+        i + 1 < text.length && (text[i + 1] == ' ' || text[i + 1] == '\n');
+    final isLast = i == text.length - 1;
+    if (ends && (followedBySpace || isLast)) {
+      final piece = buffer.toString().trim();
+      if (piece.isNotEmpty) out.add(piece);
+      buffer.clear();
+    }
   }
+  final tail = buffer.toString().trim();
+  if (tail.isNotEmpty) out.add(tail);
+  return out;
+}
 
-  Future<void> _load() async {
-    final index = await ConceptWidgetService.loadIndex(widget.kind);
-    final language = await ConceptWidgetService.language();
-    final seen = await ConceptWidgetService.seenIds(widget.kind);
-    if (!mounted) return;
-    setState(() {
-      _index = index;
-      _language = language;
-      _seen = seen;
-      _loading = false;
-    });
+String _cap(String text, int limit) => text.length > limit
+    ? '${text.substring(0, limit - 1).trim()}…'
+    : text;
+
+/// The generated statement traps open with "Consider the following statements
+/// about <topic>:", and the Hindi twin ends with "…पर विचार कीजिए:". The card
+/// title already names the topic, so that one line goes — but only on an exact
+/// match, which leaves the 280 hand-written single-line traps untouched.
+String _stripPreamble(String stem) {
+  final cut = stem.indexOf('\n');
+  if (cut <= 0) return stem;
+  final first = stem.substring(0, cut).trim();
+  if (!first.endsWith(':')) return stem;
+  final matches =
+      first.startsWith('Consider the following statements about ') ||
+          first.endsWith('निम्नलिखित कथनों पर विचार कीजिए:');
+  return matches ? stem.substring(cut + 1).trim() : stem;
+}
+
+/// The one line the Confusion Buster card hides: the first sentence of the
+/// anchor.
+String? _firstSentence(String text) {
+  final parts = _sentences(text.trim());
+  if (parts.isEmpty) return null;
+  return _cap(parts.first, 210);
+}
+
+/// The line that actually pays off after a trap is answered.
+///
+/// A generated trap explanation runs "Statement 1 correctly defines X.
+/// Statement 2 is wrong: that line defines Y. X is defined as: …" — the first
+/// sentence is the least interesting of the three, so the one that names the
+/// mistake wins. Hand-written explanations are usually a single punchy
+/// sentence, which is returned whole.
+String _payoffLine(String text) {
+  final parts = _sentences(text.trim());
+  if (parts.isEmpty) return '';
+  if (parts.length == 1) return _cap(parts.first, 230);
+  for (final part in parts) {
+    if (_wrongWord.hasMatch(part)) return _cap(part, 230);
   }
+  return _cap(parts.take(2).join(' '), 230);
+}
 
-  /// Stable for the whole day, different tomorrow.
-  ConceptSubtopic? get _todaysPick {
-    final all = _index.allSubtopics;
-    if (all.isEmpty) return null;
-    final now = DateTime.now();
-    final epochDay = DateTime.utc(now.year, now.month, now.day)
-        .difference(DateTime.utc(2024))
-        .inDays;
-    final index = _mod(epochDay * widget.pickStep + widget.pickOffset, all.length);
-    return all[index];
-  }
+/// The card shell both teasers share: gradient, eyebrow, today's title, the
+/// structure line, whatever the widget puts in the middle, the seen counter and
+/// the two buttons.
+class _TeaserChrome extends StatelessWidget {
+  const _TeaserChrome({
+    required this.accent,
+    required this.isDarkMode,
+    required this.eyebrow,
+    required this.chip,
+    required this.title,
+    required this.structureLine,
+    required this.middle,
+    required this.seenCount,
+    required this.total,
+    required this.seenToday,
+    required this.primaryLabel,
+    required this.onPrimary,
+    required this.onBrowse,
+  });
 
-  static int _mod(int value, int span) => ((value % span) + span) % span;
-
-  Future<void> _reveal(ConceptSubtopic pick) async {
-    if (_revealed || _fetching) return;
-    setState(() => _fetching = true);
-    final line = await widget.revealLoader(pick);
-    if (!mounted) return;
-    setState(() {
-      _fetching = false;
-      _revealed = true;
-      _revealLine = _firstSentence(line ?? '');
-      _fetchFailed = _revealLine == null || _revealLine!.isEmpty;
-    });
-  }
-
-  /// The teaser shows one sentence, not the whole paragraph.
-  static String? _firstSentence(String text) {
-    final trimmed = text.trim();
-    if (trimmed.isEmpty) return null;
-    final cut = trimmed.indexOf('. ');
-    final sentence = (cut > 40 ? trimmed.substring(0, cut + 1) : trimmed).trim();
-    return sentence.length > 210 ? '${sentence.substring(0, 207).trim()}…' : sentence;
-  }
-
-  Future<void> _openTopic(ConceptSubtopic pick) async {
-    ConceptHubScreen.openSubtopic(context, widget.kind, pick);
-    // The topic screen writes the seen-marker on open; re-read it when the
-    // student comes back so the bar on this card moves.
-    final seen = await ConceptWidgetService.seenIds(widget.kind);
-    if (!mounted) return;
-    setState(() => _seen = seen);
-  }
+  final Color accent;
+  final bool isDarkMode;
+  final String eyebrow;
+  final String chip;
+  final String title;
+  final String structureLine;
+  final Widget middle;
+  final int seenCount;
+  final int total;
+  final bool seenToday;
+  final String primaryLabel;
+  final Future<void> Function() onPrimary;
+  final Future<void> Function() onBrowse;
 
   @override
   Widget build(BuildContext context) {
-    if (_loading) return const SizedBox.shrink();
-    final pick = _todaysPick;
-    if (pick == null) return const SizedBox.shrink();
-
-    final accent = _accent;
     final deep = Color.alphaBlend(Colors.black.withValues(alpha: 0.42), accent);
-    final location = _index.locationOf(pick.id);
-    final subjectTitle = location?.subject.title(_language) ?? '';
-    final total = _index.subtopicCount;
-    final seenCount = _seen.length;
-    final progress = total == 0 ? 0.0 : seenCount / total;
-
     return Container(
       width: double.infinity,
       decoration: BoxDecoration(
@@ -216,7 +422,7 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
         ),
         boxShadow: <BoxShadow>[
           BoxShadow(
-            color: deep.withValues(alpha: widget.isDarkMode ? 0.42 : 0.26),
+            color: deep.withValues(alpha: isDarkMode ? 0.42 : 0.26),
             blurRadius: 16,
             offset: const Offset(0, 6),
           ),
@@ -233,7 +439,7 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
               Row(
                 children: <Widget>[
                   Text(
-                    widget.eyebrow,
+                    eyebrow,
                     style: TextStyle(
                       fontSize: 9.5,
                       fontWeight: FontWeight.w900,
@@ -242,7 +448,7 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
                     ),
                   ),
                   const Spacer(),
-                  if (subjectTitle.isNotEmpty)
+                  if (chip.isNotEmpty)
                     Container(
                       padding: const EdgeInsets.symmetric(
                         horizontal: 8,
@@ -253,7 +459,7 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
                         borderRadius: BorderRadius.circular(8),
                       ),
                       child: Text(
-                        subjectTitle.toUpperCase(),
+                        chip,
                         style: TextStyle(
                           fontSize: 8.5,
                           fontWeight: FontWeight.w800,
@@ -265,7 +471,7 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
               ),
               const SizedBox(height: 9),
               Text(
-                pick.title(_language),
+                title,
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(
@@ -278,7 +484,7 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
               ),
               const SizedBox(height: 6),
               Text(
-                widget.structureLine,
+                structureLine,
                 style: TextStyle(
                   fontSize: 10,
                   fontWeight: FontWeight.w700,
@@ -291,29 +497,17 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
                 duration: const Duration(milliseconds: 240),
                 curve: Curves.easeOutCubic,
                 alignment: Alignment.topCenter,
-                child: _revealed ? _revealBlock() : _hiddenBlock(pick),
+                child: middle,
               ),
-              _progressRow(pick, total, seenCount, progress),
+              _progressRow(seenCount, total, seenToday),
               const SizedBox(height: 11),
               Row(
                 children: <Widget>[
                   Expanded(
-                    child: _primaryButton(
-                      label: widget.primaryLabel,
-                      onTap: () => _openTopic(pick),
-                    ),
+                    child: _primaryButton(primaryLabel, onPrimary),
                   ),
                   const SizedBox(width: 8),
-                  _ghostButton(
-                    label: 'Sab $total topics',
-                    onTap: () async {
-                      ConceptHubScreen.open(context, widget.kind);
-                      final seen =
-                          await ConceptWidgetService.seenIds(widget.kind);
-                      if (!mounted) return;
-                      setState(() => _seen = seen);
-                    },
-                  ),
+                  _ghostButton('Sab $total topics', onBrowse),
                 ],
               ),
             ],
@@ -322,30 +516,172 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
       ),
     );
   }
+}
 
-  Widget _hiddenBlock(ConceptSubtopic pick) {
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 9),
-      decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.15),
-        borderRadius: BorderRadius.circular(13),
+Widget _progressRow(int seenCount, int total, bool seenToday) {
+  final progress = total == 0 ? 0.0 : seenCount / total;
+  return Padding(
+    padding: const EdgeInsets.only(top: 12),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        Row(
+          children: <Widget>[
+            Text(
+              '$seenCount / $total dekhe',
+              style: TextStyle(
+                fontSize: 9.5,
+                fontWeight: FontWeight.w900,
+                letterSpacing: 0.7,
+                color: Colors.white.withValues(alpha: 0.95),
+              ),
+            ),
+            const Spacer(),
+            if (seenToday)
+              Text(
+                'Yeh padh chuke ✓',
+                style: TextStyle(
+                  fontSize: 9.5,
+                  fontWeight: FontWeight.w800,
+                  color: Colors.white.withValues(alpha: 0.9),
+                ),
+              ),
+          ],
+        ),
+        const SizedBox(height: 5),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(4),
+          child: LinearProgressIndicator(
+            value: progress,
+            minHeight: 4,
+            backgroundColor: Colors.white.withValues(alpha: 0.22),
+            valueColor: AlwaysStoppedAnimation<Color>(
+              Colors.white.withValues(alpha: 0.95),
+            ),
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+Widget _primaryButton(String label, Future<void> Function() onTap) {
+  return Material(
+    color: Colors.white,
+    borderRadius: BorderRadius.circular(12),
+    child: InkWell(
+      borderRadius: BorderRadius.circular(12),
+      onTap: onTap,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 10),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: <Widget>[
+            Flexible(
+              child: Text(
+                label,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w900,
+                  color: Color(0xFF0F172A),
+                ),
+              ),
+            ),
+            const SizedBox(width: 5),
+            const Text(
+              '→',
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w900,
+                color: Color(0xFF0F172A),
+              ),
+            ),
+          ],
+        ),
       ),
+    ),
+  );
+}
+
+Widget _ghostButton(String label, Future<void> Function() onTap) {
+  return Material(
+    color: Colors.white.withValues(alpha: 0.16),
+    borderRadius: BorderRadius.circular(12),
+    child: InkWell(
+      borderRadius: BorderRadius.circular(12),
+      onTap: onTap,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
+        child: Text(
+          label,
+          style: TextStyle(
+            fontSize: 11,
+            fontWeight: FontWeight.w800,
+            color: Colors.white.withValues(alpha: 0.95),
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+/// A tag plus one line, on the card's own translucent panel.
+class _LineBlock extends StatelessWidget {
+  const _LineBlock({required this.tag, required this.body});
+
+  final String tag;
+  final String body;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          Text(
-            widget.hiddenTag,
-            style: TextStyle(
-              fontSize: 8.5,
-              fontWeight: FontWeight.w900,
-              letterSpacing: 0.7,
-              color: Colors.white.withValues(alpha: 0.8),
-            ),
-          ),
+          _tag(tag),
           const SizedBox(height: 4),
           Text(
-            widget.hiddenHint,
+            body,
+            style: TextStyle(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w700,
+              height: 1.45,
+              color: Colors.white.withValues(alpha: 0.98),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _HiddenLineBlock extends StatelessWidget {
+  const _HiddenLineBlock({
+    required this.tag,
+    required this.hint,
+    required this.action,
+    required this.busy,
+    required this.onTap,
+  });
+
+  final String tag;
+  final String hint;
+  final String action;
+  final bool busy;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          _tag(tag),
+          const SizedBox(height: 4),
+          Text(
+            hint,
             style: TextStyle(
               fontSize: 11.5,
               fontWeight: FontWeight.w700,
@@ -355,11 +691,11 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
           ),
           const SizedBox(height: 8),
           GestureDetector(
-            onTap: _fetching ? null : () => _reveal(pick),
+            onTap: busy ? null : onTap,
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: <Widget>[
-                if (_fetching)
+                if (busy)
                   const SizedBox(
                     width: 11,
                     height: 11,
@@ -369,10 +705,11 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
                     ),
                   )
                 else
-                  const Icon(Icons.visibility_rounded, size: 13, color: Colors.white),
+                  const Icon(Icons.visibility_rounded,
+                      size: 13, color: Colors.white),
                 const SizedBox(width: 6),
                 Text(
-                  _fetching ? 'La rahe hain…' : widget.revealAction,
+                  action,
                   style: TextStyle(
                     fontSize: 10.5,
                     fontWeight: FontWeight.w900,
@@ -389,150 +726,352 @@ class _ConceptTeaserCardState extends State<_ConceptTeaserCard> {
       ),
     );
   }
+}
 
-  Widget _revealBlock() {
-    final line = _revealLine;
-    return Container(
-      width: double.infinity,
-      padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 9),
-      decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.2),
-        borderRadius: BorderRadius.circular(13),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Text(
-            _fetchFailed ? 'ABHI NAHI MILA' : widget.revealTag,
-            style: TextStyle(
-              fontSize: 8.5,
-              fontWeight: FontWeight.w900,
-              letterSpacing: 0.7,
-              color: Colors.white.withValues(alpha: 0.85),
-            ),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            _fetchFailed
-                ? 'Line download nahi hui. Topic kholiye — wahan retry milega.'
-                : line!,
-            style: TextStyle(
-              fontSize: 11.5,
-              fontWeight: FontWeight.w700,
-              height: 1.45,
-              color: Colors.white.withValues(alpha: 0.98),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
+/// Shown while today's file is on its way. Fixed height so the card does not
+/// jump twice.
+class _WaitingBlock extends StatelessWidget {
+  const _WaitingBlock({required this.lines});
 
-  Widget _progressRow(ConceptSubtopic pick, int total, int seenCount, double progress) {
-    return Padding(
-      padding: const EdgeInsets.only(top: 12),
+  final int lines;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
           Row(
             children: <Widget>[
-              Text(
-                '$seenCount / $total dekhe',
-                style: TextStyle(
-                  fontSize: 9.5,
-                  fontWeight: FontWeight.w900,
-                  letterSpacing: 0.7,
-                  color: Colors.white.withValues(alpha: 0.95),
+              const SizedBox(
+                width: 10,
+                height: 10,
+                child: CircularProgressIndicator(
+                  strokeWidth: 1.5,
+                  valueColor: AlwaysStoppedAnimation<Color>(Colors.white),
                 ),
               ),
-              const Spacer(),
-              if (_seen.contains(pick.id))
-                Text(
-                  'Yeh padh chuke ✓',
-                  style: TextStyle(
-                    fontSize: 9.5,
-                    fontWeight: FontWeight.w800,
-                    color: Colors.white.withValues(alpha: 0.9),
-                  ),
-                ),
+              const SizedBox(width: 7),
+              _tag('TRAP LAAYA JA RAHA HAI'),
             ],
           ),
-          const SizedBox(height: 5),
-          ClipRRect(
-            borderRadius: BorderRadius.circular(4),
-            child: LinearProgressIndicator(
-              value: progress,
-              minHeight: 4,
-              backgroundColor: Colors.white.withValues(alpha: 0.22),
-              valueColor: AlwaysStoppedAnimation<Color>(
-                Colors.white.withValues(alpha: 0.95),
+          const SizedBox(height: 8),
+          for (int i = 0; i < lines; i++)
+            Container(
+              height: 8,
+              margin: const EdgeInsets.only(bottom: 6),
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: i == lines - 1 ? 0.14 : 0.2),
+                borderRadius: BorderRadius.circular(4),
               ),
+              width: i == lines - 1 ? 140 : double.infinity,
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _OfflineBlock extends StatelessWidget {
+  const _OfflineBlock({required this.text, required this.onRetry});
+
+  final String text;
+  final VoidCallback onRetry;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          _tag('ABHI NAHI MILA'),
+          const SizedBox(height: 4),
+          Text(
+            text,
+            style: TextStyle(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w700,
+              height: 1.45,
+              color: Colors.white.withValues(alpha: 0.95),
+            ),
+          ),
+          const SizedBox(height: 8),
+          GestureDetector(
+            onTap: onRetry,
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                const Icon(Icons.refresh_rounded, size: 13, color: Colors.white),
+                const SizedBox(width: 6),
+                Text(
+                  'Phir koshish karein',
+                  style: TextStyle(
+                    fontSize: 10.5,
+                    fontWeight: FontWeight.w900,
+                    color: Colors.white.withValues(alpha: 0.95),
+                    decoration: TextDecoration.underline,
+                    decorationColor: Colors.white.withValues(alpha: 0.6),
+                  ),
+                ),
+              ],
             ),
           ),
         ],
       ),
     );
   }
+}
 
-  Widget _primaryButton({required String label, required VoidCallback onTap}) {
-    return Material(
-      color: Colors.white,
-      borderRadius: BorderRadius.circular(12),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 10),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.center,
+/// Today's trap question, answerable right on the home card.
+///
+/// Generated traps arrive as "Consider the following statements… 1. … 2. …"
+/// where one statement is a real definition wearing the wrong label; the
+/// hand-written ones are a single question with four concept names. One
+/// renderer covers both because it simply prints the stem, keeps its line
+/// breaks and lays the four options underneath.
+class _TrapQuestionBlock extends StatefulWidget {
+  const _TrapQuestionBlock({
+    required this.question,
+    required this.remaining,
+    required this.language,
+    required this.truthLine,
+  });
+
+  final ConceptMcq question;
+
+  /// How many further traps wait inside the topic, for the nudge line.
+  final int remaining;
+
+  final ConceptLanguage language;
+
+  /// One line of the topic itself, shown only after a wrong tap: the student
+  /// who got it right needs no extra pull, and the card stays short.
+  final String? truthLine;
+
+  @override
+  State<_TrapQuestionBlock> createState() => _TrapQuestionBlockState();
+}
+
+class _TrapQuestionBlockState extends State<_TrapQuestionBlock> {
+  int? _picked;
+
+  bool get _answered => _picked != null;
+
+  bool get _isRight => _picked == widget.question.answer;
+
+  @override
+  void didUpdateWidget(covariant _TrapQuestionBlock oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.question.pId != widget.question.pId) {
+      setState(() => _picked = null);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final stem = _stripPreamble(widget.question.question(widget.language));
+    final options = widget.question.options(widget.language);
+    final statementTrap = stem.contains('\n');
+
+    return _panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Row(
             children: <Widget>[
-              Flexible(
-                child: Text(
-                  label,
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    fontSize: 11.5,
-                    fontWeight: FontWeight.w900,
-                    color: Color(0xFF0F172A),
-                  ),
-                ),
-              ),
+              const Icon(Icons.bolt_rounded, size: 13, color: Colors.white),
               const SizedBox(width: 5),
-              const Text(
-                '→',
-                style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w900,
-                  color: Color(0xFF0F172A),
-                ),
-              ),
+              _tag(statementTrap
+                  ? 'TRAP · EK STATEMENT GALAT LABEL KE SAATH'
+                  : 'TRAP SAWAAL'),
+              const Spacer(),
+              if (!_answered)
+                _tag('TAP KARKE JAWAB DO'),
             ],
           ),
+          const SizedBox(height: 7),
+          Text(
+            stem,
+            style: TextStyle(
+              fontSize: 11.8,
+              fontWeight: FontWeight.w700,
+              height: 1.5,
+              color: Colors.white.withValues(alpha: 0.98),
+            ),
+          ),
+          const SizedBox(height: 9),
+          for (int i = 0; i < options.length; i++) ...<Widget>[
+            _option(i, options[i]),
+            if (i != options.length - 1) const SizedBox(height: 6),
+          ],
+          if (_answered) ...<Widget>[
+            const SizedBox(height: 9),
+            _verdict(),
+          ],
+        ],
+      ),
+    );
+  }
+
+  Widget _option(int index, String label) {
+    final isAnswer = index == widget.question.answer;
+    final isPicked = index == _picked;
+
+    Color background = Colors.white.withValues(alpha: 0.14);
+    Color text = Colors.white.withValues(alpha: 0.97);
+    IconData? mark;
+
+    if (_answered) {
+      if (isAnswer) {
+        background = Colors.white;
+        text = const Color(0xFF7C2D12);
+        mark = Icons.check_circle_rounded;
+      } else if (isPicked) {
+        background = Colors.white.withValues(alpha: 0.32);
+        mark = Icons.cancel_rounded;
+      } else {
+        background = Colors.white.withValues(alpha: 0.08);
+        text = Colors.white.withValues(alpha: 0.55);
+      }
+    }
+
+    return GestureDetector(
+      onTap: _answered ? null : () => setState(() => _picked = index),
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 9),
+        decoration: BoxDecoration(
+          color: background,
+          borderRadius: BorderRadius.circular(11),
+          border: Border.all(
+            color: Colors.white.withValues(alpha: _answered && !isAnswer && !isPicked ? 0.10 : 0.28),
+          ),
+        ),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            Text(
+              String.fromCharCode(65 + index),
+              style: TextStyle(
+                fontSize: 10.5,
+                fontWeight: FontWeight.w900,
+                color: text.withValues(alpha: 0.75),
+              ),
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Text(
+                label,
+                style: TextStyle(
+                  fontSize: 11.5,
+                  height: 1.35,
+                  fontWeight: isAnswer && _answered ? FontWeight.w900 : FontWeight.w700,
+                  color: text,
+                ),
+              ),
+            ),
+            if (mark != null) ...<Widget>[
+              const SizedBox(width: 6),
+              Icon(
+                mark,
+                size: 14,
+                color: isAnswer ? const Color(0xFF15803D) : Colors.white,
+              ),
+            ],
+          ],
         ),
       ),
     );
   }
 
-  Widget _ghostButton({required String label, required VoidCallback onTap}) {
-    return Material(
-      color: Colors.white.withValues(alpha: 0.16),
-      borderRadius: BorderRadius.circular(12),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
-          child: Text(
-            label,
-            style: TextStyle(
-              fontSize: 11,
-              fontWeight: FontWeight.w800,
-              color: Colors.white.withValues(alpha: 0.95),
-            ),
+  Widget _verdict() {
+    final explanation = _payoffLine(widget.question.explanation);
+    final truth = widget.truthLine ?? '';
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 9),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.22),
+        borderRadius: BorderRadius.circular(11),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.34)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Row(
+            children: <Widget>[
+              Icon(
+                _isRight ? Icons.verified_rounded : Icons.lightbulb_rounded,
+                size: 13,
+                color: Colors.white,
+              ),
+              const SizedBox(width: 5),
+              _tag(_isRight ? 'PAKAD LIYA' : 'YAHAN PHASNA HAI'),
+            ],
           ),
-        ),
+          if (explanation.isNotEmpty) ...<Widget>[
+            const SizedBox(height: 5),
+            Text(
+              explanation,
+              style: TextStyle(
+                fontSize: 11.3,
+                fontWeight: FontWeight.w700,
+                height: 1.46,
+                color: Colors.white.withValues(alpha: 0.98),
+              ),
+            ),
+          ],
+          if (truth.isNotEmpty && !_isRight) ...<Widget>[
+            const SizedBox(height: 7),
+            Text(
+              truth,
+              style: TextStyle(
+                fontSize: 10.8,
+                fontWeight: FontWeight.w600,
+                height: 1.44,
+                fontStyle: FontStyle.italic,
+                color: Colors.white.withValues(alpha: 0.88),
+              ),
+            ),
+          ],
+          if (widget.remaining > 0) ...<Widget>[
+            const SizedBox(height: 7),
+            Text(
+              'Doosra trap topic ke andar hai →',
+              style: TextStyle(
+                fontSize: 10,
+                fontWeight: FontWeight.w900,
+                letterSpacing: 0.3,
+                color: Colors.white.withValues(alpha: 0.9),
+              ),
+            ),
+          ],
+        ],
       ),
     );
   }
+}
+
+Widget _tag(String text) {
+  return Text(
+    text,
+    style: TextStyle(
+      fontSize: 8.5,
+      fontWeight: FontWeight.w900,
+      letterSpacing: 0.7,
+      color: Colors.white.withValues(alpha: 0.85),
+    ),
+  );
+}
+
+Widget _panel({required Widget child}) {
+  return Container(
+    width: double.infinity,
+    padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 10),
+    decoration: BoxDecoration(
+      color: Colors.white.withValues(alpha: 0.15),
+      borderRadius: BorderRadius.circular(13),
+    ),
+    child: child,
+  );
 }
