@@ -48,6 +48,9 @@ https://github.com/zxcty54/quiz/blob/arena/203fc61a-quiz/main_patch_launch/splas
 
 Us page par **Copy raw file** button dabao (ya Raw → `Ctrl+A` → `Ctrl+C`).
 
+Dikhega kaisa: `main_patch_launch/splash_preview.png` (light splash par deep
+blue-violet tile + MT monogram).
+
 **b) main par paste karo** — ye link seedha editor kholta hai:
 
 https://github.com/zxcty54/quiz/edit/main/flutter_app/lib/screens/splash_screen.dart
