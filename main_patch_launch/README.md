@@ -11,6 +11,14 @@ Problem sirf itni hai ki main ka `flutter_app/lib/screens/splash_screen.dart`
 `Icons.insights_rounded` dikhata hai — isliye splash par MT logo nahi aata,
 jabki image APK me bundled hai (`pubspec.yaml` `assets/data/` declare karta hai).
 
+**Doosri, chhupi hui problem:** artwork khud transparent background par HALKA
+lavender MT monogram hai (visible pixels ki avg luminance ~228/255). Light
+splash background par ye **dikhta hi nahi** — isliye jab ye image sahi path se
+load bhi hui tab bhi screen khaali lagi. Monogram launcher icon wali deep
+blue-violet tile par baithne ke liye bana hai; patch ab wahi tile paint karta
+hai (`1E3A8A → 1D4ED8 → 5B21B6`, 128×128, borderRadius 30) aur monogram uske
+upar `BoxFit.contain` se. Asset missing ho to safed `insights` icon fallback.
+
 ## Fix — ek command
 
 Repo root se, `main` checkout par:
@@ -51,15 +59,15 @@ bhi saath le jao.
 
 ## Option B — poora splash file le jana (agar design badalna ho)
 
-Is branch ka splash 101 lines ka alag design hai (logo + fade, ~900 ms). Wo
-`assets/data/icon/launch_logo.png` path expect karta hai, jo main par nahi hai —
-isliye dono files saath me chahiye:
+`main_patch_launch/splash_screen_for_main.dart` wahi 227-line splash hai jo
+ab is branch par bhi chal raha hai (loading bar + brand tile). Logo ka path
+ab **dono branches par ek jaisa** hai (`assets/data/launch_logo.png`), isliye
+sirf splash file chahiye:
 
 ```bash
 git fetch origin arena/203fc61a-quiz
 git archive origin/arena/203fc61a-quiz \
-  flutter_app/lib/screens/splash_screen.dart \
-  flutter_app/assets/data/icon/launch_logo.png | tar -x
+  flutter_app/lib/screens/splash_screen.dart | tar -x
 ```
 
 ## Baaki sab main par pahunch chuka hai

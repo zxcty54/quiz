@@ -52,20 +52,17 @@ par pehle se hai (`flutter_app/assets/data/launch_logo.png`, blob `55bc37e8…`,
 37,506 B) — patch sirf splash ko use load karna sikhata hai, purana gradient
 tile `errorBuilder` fallback ban jata hai.
 
-**Rasta B (poora splash design badalna ho):** ye **dono** files saath me:
+**Rasta B (poora splash design badalna ho):** ab sirf **ek** file —
+`flutter_app/lib/screens/splash_screen.dart` (227L, loading bar + brand tile).
+Logo ka path dono branches par ek jaisa kar diya gaya hai
+(`assets/data/launch_logo.png`; is branch ki purani `assets/data/icon/` wali
+copy yahin move ho gayi), isliye image copy karne ki zaroorat nahi.
 
-| file | main par |
-| --- | --- |
-| `flutter_app/lib/screens/splash_screen.dart` | different (main 208L, yahan 101L) |
-| `flutter_app/assets/data/icon/launch_logo.png` | ❌ missing (main par logo `assets/data/` me hai, `icon/` me nahi) |
+**Zaroori samajh:** artwork transparent par HALKA lavender monogram hai, light
+splash par dikhta hi nahi. Isliye splash ab use brand blue-violet gradient tile
+(128×128) par dikhata hai — wahi look jo launcher icon ka hai. Purana splash
+(path galat ya tile ke bina) lagaya gaya to logo phir invisible rahega.
 
-```bash
-git archive origin/arena/203fc61a-quiz \
-  flutter_app/lib/screens/splash_screen.dart \
-  flutter_app/assets/data/icon/launch_logo.png | tar -x
-```
-
-`assets/data/icon/` bhi main ke pubspec me declared hai → pubspec edit nahi.
 Rasta A aur B ek saath mat lagana (dono same tile badalte hain).
 
 ## 3. OPTIONAL — offline category artwork (teeno saath, warna build FAIL)

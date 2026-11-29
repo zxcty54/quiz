@@ -85,46 +85,45 @@ class _SplashScreenState extends State<SplashScreen>
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   // 🔷 MockTester launch logo.
-                  // assets/data/launch_logo.png main par pehle se hai aur
-                  // pubspec assets/data/ declare karta hai, isliye na nayi file
-                  // chahiye na pubspec edit. Asset kabhi missing ho to purana
-                  // gradient tile laut aata hai (laal error box nahi).
+                  // Ye artwork (assets/data/launch_logo.png) transparent
+                  // background par HALKA lavender MT monogram hai — light
+                  // splash par ye dikhta hi nahi, isliye ab tak kahin nahi
+                  // aaya. Ye launcher icon wali deep blue-violet tile par
+                  // baithne ke liye bana hai, to tile yahin paint hoti hai
+                  // aur monogram uske upar.
                   Container(
-                    width: 82,
-                    height: 82,
+                    width: 128,
+                    height: 128,
                     decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(24),
+                      gradient: const LinearGradient(
+                        colors: <Color>[
+                          Color(0xFF1E3A8A),
+                          Color(0xFF1D4ED8),
+                          Color(0xFF5B21B6),
+                        ],
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
+                      ),
+                      borderRadius: BorderRadius.circular(30),
                       boxShadow: [
                         BoxShadow(
-                          color: const Color(0xFF2563EB).withOpacity(0.35),
-                          blurRadius: 22,
-                          offset: const Offset(0, 10),
+                          color: const Color(0xFF1D4ED8).withOpacity(0.35),
+                          blurRadius: 26,
+                          offset: const Offset(0, 12),
                         ),
                       ],
                     ),
                     child: ClipRRect(
-                      borderRadius: BorderRadius.circular(24),
-                      child: Image.asset(
-                        'assets/data/launch_logo.png',
-                        width: 82,
-                        height: 82,
-                        fit: BoxFit.cover,
-                        errorBuilder: (_, __, ___) => Container(
-                          decoration: const BoxDecoration(
-                            gradient: LinearGradient(
-                              colors: [Color(0xFF2563EB), Color(0xFF1D4ED8)],
-                              begin: Alignment.topLeft,
-                              end: Alignment.bottomRight,
-                            ),
-                            borderRadius:
-                                BorderRadius.all(Radius.circular(24)),
-                          ),
-                          child: const Center(
-                            child: Icon(
-                              Icons.insights_rounded,
-                              color: Colors.white,
-                              size: 42,
-                            ),
+                      borderRadius: BorderRadius.circular(30),
+                      child: Padding(
+                        padding: const EdgeInsets.all(22),
+                        child: Image.asset(
+                          'assets/data/launch_logo.png',
+                          fit: BoxFit.contain,
+                          errorBuilder: (_, __, ___) => const Icon(
+                            Icons.insights_rounded,
+                            color: Colors.white,
+                            size: 56,
                           ),
                         ),
                       ),

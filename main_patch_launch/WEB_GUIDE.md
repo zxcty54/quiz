@@ -55,11 +55,17 @@ https://github.com/zxcty54/quiz/edit/main/flutter_app/lib/screens/splash_screen.
 Editor me `Ctrl+A` (sab select) → `Delete` → `Ctrl+V` (paste) →
 **"Commit directly to the `main` branch"** → **Commit changes**.
 
-Kya badla: 82×82 wala gradient tile ab `Image.asset('assets/data/launch_logo.png')`
-dikhata hai, rounded corners + wahi shadow ke saath. Agar asset kabhi missing ho
-to purana gradient+`insights` icon laut aata hai — laal error box nahi dikhega.
-Loading bar (2.2s), wait (2.4s), onboarding/home navigation, tagline, bottom
-badge — sab waise ka waisa.
+Kya badla: 128×128 ki deep blue-violet gradient tile (wahi look jo launcher
+icon ka hai) aur uske upar MT monogram. Ye zaroori hai kyunki artwork khud
+**transparent background par halka lavender** hai — light splash par bina tile
+ke ye dikhta hi nahi, isi liye ab tak logo "kahin nahi aaya". Asset kabhi
+missing ho to safed `insights` icon fallback. Loading bar (2.2s), wait (2.4s),
+onboarding/home navigation, tagline, bottom badge — sab waise ka waisa.
+
+> Dhyan rahe: `arena/203fc61a-quiz` branch par jo paste pehle kiya gaya tha wo
+> **main ke liye** bane purane version tha (82×82 tile, bina gradient ke) — usme
+> logo invisible hi rehta. Branch par ab fixed version hai; main par **yahi naya**
+> file paste karna.
 
 ## Step 3 — main par build chalao
 
