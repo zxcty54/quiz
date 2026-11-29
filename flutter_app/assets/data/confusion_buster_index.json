@@ -1,0 +1,1931 @@
+{
+  "widget_type": "confusion_buster",
+  "version": 1,
+  "subjects": {
+    "biology": {
+      "title_en": "Biology",
+      "title_hi": "जीव विज्ञान",
+      "chapters": {
+        "cell_biology": {
+          "chapter_no": 1,
+          "title_en": "Cell Biology & Cell Division",
+          "title_hi": "कोशिका विज्ञान एवं कोशिका विभाजन",
+          "subtopics": {
+            "cell_theory_and_prokaryote_vs_eukaryote": {
+              "title_en": "Cell Discovery, Cell Theory & Prokaryote vs Eukaryote",
+              "title_hi": "कोशिका की खोज, कोशिका सिद्धांत एवं प्रोकैरियोटिक बनाम यूकैरियोटिक",
+              "topic_tag": "bio.cell_biology.cell_theory",
+              "file": "confusion_busters/biology/cell_biology/cell_theory_and_prokaryote_vs_eukaryote.json",
+              "id": "cb_biology_cell_biology_cell_theory_and_prokaryote_vs_eukaryote"
+            },
+            "cell_organelles_and_functions": {
+              "title_en": "Cell Organelles, Nicknames & Semi-Autonomous Organelles (DNA)",
+              "title_hi": "कोशिकांगों के उपनाम, कार्य तथा अर्ध-स्वायत्त (DNA युक्त) कोशिकांग",
+              "topic_tag": "bio.cell_biology.cell_structure",
+              "file": "confusion_busters/biology/cell_biology/cell_organelles_and_functions.json",
+              "id": "cb_biology_cell_biology_cell_organelles_and_functions"
+            },
+            "plant_vs_animal_cell_and_membrane_transport": {
+              "title_en": "Plant vs Animal Cells & Osmosis, Diffusion, Plasmolysis",
+              "title_hi": "पादप बनाम जंतु कोशिका तथा परासरण (Osmosis), विसरण एवं जीवद्रव्यकुंचन",
+              "topic_tag": "bio.cell_biology.membrane_transport",
+              "file": "confusion_busters/biology/cell_biology/plant_vs_animal_cell_and_membrane_transport.json",
+              "id": "cb_biology_cell_biology_plant_vs_animal_cell_and_membrane_transport"
+            },
+            "cell_division_mitosis_vs_meiosis": {
+              "title_en": "Mitosis vs Meiosis, Crossing Over & Cell Cycle Checkpoints",
+              "title_hi": "समसूत्री (Mitosis) बनाम अर्धसूत्री (Meiosis) विभाजन एवं जीन विनिमय",
+              "topic_tag": "bio.cell_biology.cell_division",
+              "file": "confusion_busters/biology/cell_biology/cell_division_mitosis_vs_meiosis.json",
+              "id": "cb_biology_cell_biology_cell_division_mitosis_vs_meiosis"
+            }
+          }
+        },
+        "biological_classification": {
+          "chapter_no": 2,
+          "title_en": "Biological Classification (5 Kingdoms, Plants & Animals)",
+          "title_hi": "जीवों का वर्गीकरण (पाँच जगत, पादप एवं जंतु वर्ग)",
+          "subtopics": {
+            "five_kingdoms_monera_protista_fungi": {
+              "title_en": "Taxonomy, Five Kingdoms (Whittaker), Lichens & Viruses",
+              "title_hi": "वर्गिकी, पाँच जगत प्रणाली (व्हिटेकर), लाइकेन एवं विषाणु",
+              "topic_tag": "bio.taxonomy.classification",
+              "file": "confusion_busters/biology/biological_classification/five_kingdoms_monera_protista_fungi.json",
+              "id": "cb_biology_biological_classification_five_kingdoms_monera_protista_fungi"
+            },
+            "plant_kingdom_algae_bryo_pterido_gymno_angio": {
+              "title_en": "Plant Kingdom: Algae, Bryophytes, Pteridophytes, Gymnosperms & Angiosperms",
+              "title_hi": "पादप जगत: शैवाल, ब्रायोफाइटा, टेरिडोफाइटा, जिम्नोस्पर्म एवं एंजियोस्पर्म",
+              "topic_tag": "bio.taxonomy.plantae",
+              "file": "confusion_busters/biology/biological_classification/plant_kingdom_algae_bryo_pterido_gymno_angio.json",
+              "id": "cb_biology_biological_classification_plant_kingdom_algae_bryo_pterido_gymno_angio"
+            },
+            "animal_kingdom_invertebrates_vertebrates": {
+              "title_en": "Animal Phyla & Vertebrates (Fish, Amphibia, Reptilia, Aves, Mammals)",
+              "title_hi": "जंतु जगत के संघ एवं कशेरुकी (मत्स्य, उभयचर, सरीसृप, पक्षी, स्तनधारी)",
+              "topic_tag": "bio.taxonomy.animalia",
+              "file": "confusion_busters/biology/biological_classification/animal_kingdom_invertebrates_vertebrates.json",
+              "id": "cb_biology_biological_classification_animal_kingdom_invertebrates_vertebrates"
+            }
+          }
+        },
+        "plant_physiology": {
+          "chapter_no": 3,
+          "title_en": "Plant Physiology (Photosynthesis, Transport & Hormones)",
+          "title_hi": "पादप कार्यिकी (प्रकाश संश्लेषण, परिवहन एवं हार्मोन)",
+          "subtopics": {
+            "photosynthesis_light_dark_factors": {
+              "title_en": "Photosynthesis Equation, Oxygen Source (H₂O) & Light Wavelengths",
+              "title_hi": "प्रकाश संश्लेषण समीकरण, ऑक्सीजन का स्रोत (जल) एवं प्रकाश के रंग",
+              "topic_tag": "bio.botany.photosynthesis",
+              "file": "confusion_busters/biology/plant_physiology/photosynthesis_light_dark_factors.json",
+              "id": "cb_biology_plant_physiology_photosynthesis_light_dark_factors"
+            },
+            "plant_transport_xylem_phloem_transpiration": {
+              "title_en": "Xylem vs Phloem, Transpiration Pull & Wilting",
+              "title_hi": "जाइलम बनाम फ्लोएम, वाष्पोत्सर्जन खिंचाव एवं पौधों का मुरझाना",
+              "topic_tag": "bio.botany.plant_transport",
+              "file": "confusion_busters/biology/plant_physiology/plant_transport_xylem_phloem_transpiration.json",
+              "id": "cb_biology_plant_physiology_plant_transport_xylem_phloem_transpiration"
+            },
+            "plant_hormones_and_movements": {
+              "title_en": "Plant Hormones (Auxin, Gibberellin, Cytokinin, ABA, Ethylene) & Tropisms",
+              "title_hi": "पादप हार्मोन (ऑक्सिन, जिबरेलिन, साइटोकाइनिन, ABA, एथिलीन) एवं अनुवर्तन गतियाँ",
+              "topic_tag": "bio.botany.plant_hormones",
+              "file": "confusion_busters/biology/plant_physiology/plant_hormones_and_movements.json",
+              "id": "cb_biology_plant_physiology_plant_hormones_and_movements"
+            },
+            "plant_reproduction_pollination_seed_fruit": {
+              "title_en": "Flower Parts, Pollination, Double Fertilization & True vs False Fruits",
+              "title_hi": "पुष्प के भाग, परागण, द्वि-निषेचन तथा सत्य बनाम आभासी (झूठा) फल",
+              "topic_tag": "bio.botany.plant_reproduction",
+              "file": "confusion_busters/biology/plant_physiology/plant_reproduction_pollination_seed_fruit.json",
+              "id": "cb_biology_plant_physiology_plant_reproduction_pollination_seed_fruit"
+            }
+          }
+        },
+        "nutrition_and_digestion": {
+          "chapter_no": 4,
+          "title_en": "Human Nutrition, Vitamins & Digestive System",
+          "title_hi": "मानव पोषण, विटामिन एवं पाचन तंत्र",
+          "subtopics": {
+            "carbohydrates_proteins_fats_minerals": {
+              "title_en": "Carbohydrates, Proteins, Fats, Minerals & Deficiency Diseases",
+              "title_hi": "कार्बोहाइड्रेट, प्रोटीन, वसा, खनिज लवण एवं अल्पता रोग",
+              "topic_tag": "bio.molecular_biology.biomolecules",
+              "file": "confusion_busters/biology/nutrition_and_digestion/carbohydrates_proteins_fats_minerals.json",
+              "id": "cb_biology_nutrition_and_digestion_carbohydrates_proteins_fats_minerals"
+            },
+            "vitamins_sources_and_deficiencies": {
+              "title_en": "Vitamins: Fat vs Water Soluble, Chemical Names & Deficiency Diseases",
+              "title_hi": "विटामिन: वसा बनाम जल घुलनशील, रासायनिक नाम एवं कमी से होने वाले रोग",
+              "topic_tag": "bio.health_and_disease.noncommunicable_diseases",
+              "file": "confusion_busters/biology/nutrition_and_digestion/vitamins_sources_and_deficiencies.json",
+              "id": "cb_biology_nutrition_and_digestion_vitamins_sources_and_deficiencies"
+            },
+            "human_digestive_tract_teeth_stomach_intestine": {
+              "title_en": "Human Digestive Tract: Teeth, Oesophagus, Stomach & Small vs Large Intestine",
+              "title_hi": "मानव पाचन तंत्र: दाँत, ग्रासनली, आमाशय तथा छोटी बनाम बड़ी आंत",
+              "topic_tag": "bio.human_physiology.digestive_system",
+              "file": "confusion_busters/biology/nutrition_and_digestion/human_digestive_tract_teeth_stomach_intestine.json",
+              "id": "cb_biology_nutrition_and_digestion_human_digestive_tract_teeth_stomach_intestine"
+            },
+            "digestive_glands_liver_pancreas_enzymes": {
+              "title_en": "Liver, Bile Juice, Pancreas & Complete Digestive Enzymes Map",
+              "title_hi": "यकृत (Liver), पित्त रस, अग्न्याशय (Pancreas) एवं संपूर्ण पाचक एंजाइम",
+              "topic_tag": "bio.human_physiology.digestive_system",
+              "file": "confusion_busters/biology/nutrition_and_digestion/digestive_glands_liver_pancreas_enzymes.json",
+              "id": "cb_biology_nutrition_and_digestion_digestive_glands_liver_pancreas_enzymes"
+            }
+          }
+        },
+        "respiration_and_circulation": {
+          "chapter_no": 5,
+          "title_en": "Respiration & Circulatory System",
+          "title_hi": "श्वसन एवं परिसंचरण तंत्र",
+          "subtopics": {
+            "aerobic_vs_anaerobic_respiration": {
+              "title_en": "Aerobic vs Anaerobic Respiration, Pyruvate & Muscle Cramps",
+              "title_hi": "वायवीय बनाम अवायवीय श्वसन, पायरुवेट एवं मांसपेशियों में ऐंठन",
+              "topic_tag": "bio.human_physiology.respiratory_system",
+              "file": "confusion_busters/biology/respiration_and_circulation/aerobic_vs_anaerobic_respiration.json",
+              "id": "cb_biology_respiration_and_circulation_aerobic_vs_anaerobic_respiration"
+            },
+            "human_breathing_lungs_and_transport": {
+              "title_en": "Human Respiratory Tract, Alveoli, Diaphragm & Gas Transport",
+              "title_hi": "मानव श्वसन तंत्र: कूपिका (Alveoli), डायाफ्राम एवं O₂-CO₂ का परिवहन",
+              "topic_tag": "bio.human_physiology.respiratory_system",
+              "file": "confusion_busters/biology/respiration_and_circulation/human_breathing_lungs_and_transport.json",
+              "id": "cb_biology_respiration_and_circulation_human_breathing_lungs_and_transport"
+            },
+            "blood_composition_rbc_wbc_platelets": {
+              "title_en": "Blood Composition: Plasma, RBC, WBC, Platelets, Clotting & Lymph",
+              "title_hi": "रक्त संघटन: प्लाज्मा, RBC, WBC, प्लेटलेट्स, रक्त का थक्का एवं लसीका",
+              "topic_tag": "bio.human_physiology.circulatory_system",
+              "file": "confusion_busters/biology/respiration_and_circulation/blood_composition_rbc_wbc_platelets.json",
+              "id": "cb_biology_respiration_and_circulation_blood_composition_rbc_wbc_platelets"
+            },
+            "blood_groups_heart_chambers_ecg_bp": {
+              "title_en": "ABO/Rh Blood Groups, Heart Circulation, Arteries vs Veins & BP",
+              "title_hi": "ABO/Rh रक्त समूह, हृदय परिसंचरण, धमनी बनाम शिरा तथा रक्तचाप (BP)",
+              "topic_tag": "bio.human_physiology.circulatory_system",
+              "file": "confusion_busters/biology/respiration_and_circulation/blood_groups_heart_chambers_ecg_bp.json",
+              "id": "cb_biology_respiration_and_circulation_blood_groups_heart_chambers_ecg_bp"
+            }
+          }
+        },
+        "excretory_and_skeletal": {
+          "chapter_no": 6,
+          "title_en": "Excretory, Skeletal & Muscular Systems",
+          "title_hi": "उत्सर्जन, कंकाल एवं पेशी तंत्र",
+          "subtopics": {
+            "human_excretion_kidney_nephron_dialysis": {
+              "title_en": "Kidney & Nephron, Nitrogenous Wastes (Ammonia/Urea/Uric Acid) & Dialysis",
+              "title_hi": "वृक्क व नेफ्रॉन, नाइट्रोजनी अपशिष्ट (अमोनिया/यूरिया/यूरिक अम्ल) एवं डायलिसिस",
+              "topic_tag": "bio.human_physiology.excretory_system",
+              "file": "confusion_busters/biology/excretory_and_skeletal/human_excretion_kidney_nephron_dialysis.json",
+              "id": "cb_biology_excretory_and_skeletal_human_excretion_kidney_nephron_dialysis"
+            },
+            "human_skeleton_axial_appendicular_bones": {
+              "title_en": "Human Skeleton (206 Bones): Longest, Smallest, Skull, Ribs & Spine",
+              "title_hi": "मानव कंकाल (206 हड्डियाँ): सबसे लंबी, सबसे छोटी, खोपड़ी, पसलियाँ एवं मेरुदंड",
+              "topic_tag": "bio.biology.biology_basics",
+              "file": "confusion_busters/biology/excretory_and_skeletal/human_skeleton_axial_appendicular_bones.json",
+              "id": "cb_biology_excretory_and_skeletal_human_skeleton_axial_appendicular_bones"
+            },
+            "joints_tendons_ligaments_muscles": {
+              "title_en": "Tendons vs Ligaments, Types of Joints & 3 Muscle Types",
+              "title_hi": "टेंडन (कंडरा) बनाम लिगामेंट (स्नायु), संधियों के प्रकार एवं 3 पेशी प्रकार",
+              "topic_tag": "bio.biology.biology_basics",
+              "file": "confusion_busters/biology/excretory_and_skeletal/joints_tendons_ligaments_muscles.json",
+              "id": "cb_biology_excretory_and_skeletal_joints_tendons_ligaments_muscles"
+            }
+          }
+        },
+        "nervous_and_sense_organs": {
+          "chapter_no": 7,
+          "title_en": "Nervous System & Sense Organs",
+          "title_hi": "तंत्रिका तंत्र एवं ज्ञानेंद्रियाँ",
+          "subtopics": {
+            "neuron_synapse_and_reflex_action": {
+              "title_en": "Neuron Parts, Synapse Neurotransmitters & Reflex Arc",
+              "title_hi": "न्यूरॉन के भाग, सिनैप्स (न्यूरोट्रांसमीटर) एवं प्रतिवर्ती चाप (Reflex Action)",
+              "topic_tag": "bio.human_physiology.nervous_system",
+              "file": "confusion_busters/biology/nervous_and_sense_organs/neuron_synapse_and_reflex_action.json",
+              "id": "cb_biology_nervous_and_sense_organs_neuron_synapse_and_reflex_action"
+            },
+            "human_brain_fore_mid_hind_spinal_cord": {
+              "title_en": "Human Brain: Cerebrum, Hypothalamus, Cerebellum & Medulla Oblongata",
+              "title_hi": "मानव मस्तिष्क: प्रमस्तिष्क, हाइपोथैलेमस, अनुमस्तिष्क एवं मेडुला ऑब्लोंगेटा",
+              "topic_tag": "bio.human_physiology.nervous_system",
+              "file": "confusion_busters/biology/nervous_and_sense_organs/human_brain_fore_mid_hind_spinal_cord.json",
+              "id": "cb_biology_nervous_and_sense_organs_human_brain_fore_mid_hind_spinal_cord"
+            },
+            "human_eye_ear_and_sense_organs": {
+              "title_en": "Human Eye (Cornea/Retina/Rods & Cones), Ear, Tongue & Skin",
+              "title_hi": "मानव नेत्र (कॉर्निया/रेटिना/शलाका व शंकु), कान, जीभ एवं त्वचा",
+              "topic_tag": "bio.human_physiology.sensory_system",
+              "file": "confusion_busters/biology/nervous_and_sense_organs/human_eye_ear_and_sense_organs.json",
+              "id": "cb_biology_nervous_and_sense_organs_human_eye_ear_and_sense_organs"
+            }
+          }
+        },
+        "endocrine_and_reproduction": {
+          "chapter_no": 8,
+          "title_en": "Endocrine System & Human Reproduction",
+          "title_hi": "अंतःस्रावी तंत्र (हार्मोन) एवं मानव जनन",
+          "subtopics": {
+            "pituitary_thyroid_adrenal_pancreas_hormones": {
+              "title_en": "Endocrine vs Exocrine Glands & Master Hormones Cheat Sheet",
+              "title_hi": "अंतःस्रावी बनाम बहिःस्रावी ग्रंथियाँ तथा प्रमुख मानव हार्मोन",
+              "topic_tag": "bio.human_physiology.endocrine_system",
+              "file": "confusion_busters/biology/endocrine_and_reproduction/pituitary_thyroid_adrenal_pancreas_hormones.json",
+              "id": "cb_biology_endocrine_and_reproduction_pituitary_thyroid_adrenal_pancreas_hormones"
+            },
+            "human_reproduction_fertilization_placenta": {
+              "title_en": "Male & Female Reproductive Organs, Fertilization Site & Placenta",
+              "title_hi": "नर व मादा जनन अंग, निषेचन स्थल (फैलोपियन ट्यूब) एवं प्लेसेंटा",
+              "topic_tag": "bio.human_physiology.reproductive_system",
+              "file": "confusion_busters/biology/endocrine_and_reproduction/human_reproduction_fertilization_placenta.json",
+              "id": "cb_biology_endocrine_and_reproduction_human_reproduction_fertilization_placenta"
+            },
+            "adolescence_contraception_and_ivf": {
+              "title_en": "Asexual Reproduction, Contraception Methods, STDs & IVF",
+              "title_hi": "अलैंगिक जनन, गर्भनिरोधक विधियाँ, यौन संचारित रोग एवं IVF (टेस्ट ट्यूब बेबी)",
+              "topic_tag": "bio.human_physiology.reproductive_system",
+              "file": "confusion_busters/biology/endocrine_and_reproduction/adolescence_contraception_and_ivf.json",
+              "id": "cb_biology_endocrine_and_reproduction_adolescence_contraception_and_ivf"
+            }
+          }
+        },
+        "genetics_and_biotech": {
+          "chapter_no": 9,
+          "title_en": "Genetics, Heredity & Biotechnology",
+          "title_hi": "आनुवंशिकी (Genetics) एवं जैव प्रौद्योगिकी",
+          "subtopics": {
+            "mendel_laws_dna_rna_and_chromosomes": {
+              "title_en": "Mendel's Pea Experiments, DNA vs RNA & Central Dogma",
+              "title_hi": "मेंडल के मटर प्रयोग, DNA बनाम RNA एवं सेंट्रल डोग्मा",
+              "topic_tag": "bio.genetics.mendelian_inheritance",
+              "file": "confusion_busters/biology/genetics_and_biotech/mendel_laws_dna_rna_and_chromosomes.json",
+              "id": "cb_biology_genetics_and_biotech_mendel_laws_dna_rna_and_chromosomes"
+            },
+            "sex_determination_and_genetic_disorders": {
+              "title_en": "Sex Determination (XX-XY), Genetic Disorders & Darwin's Evolution",
+              "title_hi": "लिंग निर्धारण (XX-XY), आनुवंशिक विकार तथा डार्विन का विकासवाद",
+              "topic_tag": "bio.genetics.mutations_and_disorders",
+              "file": "confusion_busters/biology/genetics_and_biotech/sex_determination_and_genetic_disorders.json",
+              "id": "cb_biology_genetics_and_biotech_sex_determination_and_genetic_disorders"
+            },
+            "biotechnology_bt_crops_pcr_cloning": {
+              "title_en": "Biotechnology: Bt Cotton, Recombinant DNA, PCR, DNA Fingerprinting & Cloning",
+              "title_hi": "जैव प्रौद्योगिकी: बीटी कपास, रीकॉम्बिनेंट DNA, PCR, DNA फिंगरप्रिंटिंग एवं क्लोनिंग",
+              "topic_tag": "bio.biotechnology.biotechnology_applications",
+              "file": "confusion_busters/biology/genetics_and_biotech/biotechnology_bt_crops_pcr_cloning.json",
+              "id": "cb_biology_genetics_and_biotech_biotechnology_bt_crops_pcr_cloning"
+            }
+          }
+        },
+        "diseases_and_ecology": {
+          "chapter_no": 10,
+          "title_en": "Human Diseases, Immunity & Ecology",
+          "title_hi": "मानव रोग, प्रतिरक्षा एवं पारिस्थितिकी",
+          "subtopics": {
+            "bacterial_viral_protozoan_fungal_diseases": {
+              "title_en": "Pathogens Map: Bacterial vs Viral vs Protozoan vs Fungal Diseases",
+              "title_hi": "रोगजनक मानचित्र: जीवाणु, विषाणु, प्रोटोजोआ एवं कवक से होने वाले रोग",
+              "topic_tag": "bio.health_and_disease.infectious_diseases",
+              "file": "confusion_busters/biology/diseases_and_ecology/bacterial_viral_protozoan_fungal_diseases.json",
+              "id": "cb_biology_diseases_and_ecology_bacterial_viral_protozoan_fungal_diseases"
+            },
+            "vaccines_immunity_and_lifestyle_diseases": {
+              "title_en": "Vaccines (BCG, DPT, OPV), Immunity (Active vs Passive) & HIV-AIDS",
+              "title_hi": "टीके (BCG, DPT, OPV), प्रतिरक्षा (सक्रिय बनाम निष्क्रिय) एवं HIV-AIDS",
+              "topic_tag": "bio.health_and_disease.immunity",
+              "file": "confusion_busters/biology/diseases_and_ecology/vaccines_immunity_and_lifestyle_diseases.json",
+              "id": "cb_biology_diseases_and_ecology_vaccines_immunity_and_lifestyle_diseases"
+            },
+            "ecosystem_food_chain_biodiversity_conservation": {
+              "title_en": "Ecosystem, 10% Energy Law, Biomagnification & Biodiversity Conservation",
+              "title_hi": "पारिस्थितिकी तंत्र, 10% ऊर्जा नियम, जैव आवर्धन एवं जैव विविधता संरक्षण",
+              "topic_tag": "bio.ecology.energy_flow",
+              "file": "confusion_busters/biology/diseases_and_ecology/ecosystem_food_chain_biodiversity_conservation.json",
+              "id": "cb_biology_diseases_and_ecology_ecosystem_food_chain_biodiversity_conservation"
+            }
+          }
+        }
+      }
+    },
+    "chemistry": {
+      "title_en": "Chemistry",
+      "title_hi": "रसायन विज्ञान",
+      "chapters": {
+        "matter_and_separation": {
+          "chapter_no": 1,
+          "title_en": "Matter, Mixtures & Separation Techniques",
+          "title_hi": "पदार्थ, मिश्रण एवं पृथक्करण की विधियाँ",
+          "subtopics": {
+            "states_of_matter_and_plasma_bec": {
+              "title_en": "Evaporation vs Boiling & Sublimation vs Deposition",
+              "title_hi": "वाष्पीकरण बनाम क्वथन तथा ऊर्ध्वपातन बनाम निक्षेपण",
+              "topic_tag": "chemistry.matter.states_and_mixtures",
+              "file": "confusion_busters/chemistry/matter_and_separation/states_of_matter_and_plasma_bec.json",
+              "id": "cb_chemistry_matter_and_separation_states_of_matter_and_plasma_bec"
+            },
+            "elements_compounds_mixtures": {
+              "title_en": "Elements vs Compounds vs Mixtures & Physical vs Chemical Changes",
+              "title_hi": "तत्व बनाम यौगिक बनाम मिश्रण तथा भौतिक बनाम रासायनिक परिवर्तन",
+              "topic_tag": "chemistry.matter.states_and_mixtures",
+              "file": "confusion_busters/chemistry/matter_and_separation/elements_compounds_mixtures.json",
+              "id": "cb_chemistry_matter_and_separation_elements_compounds_mixtures"
+            },
+            "separation_and_colloids": {
+              "title_en": "Simple vs Fractional Distillation & True Solution vs Colloid vs Suspension",
+              "title_hi": "साधारण बनाम प्रभाजी आसवन तथा वास्तविक विलयन बनाम कोलॉइड",
+              "topic_tag": "chemistry.matter.mixture_separation",
+              "file": "confusion_busters/chemistry/matter_and_separation/separation_and_colloids.json",
+              "id": "cb_chemistry_matter_and_separation_separation_and_colloids"
+            }
+          }
+        },
+        "atomic_structure": {
+          "chapter_no": 2,
+          "title_en": "Atomic Structure & Radioactivity",
+          "title_hi": "परमाणु संरचना एवं रेडियोधर्मिता",
+          "subtopics": {
+            "subatomic_particles_and_models": {
+              "title_en": "Electron vs Proton vs Neutron & Rutherford vs Bohr Models",
+              "title_hi": "इलेक्ट्रॉन बनाम प्रोटॉन बनाम न्यूट्रॉन तथा रदरफोर्ड बनाम बोर मॉडल",
+              "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons",
+              "file": "confusion_busters/chemistry/atomic_structure/subatomic_particles_and_models.json",
+              "id": "cb_chemistry_atomic_structure_subatomic_particles_and_models"
+            },
+            "atomic_number_isotopes_isobars": {
+              "title_en": "Isotopes vs Isobars vs Isotones & Mass Number vs Atomic Number",
+              "title_hi": "समस्थानिक (Isotopes) बनाम समभारिक (Isobars) बनाम समन्यूट्रॉनिक",
+              "topic_tag": "chemistry.atomic_structure.atomic_models_and_electrons",
+              "file": "confusion_busters/chemistry/atomic_structure/atomic_number_isotopes_isobars.json",
+              "id": "cb_chemistry_atomic_structure_atomic_number_isotopes_isobars"
+            },
+            "radioactivity_and_half_life": {
+              "title_en": "Alpha vs Beta vs Gamma Rays & Nuclear Fission vs Fusion",
+              "title_hi": "अल्फा बनाम बीटा बनाम गामा किरणें तथा नाभिकीय विखंडन बनाम संलयन",
+              "topic_tag": "chemistry.nuclear_chemistry.radioactivity",
+              "file": "confusion_busters/chemistry/atomic_structure/radioactivity_and_half_life.json",
+              "id": "cb_chemistry_atomic_structure_radioactivity_and_half_life"
+            }
+          }
+        },
+        "periodic_table_and_bonding": {
+          "chapter_no": 3,
+          "title_en": "Periodic Table & Chemical Bonding",
+          "title_hi": "आवर्त सारणी एवं रासायनिक आबंधन",
+          "subtopics": {
+            "periodic_table_history_and_blocks": {
+              "title_en": "Mendeleev's Table (Atomic Mass) vs Modern Table (Atomic Number)",
+              "title_hi": "मेंडेलीफ की आवर्त सारणी (परमाणु भार) बनाम आधुनिक आवर्त सारणी (परमाणु क्रमांक)",
+              "topic_tag": "chemistry.periodic_table.element_classification",
+              "file": "confusion_busters/chemistry/periodic_table_and_bonding/periodic_table_history_and_blocks.json",
+              "id": "cb_chemistry_periodic_table_and_bonding_periodic_table_history_and_blocks"
+            },
+            "periodic_trends_and_special_groups": {
+              "title_en": "Trends Across a Period vs Down a Group & Halogens vs Noble Gases",
+              "title_hi": "आवर्त बनाम वर्ग में आवर्ती प्रवृत्तियाँ तथा हैलोजन बनाम अक्रिय गैसें",
+              "topic_tag": "chemistry.periodic_table.element_classification",
+              "file": "confusion_busters/chemistry/periodic_table_and_bonding/periodic_trends_and_special_groups.json",
+              "id": "cb_chemistry_periodic_table_and_bonding_periodic_trends_and_special_groups"
+            },
+            "chemical_bonding_ionic_covalent": {
+              "title_en": "Ionic (Electrovalent) vs Covalent Bonds & Sigma vs Pi Bonds",
+              "title_hi": "आयनिक बनाम सहसंयोजक बंध तथा सिग्मा बनाम पाई बंध",
+              "topic_tag": "chemistry.chemical_bonding.chemical_bonds",
+              "file": "confusion_busters/chemistry/periodic_table_and_bonding/chemical_bonding_ionic_covalent.json",
+              "id": "cb_chemistry_periodic_table_and_bonding_chemical_bonding_ionic_covalent"
+            }
+          }
+        },
+        "chemical_reactions": {
+          "chapter_no": 4,
+          "title_en": "Chemical Reactions, Redox & Catalysis",
+          "title_hi": "रासायनिक अभिक्रियाएँ, ऑक्सीकरण-अपचयन एवं उत्प्रेरण",
+          "subtopics": {
+            "types_of_chemical_reactions": {
+              "title_en": "Exothermic vs Endothermic & Displacement vs Double Displacement",
+              "title_hi": "ऊष्माक्षेपी बनाम ऊष्माशोषी तथा विस्थापन बनाम द्वि-विस्थापन अभिक्रियाएँ",
+              "topic_tag": "chemistry.chemical_reactions.chemical_changes",
+              "file": "confusion_busters/chemistry/chemical_reactions/types_of_chemical_reactions.json",
+              "id": "cb_chemistry_chemical_reactions_types_of_chemical_reactions"
+            },
+            "oxidation_reduction_and_corrosion": {
+              "title_en": "Oxidation vs Reduction (OIL RIG) & Corrosion vs Rancidity",
+              "title_hi": "ऑक्सीकरण बनाम अपचयन तथा संक्षारण (जंग) बनाम विकृतगंधिता",
+              "topic_tag": "chemistry.chemical_reactions.chemical_changes",
+              "file": "confusion_busters/chemistry/chemical_reactions/oxidation_reduction_and_corrosion.json",
+              "id": "cb_chemistry_chemical_reactions_oxidation_reduction_and_corrosion"
+            },
+            "catalysis_and_electrochemistry": {
+              "title_en": "Anode vs Cathode (Cells vs Electrolysis) & Catalysts vs Enzymes",
+              "title_hi": "एनोड बनाम कैथोड (बैटरी बनाम विद्युत अपघटन) तथा उत्प्रेरक बनाम एंजाइम",
+              "topic_tag": "chemistry.chemical_kinetics.catalysis",
+              "file": "confusion_busters/chemistry/chemical_reactions/catalysis_and_electrochemistry.json",
+              "id": "cb_chemistry_chemical_reactions_catalysis_and_electrochemistry"
+            }
+          }
+        },
+        "acids_bases_salts": {
+          "chapter_no": 5,
+          "title_en": "Acids, Bases, pH & Important Salts",
+          "title_hi": "अम्ल, क्षार, pH स्केल एवं प्रमुख लवण",
+          "subtopics": {
+            "natural_acids_and_properties": {
+              "title_en": "Organic (Weak) vs Mineral (Strong) Acids & Strong vs Dilute Trap",
+              "title_hi": "कार्बनिक (दुर्बल) बनाम खनिज (प्रबल) अम्ल तथा सांद्र बनाम तनु का अंतर",
+              "topic_tag": "chemistry.acids_bases.acids_bases_salts",
+              "file": "confusion_busters/chemistry/acids_bases_salts/natural_acids_and_properties.json",
+              "id": "cb_chemistry_acids_bases_salts_natural_acids_and_properties"
+            },
+            "indicators_and_ph_scale": {
+              "title_en": "Litmus vs Phenolphthalein vs Methyl Orange & Acidic vs Basic pH",
+              "title_hi": "लिटमस बनाम फिनॉल्फ्थेलिन बनाम मिथाइल ऑरेंज तथा अम्लीय बनाम क्षारीय pH",
+              "topic_tag": "chemistry.acids_bases.acids_bases_salts",
+              "file": "confusion_busters/chemistry/acids_bases_salts/indicators_and_ph_scale.json",
+              "id": "cb_chemistry_acids_bases_salts_indicators_and_ph_scale"
+            },
+            "common_salts_and_chemicals": {
+              "title_en": "Baking Soda vs Washing Soda & Gypsum vs Plaster of Paris (POP)",
+              "title_hi": "बेकिंग सोडा बनाम धोवन सोडा तथा जिप्सम बनाम प्लास्टर ऑफ पेरिस (POP)",
+              "topic_tag": "chemistry.acids_bases.acids_bases_salts",
+              "file": "confusion_busters/chemistry/acids_bases_salts/common_salts_and_chemicals.json",
+              "id": "cb_chemistry_acids_bases_salts_common_salts_and_chemicals"
+            },
+            "aqua_regia_neutralization_antacids": {
+              "title_en": "Aqua Regia vs Single Acids & Acidic/Basic Salts vs Neutral Salts",
+              "title_hi": "अम्लराज (एक्वा रेजिया) बनाम एकल अम्ल तथा अम्लीय/क्षारीय बनाम उदासीन लवण",
+              "topic_tag": "chemistry.acids_bases.acids_bases_salts",
+              "file": "confusion_busters/chemistry/acids_bases_salts/aqua_regia_neutralization_antacids.json",
+              "id": "cb_chemistry_acids_bases_salts_aqua_regia_neutralization_antacids"
+            }
+          }
+        },
+        "metals_nonmetals_metallurgy": {
+          "chapter_no": 6,
+          "title_en": "Metals, Non-Metals & Metallurgy",
+          "title_hi": "धातु, अधातु एवं धातुकर्म",
+          "subtopics": {
+            "physical_chemical_properties_metals": {
+              "title_en": "Metals vs Non-Metals Exceptions & Basic vs Acidic vs Amphoteric Oxides",
+              "title_hi": "धातु बनाम अधातु अपवाद तथा क्षारीय, अम्लीय व उभयधर्मी ऑक्साइड",
+              "topic_tag": "chemistry.metals_and_compounds.metal_properties_and_compounds",
+              "file": "confusion_busters/chemistry/metals_nonmetals_metallurgy/physical_chemical_properties_metals.json",
+              "id": "cb_chemistry_metals_nonmetals_metallurgy_physical_chemical_properties_metals"
+            },
+            "important_ores_and_metallurgy": {
+              "title_en": "Roasting vs Calcination & Electrolytic vs Carbon Reduction",
+              "title_hi": "भर्जन (Roasting) बनाम निस्तापन (Calcination) तथा विद्युत बनाम कार्बन अपचयन",
+              "topic_tag": "chemistry.metals_and_compounds.metallurgy",
+              "file": "confusion_busters/chemistry/metals_nonmetals_metallurgy/important_ores_and_metallurgy.json",
+              "id": "cb_chemistry_metals_nonmetals_metallurgy_important_ores_and_metallurgy"
+            },
+            "alloys_and_their_uses": {
+              "title_en": "Brass vs Bronze vs German Silver & Solder vs Steel Alloys",
+              "title_hi": "पीतल बनाम कांसा बनाम जर्मन सिल्वर तथा सोल्डर बनाम स्टेनलेस स्टील",
+              "topic_tag": "chemistry.metals_and_compounds.transition_metals_and_alloys",
+              "file": "confusion_busters/chemistry/metals_nonmetals_metallurgy/alloys_and_their_uses.json",
+              "id": "cb_chemistry_metals_nonmetals_metallurgy_alloys_and_their_uses"
+            },
+            "important_nonmetals_and_gases": {
+              "title_en": "White vs Red Phosphorus & Argon vs Helium vs Neon Uses",
+              "title_hi": "सफेद बनाम लाल फॉस्फोरस तथा आर्गन, हीलियम व नियॉन के उपयोग",
+              "topic_tag": "chemistry.nonmetals.nonmetal_compounds",
+              "file": "confusion_busters/chemistry/metals_nonmetals_metallurgy/important_nonmetals_and_gases.json",
+              "id": "cb_chemistry_metals_nonmetals_metallurgy_important_nonmetals_and_gases"
+            }
+          }
+        },
+        "water_air_carbon": {
+          "chapter_no": 7,
+          "title_en": "Water, Air Pollutants & Carbon Allotropes",
+          "title_hi": "जल, वायु प्रदूषण एवं कार्बन के अपरूप",
+          "subtopics": {
+            "hard_vs_soft_water_and_purification": {
+              "title_en": "Temporary vs Permanent Hardness & Hard Water vs Heavy Water",
+              "title_hi": "अस्थायी बनाम स्थायी कठोरता तथा कठोर जल बनाम भारी जल (D₂O)",
+              "topic_tag": "chemistry.nonmetals.nonmetal_compounds",
+              "file": "confusion_busters/chemistry/water_air_carbon/hard_vs_soft_water_and_purification.json",
+              "id": "cb_chemistry_water_air_carbon_hard_vs_soft_water_and_purification"
+            },
+            "atmospheric_gases_and_greenhouse": {
+              "title_en": "CO vs CO₂, Good vs Bad Ozone & Classical Smog vs Photochemical Smog",
+              "title_hi": "CO बनाम CO₂, अच्छी बनाम बुरी ओज़ोन तथा क्लासिकल बनाम प्रकाश-रासायनिक स्मॉग",
+              "topic_tag": "chemistry.nonmetals.nonmetal_compounds",
+              "file": "confusion_busters/chemistry/water_air_carbon/atmospheric_gases_and_greenhouse.json",
+              "id": "cb_chemistry_water_air_carbon_atmospheric_gases_and_greenhouse"
+            },
+            "carbon_allotropes_and_oxides": {
+              "title_en": "Diamond vs Graphite vs Fullerene & Water Gas vs Producer Gas",
+              "title_hi": "हीरा बनाम ग्रेफाइट बनाम फुलरीन तथा वाटर गैस बनाम प्रोड्यूसर गैस",
+              "topic_tag": "chemistry.organic_chemistry.carbon_compounds",
+              "file": "confusion_busters/chemistry/water_air_carbon/carbon_allotropes_and_oxides.json",
+              "id": "cb_chemistry_water_air_carbon_carbon_allotropes_and_oxides"
+            }
+          }
+        },
+        "organic_fuels_polymers": {
+          "chapter_no": 8,
+          "title_en": "Organic Chemistry, Fuels & Polymers",
+          "title_hi": "कार्बनिक रसायन, ईंधन एवं बहुलक (Polymers)",
+          "subtopics": {
+            "hydrocarbons_alkanes_alkenes_alkynes": {
+              "title_en": "Saturated (Alkanes) vs Unsaturated (Alkenes/Alkynes) & Ethylene vs Acetylene",
+              "title_hi": "संतृप्त (एल्केन) बनाम असंतृप्त (एल्कीन/एल्काइन) तथा एथिलीन बनाम एसिटिलीन",
+              "topic_tag": "chemistry.organic_chemistry.carbon_compounds",
+              "file": "confusion_busters/chemistry/organic_fuels_polymers/hydrocarbons_alkanes_alkenes_alkynes.json",
+              "id": "cb_chemistry_organic_fuels_polymers_hydrocarbons_alkanes_alkenes_alkynes"
+            },
+            "alcohol_vinegar_esters_biomolecules": {
+              "title_en": "Ethanol vs Methanol, Esterification vs Saponification & Sugar Pairs",
+              "title_hi": "एथेनॉल बनाम मेथेनॉल, एस्टरीकरण बनाम साबुनीकरण तथा शर्करा युग्म",
+              "topic_tag": "chemistry.organic_chemistry.carbon_compounds",
+              "file": "confusion_busters/chemistry/organic_fuels_polymers/alcohol_vinegar_esters_biomolecules.json",
+              "id": "cb_chemistry_organic_fuels_polymers_alcohol_vinegar_esters_biomolecules"
+            },
+            "coal_petroleum_lpg_cng": {
+              "title_en": "LPG vs CNG vs Biogas & Coal Varieties Comparison",
+              "title_hi": "LPG बनाम CNG बनाम बायोगैस तथा कोयले की किस्मों की तुलना",
+              "topic_tag": "chemistry.industrial_chemistry.industrial_chemicals",
+              "file": "confusion_busters/chemistry/organic_fuels_polymers/coal_petroleum_lpg_cng.json",
+              "id": "cb_chemistry_organic_fuels_polymers_coal_petroleum_lpg_cng"
+            },
+            "polymers_plastics_and_rubber": {
+              "title_en": "Thermoplastics vs Thermosetting Plastics & Natural vs Synthetic Rubber",
+              "title_hi": "थर्मोप्लास्टिक बनाम थर्मोसेटिंग प्लास्टिक तथा प्राकृतिक बनाम कृत्रिम रबर",
+              "topic_tag": "chemistry.polymer_chemistry.polymers",
+              "file": "confusion_busters/chemistry/organic_fuels_polymers/polymers_plastics_and_rubber.json",
+              "id": "cb_chemistry_organic_fuels_polymers_polymers_plastics_and_rubber"
+            }
+          }
+        },
+        "chemistry_everyday_life": {
+          "chapter_no": 9,
+          "title_en": "Chemistry in Everyday Life",
+          "title_hi": "दैनिक जीवन में रसायन",
+          "subtopics": {
+            "soaps_detergents_glass_cement": {
+              "title_en": "Soaps vs Detergents & Pyrex vs Crookes vs Flint Glass",
+              "title_hi": "साबुन बनाम डिटर्जेंट तथा पायरेक्स, क्रुक्स और फ्लिंट कांच",
+              "topic_tag": "chemistry.chemistry_in_everyday_life.cleaning_products",
+              "file": "confusion_busters/chemistry/chemistry_everyday_life/soaps_detergents_glass_cement.json",
+              "id": "cb_chemistry_chemistry_everyday_life_soaps_detergents_glass_cement"
+            },
+            "fertilizers_explosives_dyes": {
+              "title_en": "Natural Manure vs Chemical NPK Fertilizers & Sweeteners vs Preservatives",
+              "title_hi": "जैविक खाद बनाम रासायनिक NPK उर्वरक तथा कृत्रिम मधुरक बनाम परिरक्षक",
+              "topic_tag": "chemistry.chemistry_in_everyday_life.food_and_consumer_chemicals",
+              "file": "confusion_busters/chemistry/chemistry_everyday_life/fertilizers_explosives_dyes.json",
+              "id": "cb_chemistry_chemistry_everyday_life_fertilizers_explosives_dyes"
+            },
+            "medicines_drugs_and_chemicals": {
+              "title_en": "Antiseptics vs Disinfectants & Antibiotics vs Analgesics vs Antipyretics",
+              "title_hi": "एंटीसेप्टिक बनाम डिसइंफेक्टेंट तथा एंटीबायोटिक, दर्दनाशक व ज्वरनाशक की तुलना",
+              "topic_tag": "chemistry.chemistry_in_everyday_life.medicines_and_health",
+              "file": "confusion_busters/chemistry/chemistry_everyday_life/medicines_drugs_and_chemicals.json",
+              "id": "cb_chemistry_chemistry_everyday_life_medicines_drugs_and_chemicals"
+            }
+          }
+        }
+      }
+    },
+    "economy": {
+      "title_en": "Indian Economy",
+      "title_hi": "भारतीय अर्थव्यवस्था",
+      "chapters": {
+        "national_income_and_sectors": {
+          "chapter_no": 1,
+          "title_en": "Indian Economy: National Income and Sectors",
+          "title_hi": "भारतीय अर्थव्यवस्था: राष्ट्रीय आय एवं क्षेत्र",
+          "subtopics": {
+            "national_income_aggregates": {
+              "title_en": "GDP vs GVA vs GNP vs National Income",
+              "title_hi": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय",
+              "topic_tag": "economy.indian_economy.sectors_and_national_income",
+              "file": "confusion_busters/economy/national_income_and_sectors/national_income_aggregates.json",
+              "id": "cb_economy_national_income_and_sectors_national_income_aggregates"
+            },
+            "economic_sectors_and_employment": {
+              "title_en": "Primary vs Secondary vs Tertiary Sectors",
+              "title_hi": "प्राथमिक बनाम द्वितीयक बनाम तृतीयक क्षेत्र",
+              "topic_tag": "economy.indian_economy.sectors_and_national_income",
+              "file": "confusion_busters/economy/national_income_and_sectors/economic_sectors_and_employment.json",
+              "id": "cb_economy_national_income_and_sectors_economic_sectors_and_employment"
+            },
+            "growth_development_and_planning": {
+              "title_en": "Economic Growth vs Development; Planning Institutions",
+              "title_hi": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ",
+              "topic_tag": "economy.indian_economy.planning_and_development",
+              "file": "confusion_busters/economy/national_income_and_sectors/growth_development_and_planning.json",
+              "id": "cb_economy_national_income_and_sectors_growth_development_and_planning"
+            }
+          }
+        },
+        "inflation_and_prices": {
+          "chapter_no": 2,
+          "title_en": "Inflation, Prices and Cost of Living",
+          "title_hi": "मुद्रास्फीति, कीमतें एवं जीवन-यापन लागत",
+          "subtopics": {
+            "inflation_and_price_indices": {
+              "title_en": "CPI vs WPI vs GDP Deflator",
+              "title_hi": "CPI बनाम WPI बनाम GDP डिफ्लेटर",
+              "topic_tag": "economy.indian_economy.inflation_and_prices",
+              "file": "confusion_busters/economy/inflation_and_prices/inflation_and_price_indices.json",
+              "id": "cb_economy_inflation_and_prices_inflation_and_price_indices"
+            },
+            "causes_and_effects_of_inflation": {
+              "title_en": "Demand-Pull vs Cost-Push Inflation",
+              "title_hi": "माँग-प्रेरित बनाम लागत-प्रेरित मुद्रास्फीति",
+              "topic_tag": "economy.indian_economy.inflation_and_prices",
+              "file": "confusion_busters/economy/inflation_and_prices/causes_and_effects_of_inflation.json",
+              "id": "cb_economy_inflation_and_prices_causes_and_effects_of_inflation"
+            },
+            "inflation_control_and_monetary_policy": {
+              "title_en": "Inflation Targeting, Repo Rate and Purchasing Power",
+              "title_hi": "मुद्रास्फीति लक्ष्य, रेपो दर एवं क्रय शक्ति",
+              "topic_tag": "economy.financial_system.money_market_and_monetary_policy",
+              "file": "confusion_busters/economy/inflation_and_prices/inflation_control_and_monetary_policy.json",
+              "id": "cb_economy_inflation_and_prices_inflation_control_and_monetary_policy"
+            }
+          }
+        },
+        "planning_and_development": {
+          "chapter_no": 3,
+          "title_en": "Economic Planning, Poverty and Employment",
+          "title_hi": "आर्थिक योजना, गरीबी एवं रोजगार",
+          "subtopics": {
+            "planning_institutions_and_models": {
+              "title_en": "Planning Commission vs NITI Aayog",
+              "title_hi": "योजना आयोग बनाम नीति आयोग",
+              "topic_tag": "economy.indian_economy.planning_and_development",
+              "file": "confusion_busters/economy/planning_and_development/planning_institutions_and_models.json",
+              "id": "cb_economy_planning_and_development_planning_institutions_and_models"
+            },
+            "poverty_inequality_and_human_development": {
+              "title_en": "GDP vs HDI vs Poverty and Inequality",
+              "title_hi": "GDP बनाम HDI बनाम गरीबी एवं असमानता",
+              "topic_tag": "economy.indian_economy.economic_concepts",
+              "file": "confusion_busters/economy/planning_and_development/poverty_inequality_and_human_development.json",
+              "id": "cb_economy_planning_and_development_poverty_inequality_and_human_development"
+            },
+            "employment_labour_and_demographic_dividend": {
+              "title_en": "Labour Force vs Workforce vs Unemployment Rate",
+              "title_hi": "श्रम बल बनाम कार्यबल बनाम बेरोजगारी दर",
+              "topic_tag": "economy.indian_economy.economic_concepts",
+              "file": "confusion_busters/economy/planning_and_development/employment_labour_and_demographic_dividend.json",
+              "id": "cb_economy_planning_and_development_employment_labour_and_demographic_dividend"
+            }
+          }
+        },
+        "agriculture_and_land_reforms": {
+          "chapter_no": 4,
+          "title_en": "Indian Agriculture, Land and Rural Economy",
+          "title_hi": "भारतीय कृषि, भूमि एवं ग्रामीण अर्थव्यवस्था",
+          "subtopics": {
+            "cropping_irrigation_and_inputs": {
+              "title_en": "Food Crops vs Cash Crops; Irrigation Choices",
+              "title_hi": "खाद्य फसल बनाम नकदी फसल; सिंचाई विकल्प",
+              "topic_tag": "economy.indian_economy.agriculture_and_land_reforms",
+              "file": "confusion_busters/economy/agriculture_and_land_reforms/cropping_irrigation_and_inputs.json",
+              "id": "cb_economy_agriculture_and_land_reforms_cropping_irrigation_and_inputs"
+            },
+            "land_reforms_and_tenancy": {
+              "title_en": "Land Ceiling vs Tenancy Reform vs Consolidation",
+              "title_hi": "भूमि सीमा बनाम काश्तकारी सुधार बनाम चकबंदी",
+              "topic_tag": "economy.indian_economy.agriculture_and_land_reforms",
+              "file": "confusion_busters/economy/agriculture_and_land_reforms/land_reforms_and_tenancy.json",
+              "id": "cb_economy_agriculture_and_land_reforms_land_reforms_and_tenancy"
+            },
+            "agricultural_markets_and_support": {
+              "title_en": "MSP vs Procurement vs PDS",
+              "title_hi": "MSP बनाम सरकारी खरीद बनाम PDS",
+              "topic_tag": "economy.indian_economy.agriculture_and_land_reforms",
+              "file": "confusion_busters/economy/agriculture_and_land_reforms/agricultural_markets_and_support.json",
+              "id": "cb_economy_agriculture_and_land_reforms_agricultural_markets_and_support"
+            }
+          }
+        },
+        "industry_and_development": {
+          "chapter_no": 5,
+          "title_en": "Industry, Infrastructure and Development",
+          "title_hi": "उद्योग, अवसंरचना एवं विकास",
+          "subtopics": {
+            "industrial_sectors_and_msmes": {
+              "title_en": "Manufacturing vs Services; MSME Role",
+              "title_hi": "विनिर्माण बनाम सेवाएँ; MSME की भूमिका",
+              "topic_tag": "economy.indian_economy.industry_and_development",
+              "file": "confusion_busters/economy/industry_and_development/industrial_sectors_and_msmes.json",
+              "id": "cb_economy_industry_and_development_industrial_sectors_and_msmes"
+            },
+            "infrastructure_and_public_private_partnership": {
+              "title_en": "Public Infrastructure vs PPP vs Privatization",
+              "title_hi": "सार्वजनिक अवसंरचना बनाम PPP बनाम निजीकरण",
+              "topic_tag": "economy.indian_economy.industry_and_development",
+              "file": "confusion_busters/economy/industry_and_development/infrastructure_and_public_private_partnership.json",
+              "id": "cb_economy_industry_and_development_infrastructure_and_public_private_partnership"
+            },
+            "industrial_policy_and_regional_development": {
+              "title_en": "Balanced Regional Growth and Industrial Policy",
+              "title_hi": "संतुलित क्षेत्रीय वृद्धि एवं औद्योगिक नीति",
+              "topic_tag": "economy.indian_economy.industry_and_development",
+              "file": "confusion_busters/economy/industry_and_development/industrial_policy_and_regional_development.json",
+              "id": "cb_economy_industry_and_development_industrial_policy_and_regional_development"
+            }
+          }
+        },
+        "poverty_employment_and_schemes": {
+          "chapter_no": 6,
+          "title_en": "Poverty, Employment and Public Programmes",
+          "title_hi": "गरीबी, रोजगार एवं सार्वजनिक योजनाएँ",
+          "subtopics": {
+            "poverty_unemployment_and_livelihoods": {
+              "title_en": "Open vs Disguised vs Seasonal Unemployment",
+              "title_hi": "खुली बनाम छिपी बनाम मौसमी बेरोजगारी",
+              "topic_tag": "economy.indian_economy.economic_concepts",
+              "file": "confusion_busters/economy/poverty_employment_and_schemes/poverty_unemployment_and_livelihoods.json",
+              "id": "cb_economy_poverty_employment_and_schemes_poverty_unemployment_and_livelihoods"
+            },
+            "government_schemes_and_delivery": {
+              "title_en": "Cash Transfer vs In-kind Benefit vs Public Works",
+              "title_hi": "नकद हस्तांतरण बनाम वस्तु लाभ बनाम सार्वजनिक कार्य",
+              "topic_tag": "economy.indian_economy.government_schemes",
+              "file": "confusion_busters/economy/poverty_employment_and_schemes/government_schemes_and_delivery.json",
+              "id": "cb_economy_poverty_employment_and_schemes_government_schemes_and_delivery"
+            },
+            "social_protection_and_financial_inclusion": {
+              "title_en": "Insurance vs Pension vs Credit Support",
+              "title_hi": "बीमा बनाम पेंशन बनाम ऋण सहायता",
+              "topic_tag": "economy.indian_economy.government_schemes",
+              "file": "confusion_busters/economy/poverty_employment_and_schemes/social_protection_and_financial_inclusion.json",
+              "id": "cb_economy_poverty_employment_and_schemes_social_protection_and_financial_inclusion"
+            }
+          }
+        },
+        "banking_credit_and_monetary_policy": {
+          "chapter_no": 7,
+          "title_en": "Banking, Credit and Monetary Policy",
+          "title_hi": "बैंकिंग, ऋण एवं मौद्रिक नीति",
+          "subtopics": {
+            "commercial_banks_and_credit": {
+              "title_en": "RBI vs Commercial Banks vs NBFCs",
+              "title_hi": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC",
+              "topic_tag": "economy.financial_system.banking_and_credit",
+              "file": "confusion_busters/economy/banking_credit_and_monetary_policy/commercial_banks_and_credit.json",
+              "id": "cb_economy_banking_credit_and_monetary_policy_commercial_banks_and_credit"
+            },
+            "money_market_and_monetary_instruments": {
+              "title_en": "Call Money vs Treasury Bills vs Bonds",
+              "title_hi": "कॉल मनी बनाम ट्रेजरी बिल बनाम बॉन्ड",
+              "topic_tag": "economy.financial_system.money_market_and_monetary_policy",
+              "file": "confusion_busters/economy/banking_credit_and_monetary_policy/money_market_and_monetary_instruments.json",
+              "id": "cb_economy_banking_credit_and_monetary_policy_money_market_and_monetary_instruments"
+            },
+            "monetary_policy_and_credit": {
+              "title_en": "Repo vs CRR vs Open Market Operations",
+              "title_hi": "रेपो बनाम CRR बनाम खुले बाजार परिचालन",
+              "topic_tag": "economy.financial_system.money_market_and_monetary_policy",
+              "file": "confusion_busters/economy/banking_credit_and_monetary_policy/monetary_policy_and_credit.json",
+              "id": "cb_economy_banking_credit_and_monetary_policy_monetary_policy_and_credit"
+            }
+          }
+        },
+        "public_finance_and_budget": {
+          "chapter_no": 8,
+          "title_en": "Public Finance, Budget and Fiscal Policy",
+          "title_hi": "सार्वजनिक वित्त, बजट एवं राजकोषीय नीति",
+          "subtopics": {
+            "budget_receipts_and_expenditure": {
+              "title_en": "Revenue vs Capital Receipts and Expenditure",
+              "title_hi": "राजस्व बनाम पूँजीगत प्राप्तियाँ एवं व्यय",
+              "topic_tag": "economy.public_finance.budget_and_fiscal_policy",
+              "file": "confusion_busters/economy/public_finance_and_budget/budget_receipts_and_expenditure.json",
+              "id": "cb_economy_public_finance_and_budget_budget_receipts_and_expenditure"
+            },
+            "deficits_and_fiscal_rules": {
+              "title_en": "Fiscal Deficit vs Revenue Deficit vs Primary Deficit",
+              "title_hi": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा",
+              "topic_tag": "economy.public_finance.budget_and_fiscal_policy",
+              "file": "confusion_busters/economy/public_finance_and_budget/deficits_and_fiscal_rules.json",
+              "id": "cb_economy_public_finance_and_budget_deficits_and_fiscal_rules"
+            },
+            "fiscal_federalism_and_finance_commission": {
+              "title_en": "Union Budget vs State Budget; Finance Commission",
+              "title_hi": "केंद्रीय बजट बनाम राज्य बजट; वित्त आयोग",
+              "topic_tag": "economy.public_finance.budget_and_fiscal_policy",
+              "file": "confusion_busters/economy/public_finance_and_budget/fiscal_federalism_and_finance_commission.json",
+              "id": "cb_economy_public_finance_and_budget_fiscal_federalism_and_finance_commission"
+            }
+          }
+        },
+        "taxation_trade_and_global_economy": {
+          "chapter_no": 9,
+          "title_en": "Taxation, Trade and the Global Economy",
+          "title_hi": "कराधान, व्यापार एवं वैश्विक अर्थव्यवस्था",
+          "subtopics": {
+            "direct_vs_indirect_taxes": {
+              "title_en": "Direct Tax vs Indirect Tax",
+              "title_hi": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर",
+              "topic_tag": "economy.public_finance.taxation",
+              "file": "confusion_busters/economy/taxation_trade_and_global_economy/direct_vs_indirect_taxes.json",
+              "id": "cb_economy_taxation_trade_and_global_economy_direct_vs_indirect_taxes"
+            },
+            "gst_and_tax_federalism": {
+              "title_en": "CGST vs SGST vs IGST",
+              "title_hi": "CGST बनाम SGST बनाम IGST",
+              "topic_tag": "economy.public_finance.taxation",
+              "file": "confusion_busters/economy/taxation_trade_and_global_economy/gst_and_tax_federalism.json",
+              "id": "cb_economy_taxation_trade_and_global_economy_gst_and_tax_federalism"
+            },
+            "international_trade_and_balance_of_payments": {
+              "title_en": "Trade, Balance of Payments and Global Institutions",
+              "title_hi": "व्यापार, भुगतान संतुलन एवं वैश्विक संस्थाएँ",
+              "topic_tag": "economy.international_economy.international_organizations",
+              "file": "confusion_busters/economy/taxation_trade_and_global_economy/international_trade_and_balance_of_payments.json",
+              "id": "cb_economy_taxation_trade_and_global_economy_international_trade_and_balance_of_payments"
+            }
+          }
+        },
+        "bihar_economy_and_regional_development": {
+          "chapter_no": 10,
+          "title_en": "Bihar Economy: Agriculture, Industry and Connectivity",
+          "title_hi": "बिहार अर्थव्यवस्था: कृषि, उद्योग एवं संपर्क",
+          "subtopics": {
+            "bihar_economic_history_and_state_formation": {
+              "title_en": "Undivided Bihar vs Bihar after Jharkhand Formation",
+              "title_hi": "अविभाजित बिहार बनाम झारखंड गठन के बाद बिहार",
+              "topic_tag": "economy.bihar_economy.regional_economic_history",
+              "file": "confusion_busters/economy/bihar_economy_and_regional_development/bihar_economic_history_and_state_formation.json",
+              "id": "cb_economy_bihar_economy_and_regional_development_bihar_economic_history_and_state_formation"
+            },
+            "bihar_agriculture_and_rural_economy": {
+              "title_en": "Bihar's Agriculture, Flood Risk and Rural Livelihoods",
+              "title_hi": "बिहार की कृषि, बाढ़ जोखिम एवं ग्रामीण आजीविका",
+              "topic_tag": "economy.bihar_economy.industry_and_transport",
+              "file": "confusion_busters/economy/bihar_economy_and_regional_development/bihar_agriculture_and_rural_economy.json",
+              "id": "cb_economy_bihar_economy_and_regional_development_bihar_agriculture_and_rural_economy"
+            },
+            "bihar_industry_transport_and_connectivity": {
+              "title_en": "Bihar's Industry vs Transport and Market Connectivity",
+              "title_hi": "बिहार का उद्योग बनाम परिवहन एवं बाजार संपर्क",
+              "topic_tag": "economy.bihar_economy.industry_and_transport",
+              "file": "confusion_busters/economy/bihar_economy_and_regional_development/bihar_industry_transport_and_connectivity.json",
+              "id": "cb_economy_bihar_economy_and_regional_development_bihar_industry_transport_and_connectivity"
+            }
+          }
+        }
+      }
+    },
+    "geography": {
+      "title_en": "Geography",
+      "title_hi": "भूगोल",
+      "chapters": {
+        "earth_structure_and_landforms": {
+          "chapter_no": 1,
+          "title_en": "Physical Geography: Earth, Rocks & Landforms",
+          "title_hi": "भौतिक भूगोल: पृथ्वी, चट्टानें एवं स्थलरूप",
+          "subtopics": {
+            "earth_layers_and_rocks": {
+              "title_en": "Earth's Layers, Minerals and Rock Cycle",
+              "title_hi": "पृथ्वी की परतें, खनिज एवं शैल चक्र",
+              "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+              "file": "confusion_busters/geography/earth_structure_and_landforms/earth_layers_and_rocks.json",
+              "id": "cb_geography_earth_structure_and_landforms_earth_layers_and_rocks"
+            },
+            "plate_tectonics_and_landforms": {
+              "title_en": "Plate Boundaries, Earthquakes and Mountains",
+              "title_hi": "प्लेट सीमाएँ, भूकंप एवं पर्वत",
+              "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+              "file": "confusion_busters/geography/earth_structure_and_landforms/plate_tectonics_and_landforms.json",
+              "id": "cb_geography_earth_structure_and_landforms_plate_tectonics_and_landforms"
+            },
+            "latitude_longitude_and_time": {
+              "title_en": "Latitude, Longitude and Indian Standard Time",
+              "title_hi": "अक्षांश, देशांतर एवं भारतीय मानक समय",
+              "topic_tag": "geography.cartography.maps_and_indian_regions",
+              "file": "confusion_busters/geography/earth_structure_and_landforms/latitude_longitude_and_time.json",
+              "id": "cb_geography_earth_structure_and_landforms_latitude_longitude_and_time"
+            }
+          }
+        },
+        "indian_physiography": {
+          "chapter_no": 2,
+          "title_en": "India's Physical Regions and Coasts",
+          "title_hi": "भारत के भौतिक प्रदेश एवं तट",
+          "subtopics": {
+            "himalayas_and_northern_plains": {
+              "title_en": "Himalayas vs Northern Plains",
+              "title_hi": "हिमालय बनाम उत्तरी मैदान",
+              "topic_tag": "geography.indian_geography.regions_and_features",
+              "file": "confusion_busters/geography/indian_physiography/himalayas_and_northern_plains.json",
+              "id": "cb_geography_indian_physiography_himalayas_and_northern_plains"
+            },
+            "peninsular_plateau_and_desert": {
+              "title_en": "Peninsular Plateau vs Indian Desert",
+              "title_hi": "प्रायद्वीपीय पठार बनाम भारतीय मरुस्थल",
+              "topic_tag": "geography.indian_geography.regions_and_features",
+              "file": "confusion_busters/geography/indian_physiography/peninsular_plateau_and_desert.json",
+              "id": "cb_geography_indian_physiography_peninsular_plateau_and_desert"
+            },
+            "coastal_plains_and_islands": {
+              "title_en": "Western Coast vs Eastern Coast and Islands",
+              "title_hi": "पश्चिमी तट बनाम पूर्वी तट एवं द्वीप",
+              "topic_tag": "geography.indian_geography.regions_and_features",
+              "file": "confusion_busters/geography/indian_physiography/coastal_plains_and_islands.json",
+              "id": "cb_geography_indian_physiography_coastal_plains_and_islands"
+            }
+          }
+        },
+        "indian_rivers_and_drainage": {
+          "chapter_no": 3,
+          "title_en": "India's Rivers, Drainage and Water Systems",
+          "title_hi": "भारत की नदियाँ, अपवाह एवं जल प्रणालियाँ",
+          "subtopics": {
+            "himalayan_vs_peninsular_rivers": {
+              "title_en": "Himalayan Rivers vs Peninsular Rivers",
+              "title_hi": "हिमालयी नदियाँ बनाम प्रायद्वीपीय नदियाँ",
+              "topic_tag": "geography.physical_geography.rivers_and_drainage",
+              "file": "confusion_busters/geography/indian_rivers_and_drainage/himalayan_vs_peninsular_rivers.json",
+              "id": "cb_geography_indian_rivers_and_drainage_himalayan_vs_peninsular_rivers"
+            },
+            "indus_ganga_brahmaputra_systems": {
+              "title_en": "Indus vs Ganga vs Brahmaputra Systems",
+              "title_hi": "सिंधु बनाम गंगा बनाम ब्रह्मपुत्र नदी प्रणालियाँ",
+              "topic_tag": "geography.physical_geography.rivers_and_drainage",
+              "file": "confusion_busters/geography/indian_rivers_and_drainage/indus_ganga_brahmaputra_systems.json",
+              "id": "cb_geography_indian_rivers_and_drainage_indus_ganga_brahmaputra_systems"
+            },
+            "rivers_lakes_dams_and_water": {
+              "title_en": "Deltas vs Estuaries; Lakes and Water Management",
+              "title_hi": "डेल्टा बनाम ज्वारनदमुख; झीलें एवं जल प्रबंधन",
+              "topic_tag": "geography.physical_geography.rivers_climate_and_disasters",
+              "file": "confusion_busters/geography/indian_rivers_and_drainage/rivers_lakes_dams_and_water.json",
+              "id": "cb_geography_indian_rivers_and_drainage_rivers_lakes_dams_and_water"
+            }
+          }
+        },
+        "indian_climate_and_weather": {
+          "chapter_no": 4,
+          "title_en": "India's Climate, Monsoon and Hazards",
+          "title_hi": "भारत की जलवायु, मानसून एवं आपदाएँ",
+          "subtopics": {
+            "monsoon_mechanism_and_seasons": {
+              "title_en": "Monsoon Mechanism and India's Seasons",
+              "title_hi": "मानसून की प्रक्रिया एवं भारत की ऋतुएँ",
+              "topic_tag": "geography.physical_geography.climate_and_atmosphere",
+              "file": "confusion_busters/geography/indian_climate_and_weather/monsoon_mechanism_and_seasons.json",
+              "id": "cb_geography_indian_climate_and_weather_monsoon_mechanism_and_seasons"
+            },
+            "rainfall_cyclones_and_disasters": {
+              "title_en": "Flood vs Drought vs Cyclone",
+              "title_hi": "बाढ़ बनाम सूखा बनाम चक्रवात",
+              "topic_tag": "geography.physical_geography.rivers_climate_and_disasters",
+              "file": "confusion_busters/geography/indian_climate_and_weather/rainfall_cyclones_and_disasters.json",
+              "id": "cb_geography_indian_climate_and_weather_rainfall_cyclones_and_disasters"
+            },
+            "atmosphere_and_seasons": {
+              "title_en": "Rotation vs Revolution; Atmosphere and Seasons",
+              "title_hi": "घूर्णन बनाम परिक्रमण; वायुमंडल एवं ऋतुएँ",
+              "topic_tag": "geography.astronomy.earth_and_universe",
+              "file": "confusion_busters/geography/indian_climate_and_weather/atmosphere_and_seasons.json",
+              "id": "cb_geography_indian_climate_and_weather_atmosphere_and_seasons"
+            }
+          }
+        },
+        "indian_soils_forests_agriculture": {
+          "chapter_no": 5,
+          "title_en": "India's Soils, Forests and Agriculture",
+          "title_hi": "भारत की मिट्टियाँ, वन एवं कृषि",
+          "subtopics": {
+            "indian_soil_types": {
+              "title_en": "Alluvial vs Black vs Red and Laterite Soils",
+              "title_hi": "जलोढ़ बनाम काली बनाम लाल एवं लैटेराइट मिट्टी",
+              "topic_tag": "geography.environment.soils_forests_and_land_use",
+              "file": "confusion_busters/geography/indian_soils_forests_agriculture/indian_soil_types.json",
+              "id": "cb_geography_indian_soils_forests_agriculture_indian_soil_types"
+            },
+            "natural_vegetation_and_conservation": {
+              "title_en": "Evergreen vs Deciduous vs Thorn Forests",
+              "title_hi": "सदाबहार बनाम पर्णपाती बनाम कांटेदार वन",
+              "topic_tag": "geography.environment.soils_forests_and_land_use",
+              "file": "confusion_busters/geography/indian_soils_forests_agriculture/natural_vegetation_and_conservation.json",
+              "id": "cb_geography_indian_soils_forests_agriculture_natural_vegetation_and_conservation"
+            },
+            "indian_crops_and_seasons": {
+              "title_en": "Kharif vs Rabi vs Zaid Crops",
+              "title_hi": "खरीफ बनाम रबी बनाम जायद फसलें",
+              "topic_tag": "geography.environment.soils_forests_and_land_use",
+              "file": "confusion_busters/geography/indian_soils_forests_agriculture/indian_crops_and_seasons.json",
+              "id": "cb_geography_indian_soils_forests_agriculture_indian_crops_and_seasons"
+            }
+          }
+        },
+        "indian_minerals_energy_industry": {
+          "chapter_no": 6,
+          "title_en": "India's Minerals, Energy and Industries",
+          "title_hi": "भारत के खनिज, ऊर्जा एवं उद्योग",
+          "subtopics": {
+            "mineral_resources_and_distribution": {
+              "title_en": "Iron Ore vs Coal vs Petroleum Resources",
+              "title_hi": "लौह अयस्क बनाम कोयला बनाम पेट्रोलियम संसाधन",
+              "topic_tag": "geography.economic_geography.minerals_and_resources",
+              "file": "confusion_busters/geography/indian_minerals_energy_industry/mineral_resources_and_distribution.json",
+              "id": "cb_geography_indian_minerals_energy_industry_mineral_resources_and_distribution"
+            },
+            "conventional_and_renewable_energy": {
+              "title_en": "Coal vs Hydropower vs Solar and Wind",
+              "title_hi": "कोयला बनाम जलविद्युत बनाम सौर एवं पवन ऊर्जा",
+              "topic_tag": "geography.economic_geography.minerals_and_resources",
+              "file": "confusion_busters/geography/indian_minerals_energy_industry/conventional_and_renewable_energy.json",
+              "id": "cb_geography_indian_minerals_energy_industry_conventional_and_renewable_energy"
+            },
+            "industry_location_and_transport": {
+              "title_en": "Why Industries Locate Where They Do",
+              "title_hi": "उद्योग विशेष स्थानों पर क्यों लगते हैं?",
+              "topic_tag": "geography.economic_geography.minerals_and_resources",
+              "file": "confusion_busters/geography/indian_minerals_energy_industry/industry_location_and_transport.json",
+              "id": "cb_geography_indian_minerals_energy_industry_industry_location_and_transport"
+            }
+          }
+        },
+        "population_states_and_maps": {
+          "chapter_no": 7,
+          "title_en": "Population, States and Reading Maps",
+          "title_hi": "जनसंख्या, राज्य एवं मानचित्र-पठन",
+          "subtopics": {
+            "population_and_settlement": {
+              "title_en": "Population Density vs Growth vs Migration",
+              "title_hi": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास",
+              "topic_tag": "geography.human_geography.population_and_settlement",
+              "file": "confusion_busters/geography/population_states_and_maps/population_and_settlement.json",
+              "id": "cb_geography_population_states_and_maps_population_and_settlement"
+            },
+            "indian_states_ut_and_regions": {
+              "title_en": "States vs Union Territories and India's Regions",
+              "title_hi": "राज्य बनाम केंद्रशासित प्रदेश एवं भारत के क्षेत्र",
+              "topic_tag": "geography.indian_geography.states_and_union_territories",
+              "file": "confusion_busters/geography/population_states_and_maps/indian_states_ut_and_regions.json",
+              "id": "cb_geography_population_states_and_maps_indian_states_ut_and_regions"
+            },
+            "maps_scale_and_directions": {
+              "title_en": "Map Scale vs Direction vs Grid References",
+              "title_hi": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ",
+              "topic_tag": "geography.cartography.maps_and_indian_regions",
+              "file": "confusion_busters/geography/population_states_and_maps/maps_scale_and_directions.json",
+              "id": "cb_geography_population_states_and_maps_maps_scale_and_directions"
+            }
+          }
+        },
+        "bihar_geography": {
+          "chapter_no": 8,
+          "title_en": "Bihar Geography: Land, Rivers, Resources and People",
+          "title_hi": "बिहार भूगोल: भूमि, नदियाँ, संसाधन एवं जनजीवन",
+          "subtopics": {
+            "bihar_location_and_physical_regions": {
+              "title_en": "Bihar's Location, Plains and Physical Regions",
+              "title_hi": "बिहार की स्थिति, मैदान एवं भौतिक प्रदेश",
+              "topic_tag": "geography.bihar_geography.physical_features",
+              "file": "confusion_busters/geography/bihar_geography/bihar_location_and_physical_regions.json",
+              "id": "cb_geography_bihar_geography_bihar_location_and_physical_regions"
+            },
+            "bihar_rivers_floods_and_agriculture": {
+              "title_en": "Kosi vs Gandak vs Ganga in Bihar",
+              "title_hi": "बिहार में कोसी बनाम गंडक बनाम गंगा",
+              "topic_tag": "geography.bihar_geography.resources_and_surveys",
+              "file": "confusion_busters/geography/bihar_geography/bihar_rivers_floods_and_agriculture.json",
+              "id": "cb_geography_bihar_geography_bihar_rivers_floods_and_agriculture"
+            },
+            "bihar_resources_and_land_use": {
+              "title_en": "Bihar's Resources, Land Use and Transport Links",
+              "title_hi": "बिहार के संसाधन, भूमि उपयोग एवं परिवहन संपर्क",
+              "topic_tag": "geography.bihar_geography.resources_and_surveys",
+              "file": "confusion_busters/geography/bihar_geography/bihar_resources_and_land_use.json",
+              "id": "cb_geography_bihar_geography_bihar_resources_and_land_use"
+            }
+          }
+        }
+      }
+    },
+    "history": {
+      "title_en": "History",
+      "title_hi": "इतिहास",
+      "chapters": {
+        "indus_and_vedic": {
+          "chapter_no": 1,
+          "title_en": "Indus Valley Civilization & Vedic Age",
+          "title_hi": "सिंधु घाटी सभ्यता एवं वैदिक काल",
+          "subtopics": {
+            "indus_valley_civilization": {
+              "title_en": "Indus Valley Civilization: What Makes It Different?",
+              "title_hi": "सिंधु घाटी सभ्यता: इसे अलग क्या बनाता है?",
+              "topic_tag": "history.ancient_india.ancient_civilizations",
+              "file": "confusion_busters/history/indus_and_vedic/indus_valley_civilization.json",
+              "id": "cb_history_indus_and_vedic_indus_valley_civilization"
+            },
+            "vedic_age_and_literature": {
+              "title_en": "Early Vedic and Later Vedic: The Main Changes",
+              "title_hi": "प्रारंभिक एवं उत्तर वैदिक काल: मुख्य बदलाव",
+              "topic_tag": "history.ancient_india.ancient_civilizations",
+              "file": "confusion_busters/history/indus_and_vedic/vedic_age_and_literature.json",
+              "id": "cb_history_indus_and_vedic_vedic_age_and_literature"
+            },
+            "later_vedic_and_mahajanapadas": {
+              "title_en": "Mahajanapadas, Republics & Magadha's Rise",
+              "title_hi": "महाजनपद, गण-संघ एवं मगध का उदय",
+              "topic_tag": "history.ancient_india.magadh_and_bihar",
+              "file": "confusion_busters/history/indus_and_vedic/later_vedic_and_mahajanapadas.json",
+              "id": "cb_history_indus_and_vedic_later_vedic_and_mahajanapadas"
+            }
+          }
+        },
+        "buddhism_jainism_mahajanapadas": {
+          "chapter_no": 2,
+          "title_en": "Buddhism, Jainism & Rise of Magadha",
+          "title_hi": "बौद्ध धर्म, जैन धर्म एवं मगध का उदय",
+          "subtopics": {
+            "buddhism": {
+              "title_en": "Buddhism & Jainism: Similar Questions, Different Paths",
+              "title_hi": "बौद्ध एवं जैन धर्म: मिलते प्रश्न, अलग मार्ग",
+              "topic_tag": "history.ancient_india.religions_and_sites",
+              "file": "confusion_busters/history/buddhism_jainism_mahajanapadas/buddhism.json",
+              "id": "cb_history_buddhism_jainism_mahajanapadas_buddhism"
+            },
+            "jainism": {
+              "title_en": "Jain Sects & the Five Vows",
+              "title_hi": "जैन संप्रदाय एवं पाँच महाव्रत",
+              "topic_tag": "history.ancient_india.religions_and_sites",
+              "file": "confusion_busters/history/buddhism_jainism_mahajanapadas/jainism.json",
+              "id": "cb_history_buddhism_jainism_mahajanapadas_jainism"
+            },
+            "magadha_empire_nandas_mauryas": {
+              "title_en": "Nanda & Maurya: Two Successive Magadhan Dynasties",
+              "title_hi": "नंद एवं मौर्य: मगध के दो क्रमिक राजवंश",
+              "topic_tag": "history.ancient_india.magadh_and_bihar",
+              "file": "confusion_busters/history/buddhism_jainism_mahajanapadas/magadha_empire_nandas_mauryas.json",
+              "id": "cb_history_buddhism_jainism_mahajanapadas_magadha_empire_nandas_mauryas"
+            }
+          }
+        },
+        "maurya_and_gupta": {
+          "chapter_no": 3,
+          "title_en": "Mauryan & Gupta Empires",
+          "title_hi": "मौर्य एवं गुप्त साम्राज्य",
+          "subtopics": {
+            "ashoka_dhamma_and_edicts": {
+              "title_en": "Ashoka Before and After the Kalinga War",
+              "title_hi": "कलिंग युद्ध से पहले और बाद के अशोक",
+              "topic_tag": "history.ancient_india.magadh_and_bihar",
+              "file": "confusion_busters/history/maurya_and_gupta/ashoka_dhamma_and_edicts.json",
+              "id": "cb_history_maurya_and_gupta_ashoka_dhamma_and_edicts"
+            },
+            "gupta_empire_golden_age": {
+              "title_en": "Gupta Rule vs Mauryan Rule",
+              "title_hi": "गुप्त शासन बनाम मौर्य शासन",
+              "topic_tag": "history.ancient_india.ancient_civilizations",
+              "file": "confusion_busters/history/maurya_and_gupta/gupta_empire_golden_age.json",
+              "id": "cb_history_maurya_and_gupta_gupta_empire_golden_age"
+            },
+            "post_gupta_harsha_and_south_india": {
+              "title_en": "Harsha, Chalukyas & Pallavas: North and South",
+              "title_hi": "हर्ष, चालुक्य एवं पल्लव: उत्तर और दक्षिण",
+              "topic_tag": "history.ancient_india.ancient_civilizations",
+              "file": "confusion_busters/history/maurya_and_gupta/post_gupta_harsha_and_south_india.json",
+              "id": "cb_history_maurya_and_gupta_post_gupta_harsha_and_south_india"
+            },
+            "ancient_bihar_and_patna_history": {
+              "title_en": "Ancient Bihar: Rajgir, Pataliputra, Vaishali & Nalanda",
+              "title_hi": "प्राचीन बिहार: राजगीर, पाटलिपुत्र, वैशाली एवं नालंदा",
+              "topic_tag": "history.bihar_history.patna_and_regional_history",
+              "file": "confusion_busters/history/maurya_and_gupta/ancient_bihar_and_patna_history.json",
+              "id": "cb_history_maurya_and_gupta_ancient_bihar_and_patna_history"
+            }
+          }
+        },
+        "sultanate_and_bhakti": {
+          "chapter_no": 4,
+          "title_en": "Delhi Sultanate, Vijayanagara & Bhakti Movement",
+          "title_hi": "दिल्ली सल्तनत, विजयनगर एवं भक्ति आंदोलन",
+          "subtopics": {
+            "delhi_sultanate": {
+              "title_en": "Delhi Sultanate Dynasties: Who Came When?",
+              "title_hi": "दिल्ली सल्तनत के वंश: कौन कब आया?",
+              "topic_tag": "history.medieval_india.medieval_states_and_society",
+              "file": "confusion_busters/history/sultanate_and_bhakti/delhi_sultanate.json",
+              "id": "cb_history_sultanate_and_bhakti_delhi_sultanate"
+            },
+            "vijayanagara_and_bahmani": {
+              "title_en": "Vijayanagara and Bahmani: Deccan Rivals",
+              "title_hi": "विजयनगर एवं बहमनी: दक्कन की प्रतिद्वंद्वी शक्तियाँ",
+              "topic_tag": "history.medieval_india.medieval_states_and_society",
+              "file": "confusion_busters/history/sultanate_and_bhakti/vijayanagara_and_bahmani.json",
+              "id": "cb_history_sultanate_and_bhakti_vijayanagara_and_bahmani"
+            },
+            "bhakti_movement": {
+              "title_en": "Bhakti: Nirguna and Saguna Paths",
+              "title_hi": "भक्ति: निर्गुण एवं सगुण मार्ग",
+              "topic_tag": "history.medieval_india.medieval_states_and_society",
+              "file": "confusion_busters/history/sultanate_and_bhakti/bhakti_movement.json",
+              "id": "cb_history_sultanate_and_bhakti_bhakti_movement"
+            },
+            "sufi_movement_and_mughal_rise": {
+              "title_en": "Sufi Orders: Chishti and Suhrawardi",
+              "title_hi": "सूफ़ी सिलसिले: चिश्ती एवं सुहरावर्दी",
+              "topic_tag": "history.medieval_india.mughal_empire",
+              "file": "confusion_busters/history/sultanate_and_bhakti/sufi_movement_and_mughal_rise.json",
+              "id": "cb_history_sultanate_and_bhakti_sufi_movement_and_mughal_rise"
+            }
+          }
+        },
+        "mughal_and_maratha": {
+          "chapter_no": 5,
+          "title_en": "Mughal & Maratha Empires",
+          "title_hi": "मुगल एवं मराठा साम्राज्य",
+          "subtopics": {
+            "mughal_empire_babur_humayun": {
+              "title_en": "Mughals and Sur Dynasty: A Changing Throne",
+              "title_hi": "मुगल एवं सूर वंश: बदलती सत्ता",
+              "topic_tag": "history.medieval_india.mughal_empire",
+              "file": "confusion_busters/history/mughal_and_maratha/mughal_empire_babur_humayun.json",
+              "id": "cb_history_mughal_and_maratha_mughal_empire_babur_humayun"
+            },
+            "akbar_administration_and_religious_policy": {
+              "title_en": "Mansabdari: Zat Rank vs Sawar Rank",
+              "title_hi": "मनसबदारी: जात पद बनाम सवार पद",
+              "topic_tag": "history.medieval_india.mughal_empire",
+              "file": "confusion_busters/history/mughal_and_maratha/akbar_administration_and_religious_policy.json",
+              "id": "cb_history_mughal_and_maratha_akbar_administration_and_religious_policy"
+            },
+            "maratha_empire_shivaji": {
+              "title_en": "Ashtapradhan: Peshwa and Amatya",
+              "title_hi": "अष्टप्रधान: पेशवा एवं अमात्य",
+              "topic_tag": "history.medieval_india.medieval_states_and_society",
+              "file": "confusion_busters/history/mughal_and_maratha/maratha_empire_shivaji.json",
+              "id": "cb_history_mughal_and_maratha_maratha_empire_shivaji"
+            },
+            "later_mughals_and_mughal_decline": {
+              "title_en": "Jahangir, Shah Jahan & Aurangzeb: The Differences",
+              "title_hi": "जहाँगीर, शाहजहाँ एवं औरंगज़ेब: मुख्य अंतर",
+              "topic_tag": "history.medieval_india.mughal_empire",
+              "file": "confusion_busters/history/mughal_and_maratha/later_mughals_and_mughal_decline.json",
+              "id": "cb_history_mughal_and_maratha_later_mughals_and_mughal_decline"
+            }
+          }
+        },
+        "british_expansion_1857": {
+          "chapter_no": 6,
+          "title_en": "British Expansion & the Revolt of 1857",
+          "title_hi": "ब्रिटिश विस्तार एवं 1857 का विद्रोह",
+          "subtopics": {
+            "european_companies_and_battles": {
+              "title_en": "Plassey and Buxar: Two Battles, Different Results",
+              "title_hi": "प्लासी और बक्सर: दो युद्ध, अलग परिणाम",
+              "topic_tag": "history.colonial_india.european_companies",
+              "file": "confusion_busters/history/british_expansion_1857/european_companies_and_battles.json",
+              "id": "cb_history_british_expansion_1857_european_companies_and_battles"
+            },
+            "company_policies_and_land_revenue": {
+              "title_en": "Subsidiary Alliance vs Doctrine of Lapse",
+              "title_hi": "सहायक संधि बनाम व्यपगत सिद्धांत",
+              "topic_tag": "history.colonial_india.economic_impact",
+              "file": "confusion_busters/history/british_expansion_1857/company_policies_and_land_revenue.json",
+              "id": "cb_history_british_expansion_1857_company_policies_and_land_revenue"
+            },
+            "revolt_of_1857_causes_and_leaders": {
+              "title_en": "Long-term Causes vs Immediate Spark of 1857",
+              "title_hi": "1857 के दीर्घकालीन कारण बनाम तात्कालिक चिंगारी",
+              "topic_tag": "history.modern_india.revolt_1857",
+              "file": "confusion_busters/history/british_expansion_1857/revolt_of_1857_causes_and_leaders.json",
+              "id": "cb_history_british_expansion_1857_revolt_of_1857_causes_and_leaders"
+            },
+            "bihar_1857_and_revolt_aftermath": {
+              "title_en": "Kunwar Singh at Jagdishpur vs Peer Ali in Patna",
+              "title_hi": "जगदीशपुर के कुँवर सिंह बनाम पटना के पीर अली",
+              "topic_tag": "history.freedom_movement.bihar_freedom_struggle",
+              "file": "confusion_busters/history/british_expansion_1857/bihar_1857_and_revolt_aftermath.json",
+              "id": "cb_history_british_expansion_1857_bihar_1857_and_revolt_aftermath"
+            }
+          }
+        },
+        "reforms_and_press": {
+          "chapter_no": 7,
+          "title_en": "Social Reform, Education & the Press",
+          "title_hi": "सामाजिक सुधार, शिक्षा एवं प्रेस",
+          "subtopics": {
+            "social_reform_movements": {
+              "title_en": "Brahmo Samaj and Arya Samaj: Two Reform Paths",
+              "title_hi": "ब्रह्म समाज एवं आर्य समाज: सुधार के दो मार्ग",
+              "topic_tag": "history.social_reform.reform_movements",
+              "file": "confusion_busters/history/reforms_and_press/social_reform_movements.json",
+              "id": "cb_history_reforms_and_press_social_reform_movements"
+            },
+            "education_and_press": {
+              "title_en": "Education Policy vs Press Control",
+              "title_hi": "शिक्षा नीति बनाम प्रेस पर नियंत्रण",
+              "topic_tag": "history.colonial_india.education_and_reform",
+              "file": "confusion_busters/history/reforms_and_press/education_and_press.json",
+              "id": "cb_history_reforms_and_press_education_and_press"
+            },
+            "tribal_peasant_resistance": {
+              "title_en": "Santhal Hul and Munda Ulgulan",
+              "title_hi": "संथाल हूल एवं मुंडा उलगुलान",
+              "topic_tag": "history.modern_india.tribal_revolts",
+              "file": "confusion_busters/history/reforms_and_press/tribal_peasant_resistance.json",
+              "id": "cb_history_reforms_and_press_tribal_peasant_resistance"
+            }
+          }
+        },
+        "early_national_movement": {
+          "chapter_no": 8,
+          "title_en": "Early Indian National Movement",
+          "title_hi": "प्रारंभिक भारतीय राष्ट्रीय आंदोलन",
+          "subtopics": {
+            "early_congress_and_moderates": {
+              "title_en": "W.C. Bonnerjee vs A.O. Hume: Different Roles",
+              "title_hi": "डब्ल्यू.सी. बनर्जी बनाम ए.ओ. ह्यूम: अलग भूमिकाएँ",
+              "topic_tag": "history.freedom_movement.early_nationalism",
+              "file": "confusion_busters/history/early_national_movement/early_congress_and_moderates.json",
+              "id": "cb_history_early_national_movement_early_congress_and_moderates"
+            },
+            "partition_and_swadeshi": {
+              "title_en": "Swadeshi and Boycott: Positive Choice and Refusal",
+              "title_hi": "स्वदेशी एवं बहिष्कार: अपनाना और छोड़ना",
+              "topic_tag": "history.freedom_movement.swadeshi_movement",
+              "file": "confusion_busters/history/early_national_movement/partition_and_swadeshi.json",
+              "id": "cb_history_early_national_movement_partition_and_swadeshi"
+            },
+            "moderates_extremists_and_reforms": {
+              "title_en": "Moderates vs Extremists: Methods and Pace",
+              "title_hi": "नरम दल बनाम गरम दल: तरीके एवं गति",
+              "topic_tag": "history.freedom_movement.constitutional_reforms",
+              "file": "confusion_busters/history/early_national_movement/moderates_extremists_and_reforms.json",
+              "id": "cb_history_early_national_movement_moderates_extremists_and_reforms"
+            }
+          }
+        },
+        "gandhian_era": {
+          "chapter_no": 9,
+          "title_en": "Gandhian Mass Movements, 1917–1934",
+          "title_hi": "गांधीवादी जन आंदोलन, 1917–1934",
+          "subtopics": {
+            "early_satyagraha_india": {
+              "title_en": "Champaran and Kheda: Two Local Satyagrahas",
+              "title_hi": "चंपारण एवं खेड़ा: दो स्थानीय सत्याग्रह",
+              "topic_tag": "history.freedom_movement.gandhian_movements",
+              "file": "confusion_busters/history/gandhian_era/early_satyagraha_india.json",
+              "id": "cb_history_gandhian_era_early_satyagraha_india"
+            },
+            "noncooperation_and_khilafat": {
+              "title_en": "Non-Cooperation and Khilafat: Connected but Different",
+              "title_hi": "असहयोग एवं खिलाफत: जुड़े हुए, पर अलग",
+              "topic_tag": "history.freedom_movement.mass_movements",
+              "file": "confusion_busters/history/gandhian_era/noncooperation_and_khilafat.json",
+              "id": "cb_history_gandhian_era_noncooperation_and_khilafat"
+            },
+            "civil_disobedience_and_salt": {
+              "title_en": "Dandi March vs Gandhi-Irwin Pact",
+              "title_hi": "दांडी मार्च बनाम गांधी-इरविन समझौता",
+              "topic_tag": "history.freedom_movement.gandhian_movements",
+              "file": "confusion_busters/history/gandhian_era/civil_disobedience_and_salt.json",
+              "id": "cb_history_gandhian_era_civil_disobedience_and_salt"
+            }
+          }
+        },
+        "freedom_final_phase": {
+          "chapter_no": 10,
+          "title_en": "Final Phase of the Freedom Struggle, 1942–1947",
+          "title_hi": "स्वाधीनता संघर्ष का अंतिम चरण, 1942–1947",
+          "subtopics": {
+            "quit_india_movement": {
+              "title_en": "Non-Cooperation and Quit India: Two Different Calls",
+              "title_hi": "असहयोग एवं भारत छोड़ो: दो अलग आह्वान",
+              "topic_tag": "history.freedom_movement.quit_india_movement",
+              "file": "confusion_busters/history/freedom_final_phase/quit_india_movement.json",
+              "id": "cb_history_freedom_final_phase_quit_india_movement"
+            },
+            "revolutionaries_and_ina": {
+              "title_en": "Bhagat Singh's Revolutionaries vs the INA",
+              "title_hi": "भगत सिंह के क्रांतिकारी बनाम आज़ाद हिंद फ़ौज",
+              "topic_tag": "history.freedom_movement.revolutionary_nationalism",
+              "file": "confusion_busters/history/freedom_final_phase/revolutionaries_and_ina.json",
+              "id": "cb_history_freedom_final_phase_revolutionaries_and_ina"
+            },
+            "toward_independence_and_partition": {
+              "title_en": "Cabinet Mission vs Mountbatten Plan",
+              "title_hi": "कैबिनेट मिशन बनाम माउंटबेटन योजना",
+              "topic_tag": "history.freedom_movement.toward_independence",
+              "file": "confusion_busters/history/freedom_final_phase/toward_independence_and_partition.json",
+              "id": "cb_history_freedom_final_phase_toward_independence_and_partition"
+            }
+          }
+        }
+      }
+    },
+    "physics": {
+      "title_en": "Physics",
+      "title_hi": "भौतिक विज्ञान",
+      "chapters": {
+        "units_and_measurement": {
+          "chapter_no": 1,
+          "title_en": "Units, Dimensions & Measuring Instruments",
+          "title_hi": "मात्रक, विमाएँ एवं मापक यंत्र",
+          "subtopics": {
+            "si_base_and_derived_units": {
+              "title_en": "Luminous Intensity (Candela) vs Luminous Flux (Lumen) & Force vs Pressure",
+              "title_hi": "ज्योति तीव्रता (कैंडेला) बनाम ज्योति फ्लक्स (ल्यूमेन) तथा बल बनाम दाब",
+              "topic_tag": "physics.measurement.units_and_instruments",
+              "file": "confusion_busters/physics/units_and_measurement/si_base_and_derived_units.json",
+              "id": "cb_physics_units_and_measurement_si_base_and_derived_units"
+            },
+            "astronomical_and_micro_units": {
+              "title_en": "Light Year vs Parsec vs AU & Angstrom vs Fermi",
+              "title_hi": "प्रकाश वर्ष बनाम पारसेक बनाम AU तथा एंगस्ट्रॉम बनाम फर्मी",
+              "topic_tag": "physics.measurement.units_and_instruments",
+              "file": "confusion_busters/physics/units_and_measurement/astronomical_and_micro_units.json",
+              "id": "cb_physics_units_and_measurement_astronomical_and_micro_units"
+            },
+            "measuring_instruments": {
+              "title_en": "Hygrometer vs Hydrometer, Barometer vs Manometer & Ammeter vs Galvanometer",
+              "title_hi": "हाइग्रोमीटर बनाम हाइड्रोमीटर, बैरोमीटर बनाम मैनोमीटर एवं अमीटर बनाम गैल्वेनोमीटर",
+              "topic_tag": "physics.measurement.units_and_instruments",
+              "file": "confusion_busters/physics/units_and_measurement/measuring_instruments.json",
+              "id": "cb_physics_units_and_measurement_measuring_instruments"
+            }
+          }
+        },
+        "motion_and_laws": {
+          "chapter_no": 2,
+          "title_en": "Motion, Force & Newton's Laws",
+          "title_hi": "गति, बल एवं न्यूटन के नियम",
+          "subtopics": {
+            "scalar_vector_distance_displacement": {
+              "title_en": "Scalar vs Vector Quantities & Distance vs Displacement",
+              "title_hi": "अदिश बनाम सदिश राशियाँ तथा दूरी बनाम विस्थापन",
+              "topic_tag": "physics.motion.kinematics",
+              "file": "confusion_busters/physics/motion_and_laws/scalar_vector_distance_displacement.json",
+              "id": "cb_physics_motion_and_laws_scalar_vector_distance_displacement"
+            },
+            "acceleration_and_motion_types": {
+              "title_en": "Uniform Linear Motion vs Uniform Circular Motion",
+              "title_hi": "एकसमान रेखीय गति बनाम एकसमान वृत्तीय गति",
+              "topic_tag": "physics.motion.kinematics",
+              "file": "confusion_busters/physics/motion_and_laws/acceleration_and_motion_types.json",
+              "id": "cb_physics_motion_and_laws_acceleration_and_motion_types"
+            },
+            "newtons_laws_inertia_momentum": {
+              "title_en": "Newton's 1st Law (Inertia) vs 2nd Law (Force) vs 3rd Law (Action-Reaction)",
+              "title_hi": "न्यूटन का प्रथम नियम (जड़त्व) बनाम द्वितीय नियम (बल) बनाम तृतीय नियम",
+              "topic_tag": "physics.mechanics.force_and_motion",
+              "file": "confusion_busters/physics/motion_and_laws/newtons_laws_inertia_momentum.json",
+              "id": "cb_physics_motion_and_laws_newtons_laws_inertia_momentum"
+            },
+            "friction_and_centripetal_centrifugal": {
+              "title_en": "Centripetal Force vs Centrifugal Force & Static vs Rolling Friction",
+              "title_hi": "अभिकेंद्रीय बनाम अपकेंद्रीय बल तथा स्थैतिक बनाम लोटनिक घर्षण",
+              "topic_tag": "physics.mechanics.force_and_motion",
+              "file": "confusion_busters/physics/motion_and_laws/friction_and_centripetal_centrifugal.json",
+              "id": "cb_physics_motion_and_laws_friction_and_centripetal_centrifugal"
+            }
+          }
+        },
+        "gravitation_work_energy": {
+          "chapter_no": 3,
+          "title_en": "Gravitation, Work, Energy & Power",
+          "title_hi": "गुरुत्वाकर्षण, कार्य, ऊर्जा एवं शक्ति",
+          "subtopics": {
+            "universal_gravitation_and_g_variation": {
+              "title_en": "Mass vs Weight & Big 'G' vs Small 'g'",
+              "title_hi": "द्रव्यमान बनाम भार तथा सार्वत्रिक 'G' बनाम गुरुत्वीय त्वरण 'g'",
+              "topic_tag": "physics.mechanics.gravitation",
+              "file": "confusion_busters/physics/gravitation_work_energy/universal_gravitation_and_g_variation.json",
+              "id": "cb_physics_gravitation_work_energy_universal_gravitation_and_g_variation"
+            },
+            "satellites_escape_velocity_kepler": {
+              "title_en": "Geostationary Satellites vs Polar Satellites & Orbital vs Escape Velocity",
+              "title_hi": "भू-स्थिर उपग्रह बनाम ध्रुवीय उपग्रह तथा कक्षीय बनाम पलायन वेग",
+              "topic_tag": "physics.mechanics.gravitation",
+              "file": "confusion_busters/physics/gravitation_work_energy/satellites_escape_velocity_kepler.json",
+              "id": "cb_physics_gravitation_work_energy_satellites_escape_velocity_kepler"
+            },
+            "work_energy_conservation": {
+              "title_en": "Dynamo vs Electric Motor & Kinetic vs Potential Energy",
+              "title_hi": "डायनेमो बनाम विद्युत मोटर तथा गतिज बनाम स्थितिज ऊर्जा",
+              "topic_tag": "physics.mechanics.work_energy_power",
+              "file": "confusion_busters/physics/gravitation_work_energy/work_energy_conservation.json",
+              "id": "cb_physics_gravitation_work_energy_work_energy_conservation"
+            },
+            "power_and_simple_machines": {
+              "title_en": "Class 2 Lever (Nutcracker) vs Class 3 Lever (Tongs) & Power vs Energy",
+              "title_hi": "द्वितीय श्रेणी उत्तोलक (सरौता) बनाम तृतीय श्रेणी (चिमटा) एवं शक्ति बनाम ऊर्जा",
+              "topic_tag": "physics.mechanics.work_energy_power",
+              "file": "confusion_busters/physics/gravitation_work_energy/power_and_simple_machines.json",
+              "id": "cb_physics_gravitation_work_energy_power_and_simple_machines"
+            }
+          }
+        },
+        "properties_of_matter": {
+          "chapter_no": 4,
+          "title_en": "Properties of Matter & Fluid Mechanics",
+          "title_hi": "द्रव्य के गुण एवं तरल यांत्रिकी",
+          "subtopics": {
+            "pressure_pascal_and_barometer": {
+              "title_en": "Barometer Weather Signals & Pascal's Law vs Archimedes' Principle",
+              "title_hi": "बैरोमीटर के मौसम संकेत तथा पास्कल नियम बनाम आर्किमिडीज सिद्धांत",
+              "topic_tag": "physics.miscellaneous.general_physics",
+              "file": "confusion_busters/physics/properties_of_matter/pressure_pascal_and_barometer.json",
+              "id": "cb_physics_properties_of_matter_pressure_pascal_and_barometer"
+            },
+            "buoyancy_archimedes_and_density": {
+              "title_en": "Freshwater (River) vs Seawater & Solid Iron vs Hollow Ship",
+              "title_hi": "मीठा जल (नदी) बनाम खारा जल (समुद्र) तथा ठोस लोहा बनाम खोखला जहाज",
+              "topic_tag": "physics.miscellaneous.general_physics",
+              "file": "confusion_busters/physics/properties_of_matter/buoyancy_archimedes_and_density.json",
+              "id": "cb_physics_properties_of_matter_buoyancy_archimedes_and_density"
+            },
+            "surface_tension_capillarity_viscosity": {
+              "title_en": "Surface Tension vs Capillarity & Cohesive vs Adhesive Force",
+              "title_hi": "पृष्ठ तनाव बनाम केशिकत्व तथा ससंजक बनाम आसंजक बल",
+              "topic_tag": "physics.miscellaneous.general_physics",
+              "file": "confusion_busters/physics/properties_of_matter/surface_tension_capillarity_viscosity.json",
+              "id": "cb_physics_properties_of_matter_surface_tension_capillarity_viscosity"
+            }
+          }
+        },
+        "heat_and_thermodynamics": {
+          "chapter_no": 5,
+          "title_en": "Heat & Thermodynamics",
+          "title_hi": "ऊष्मा एवं ऊष्मागतिकी",
+          "subtopics": {
+            "temperature_scales_and_expansion": {
+              "title_en": "Celsius vs Fahrenheit vs Kelvin & Mercury vs Alcohol Thermometer",
+              "title_hi": "सेल्सियस बनाम फारेनहाइट बनाम केल्विन तथा पारा बनाम अल्कोहल थर्मामीटर",
+              "topic_tag": "physics.miscellaneous.general_physics",
+              "file": "confusion_busters/physics/heat_and_thermodynamics/temperature_scales_and_expansion.json",
+              "id": "cb_physics_heat_and_thermodynamics_temperature_scales_and_expansion"
+            },
+            "latent_heat_boiling_evaporation": {
+              "title_en": "Evaporation vs Boiling & Pressure Effect on Boiling vs Melting Point",
+              "title_hi": "वाष्पीकरण बनाम क्वथन तथा क्वथनांक बनाम गलनांक पर दाब का प्रभाव",
+              "topic_tag": "physics.miscellaneous.general_physics",
+              "file": "confusion_busters/physics/heat_and_thermodynamics/latent_heat_boiling_evaporation.json",
+              "id": "cb_physics_heat_and_thermodynamics_latent_heat_boiling_evaporation"
+            },
+            "heat_transfer_and_thermodynamics": {
+              "title_en": "Conduction vs Convection vs Radiation & Black vs White Surfaces",
+              "title_hi": "चालन बनाम संवहन बनाम विकिरण तथा काली बनाम सफेद सतह",
+              "topic_tag": "physics.miscellaneous.general_physics",
+              "file": "confusion_busters/physics/heat_and_thermodynamics/heat_transfer_and_thermodynamics.json",
+              "id": "cb_physics_heat_and_thermodynamics_heat_transfer_and_thermodynamics"
+            }
+          }
+        },
+        "waves_and_sound": {
+          "chapter_no": 6,
+          "title_en": "Waves & Sound",
+          "title_hi": "तरंगें एवं ध्वनि",
+          "subtopics": {
+            "mechanical_vs_em_waves": {
+              "title_en": "Mechanical (Sound) vs Electromagnetic (Light) & Transverse vs Longitudinal",
+              "title_hi": "यांत्रिक (ध्वनि) बनाम विद्युत-चुंबकीय (प्रकाश) तथा अनुप्रस्थ बनाम अनुदैर्घ्य",
+              "topic_tag": "physics.waves.sound_and_wave_motion",
+              "file": "confusion_busters/physics/waves_and_sound/mechanical_vs_em_waves.json",
+              "id": "cb_physics_waves_and_sound_mechanical_vs_em_waves"
+            },
+            "sound_properties_pitch_loudness": {
+              "title_en": "Pitch (Frequency) vs Loudness (Amplitude) & Humidity vs Pressure Effect",
+              "title_hi": "तारत्व (आवृत्ति) बनाम प्रबलता (आयाम) तथा आर्द्रता बनाम दाब का प्रभाव",
+              "topic_tag": "physics.waves.sound_and_wave_motion",
+              "file": "confusion_busters/physics/waves_and_sound/sound_properties_pitch_loudness.json",
+              "id": "cb_physics_waves_and_sound_sound_properties_pitch_loudness"
+            },
+            "echo_reverberation_doppler_ultrasound": {
+              "title_en": "Echo vs Reverberation & Doppler Approaching vs Receding",
+              "title_hi": "प्रतिध्वनि बनाम अनुरणन तथा पास आने बनाम दूर जाने पर डॉपलर प्रभाव",
+              "topic_tag": "physics.waves.sound_and_wave_motion",
+              "file": "confusion_busters/physics/waves_and_sound/echo_reverberation_doppler_ultrasound.json",
+              "id": "cb_physics_waves_and_sound_echo_reverberation_doppler_ultrasound"
+            }
+          }
+        },
+        "optics_and_light": {
+          "chapter_no": 7,
+          "title_en": "Optics: Mirrors, Lenses & Human Eye",
+          "title_hi": "प्रकाशिकी: दर्पण, लेंस एवं मानव नेत्र",
+          "subtopics": {
+            "reflection_and_mirrors": {
+              "title_en": "Concave Mirror vs Convex Mirror",
+              "title_hi": "अवतल दर्पण (Concave) बनाम उत्तल दर्पण (Convex)",
+              "topic_tag": "physics.optics.light_and_optics",
+              "file": "confusion_busters/physics/optics_and_light/reflection_and_mirrors.json",
+              "id": "cb_physics_optics_and_light_reflection_and_mirrors"
+            },
+            "refraction_and_tir": {
+              "title_en": "Refraction vs Total Internal Reflection (TIR)",
+              "title_hi": "अपवर्तन (Refraction) बनाम पूर्ण आंतरिक परावर्तन (TIR)",
+              "topic_tag": "physics.optics.light_and_optics",
+              "file": "confusion_busters/physics/optics_and_light/refraction_and_tir.json",
+              "id": "cb_physics_optics_and_light_refraction_and_tir"
+            },
+            "lenses_dispersion_scattering": {
+              "title_en": "Scattering vs Dispersion vs Interference & Convex vs Concave Lens",
+              "title_hi": "प्रकीर्णन बनाम वर्ण विक्षेपण बनाम व्यतिकरण तथा उत्तल बनाम अवतल लेंस",
+              "topic_tag": "physics.optics.light_and_optics",
+              "file": "confusion_busters/physics/optics_and_light/lenses_dispersion_scattering.json",
+              "id": "cb_physics_optics_and_light_lenses_dispersion_scattering"
+            },
+            "human_eye_defects_and_instruments": {
+              "title_en": "Myopia vs Hypermetropia & Rods vs Cones in Retina",
+              "title_hi": "निकटदृष्टि दोष (Myopia) बनाम दूरदृष्टि दोष (Hypermetropia) तथा शलाका बनाम शंकु",
+              "topic_tag": "physics.optics.light_and_optics",
+              "file": "confusion_busters/physics/optics_and_light/human_eye_defects_and_instruments.json",
+              "id": "cb_physics_optics_and_light_human_eye_defects_and_instruments"
+            }
+          }
+        },
+        "electricity_magnetism_modern": {
+          "chapter_no": 8,
+          "title_en": "Electricity, Magnetism & Modern Physics",
+          "title_hi": "विद्युत, चुंबकत्व एवं आधुनिक भौतिकी",
+          "subtopics": {
+            "static_current_ohms_law": {
+              "title_en": "Series vs Parallel Circuits & Metals vs Semiconductors with Temperature",
+              "title_hi": "श्रेणी (Series) बनाम समानांतर (Parallel) परिपथ तथा धातु बनाम अर्धचालक",
+              "topic_tag": "physics.electricity.current_electricity",
+              "file": "confusion_busters/physics/electricity_magnetism_modern/static_current_ohms_law.json",
+              "id": "cb_physics_electricity_magnetism_modern_static_current_ohms_law"
+            },
+            "heating_fuse_ac_dc_transformer": {
+              "title_en": "AC vs DC, Rectifier vs Inverter & Step-up vs Step-down Transformer",
+              "title_hi": "AC बनाम DC, रेक्टिफायर बनाम इन्वर्टर तथा स्टेप-अप बनाम स्टेप-डाउन ट्रांसफार्मर",
+              "topic_tag": "physics.electromagnetism.electromagnetic_induction",
+              "file": "confusion_busters/physics/electricity_magnetism_modern/heating_fuse_ac_dc_transformer.json",
+              "id": "cb_physics_electricity_magnetism_modern_heating_fuse_ac_dc_transformer"
+            },
+            "magnetism_and_em_induction": {
+              "title_en": "Soft Iron vs Steel & Diamagnetic vs Paramagnetic vs Ferromagnetic",
+              "title_hi": "नरम लोहा बनाम स्टील तथा प्रतिचुंबकीय बनाम अनुचुंबकीय बनाम लौह-चुंबकीय",
+              "topic_tag": "physics.magnetism.magnetic_fields",
+              "file": "confusion_busters/physics/electricity_magnetism_modern/magnetism_and_em_induction.json",
+              "id": "cb_physics_electricity_magnetism_modern_magnetism_and_em_induction"
+            },
+            "modern_physics_nuclear_semiconductors": {
+              "title_en": "Nuclear Fission vs Nuclear Fusion & Moderator vs Control Rods",
+              "title_hi": "नाभिकीय विखंडन बनाम संलयन तथा मंदक (Moderator) बनाम नियंत्रक छड़ें",
+              "topic_tag": "physics.miscellaneous.general_physics",
+              "file": "confusion_busters/physics/electricity_magnetism_modern/modern_physics_nuclear_semiconductors.json",
+              "id": "cb_physics_electricity_magnetism_modern_modern_physics_nuclear_semiconductors"
+            }
+          }
+        }
+      }
+    },
+    "polity": {
+      "title_en": "Indian Polity",
+      "title_hi": "भारतीय राजव्यवस्था",
+      "chapters": {
+        "making_of_constitution": {
+          "chapter_no": 1,
+          "title_en": "Making of the Indian Constitution",
+          "title_hi": "भारतीय संविधान का निर्माण",
+          "subtopics": {
+            "colonial_acts_and_evolution": {
+              "title_en": "Regulating Act vs Pitt's India Act",
+              "title_hi": "रेग्युलेटिंग एक्ट बनाम पिट्स इंडिया एक्ट",
+              "topic_tag": "polity.constitutional_history.colonial_acts_and_evolution",
+              "file": "confusion_busters/polity/making_of_constitution/colonial_acts_and_evolution.json",
+              "id": "cb_polity_making_of_constitution_colonial_acts_and_evolution"
+            },
+            "constitution_making": {
+              "title_en": "Constituent Assembly vs Drafting Committee",
+              "title_hi": "संविधान सभा बनाम प्रारूप समिति",
+              "topic_tag": "polity.constitutional_history.constitution_making",
+              "file": "confusion_busters/polity/making_of_constitution/constitution_making.json",
+              "id": "cb_polity_making_of_constitution_constitution_making"
+            },
+            "salient_features_and_sources": {
+              "title_en": "Parliamentary vs Presidential Government",
+              "title_hi": "संसदीय बनाम राष्ट्रपति शासन प्रणाली",
+              "topic_tag": "polity.governance.constitutional_basics",
+              "file": "confusion_busters/polity/making_of_constitution/salient_features_and_sources.json",
+              "id": "cb_polity_making_of_constitution_salient_features_and_sources"
+            }
+          }
+        },
+        "preamble_union_citizenship": {
+          "chapter_no": 2,
+          "title_en": "Preamble, Union & Citizenship",
+          "title_hi": "प्रस्तावना, संघ एवं नागरिकता",
+          "subtopics": {
+            "preamble_words_and_values": {
+              "title_en": "Sovereign vs Republic: Two Preamble Words",
+              "title_hi": "सम्प्रभु बनाम गणराज्य: प्रस्तावना के दो शब्द",
+              "topic_tag": "polity.constitutional_framework.preamble_and_values",
+              "file": "confusion_busters/polity/preamble_union_citizenship/preamble_words_and_values.json",
+              "id": "cb_polity_preamble_union_citizenship_preamble_words_and_values"
+            },
+            "union_territory_and_state_changes": {
+              "title_en": "State vs Union Territory; Article 2 vs Article 3",
+              "title_hi": "राज्य बनाम केंद्रशासित प्रदेश; अनुच्छेद 2 बनाम 3",
+              "topic_tag": "polity.governance.constitutional_basics",
+              "file": "confusion_busters/polity/preamble_union_citizenship/union_territory_and_state_changes.json",
+              "id": "cb_polity_preamble_union_citizenship_union_territory_and_state_changes"
+            },
+            "citizenship_basics": {
+              "title_en": "Single Citizenship vs OCI Status",
+              "title_hi": "एकल नागरिकता बनाम OCI दर्जा",
+              "topic_tag": "polity.governance.constitutional_basics",
+              "file": "confusion_busters/polity/preamble_union_citizenship/citizenship_basics.json",
+              "id": "cb_polity_preamble_union_citizenship_citizenship_basics"
+            }
+          }
+        },
+        "rights_dpsp_duties": {
+          "chapter_no": 3,
+          "title_en": "Fundamental Rights, DPSP & Duties",
+          "title_hi": "मौलिक अधिकार, नीति-निदेशक तत्व एवं कर्तव्य",
+          "subtopics": {
+            "fundamental_rights": {
+              "title_en": "Equality Before Law vs Non-Discrimination",
+              "title_hi": "कानून के समक्ष समानता बनाम भेदभाव-निषेध",
+              "topic_tag": "polity.constitutional_framework.rights_directives_and_amendments",
+              "file": "confusion_busters/polity/rights_dpsp_duties/fundamental_rights.json",
+              "id": "cb_polity_rights_dpsp_duties_fundamental_rights"
+            },
+            "directive_principles": {
+              "title_en": "Fundamental Rights vs Directive Principles",
+              "title_hi": "मौलिक अधिकार बनाम नीति-निदेशक तत्व",
+              "topic_tag": "polity.constitutional_framework.rights_directives_and_amendments",
+              "file": "confusion_busters/polity/rights_dpsp_duties/directive_principles.json",
+              "id": "cb_polity_rights_dpsp_duties_directive_principles"
+            },
+            "fundamental_duties": {
+              "title_en": "Fundamental Rights vs Fundamental Duties",
+              "title_hi": "मौलिक अधिकार बनाम मौलिक कर्तव्य",
+              "topic_tag": "polity.constitutional_framework.rights_directives_and_amendments",
+              "file": "confusion_busters/polity/rights_dpsp_duties/fundamental_duties.json",
+              "id": "cb_polity_rights_dpsp_duties_fundamental_duties"
+            },
+            "amendment_and_basic_structure": {
+              "title_en": "Parliament's Amendment Power vs Basic Structure",
+              "title_hi": "संसद की संशोधन शक्ति बनाम मूल संरचना",
+              "topic_tag": "polity.constitutional_framework.rights_directives_and_amendments",
+              "file": "confusion_busters/polity/rights_dpsp_duties/amendment_and_basic_structure.json",
+              "id": "cb_polity_rights_dpsp_duties_amendment_and_basic_structure"
+            }
+          }
+        },
+        "parliament": {
+          "chapter_no": 4,
+          "title_en": "Parliament: Houses, Law-making & Accountability",
+          "title_hi": "संसद: सदन, कानून-निर्माण एवं जवाबदेही",
+          "subtopics": {
+            "parliament_structure": {
+              "title_en": "Parliament vs Its Two Houses",
+              "title_hi": "संसद बनाम उसके दो सदन",
+              "topic_tag": "polity.legislature.parliament_and_lawmaking",
+              "file": "confusion_busters/polity/parliament/parliament_structure.json",
+              "id": "cb_polity_parliament_parliament_structure"
+            },
+            "lok_sabha_rajya_sabha": {
+              "title_en": "Lok Sabha Mandate vs Rajya Sabha Review",
+              "title_hi": "लोकसभा का जनादेश बनाम राज्यसभा की समीक्षा",
+              "topic_tag": "polity.legislature.parliament_and_lawmaking",
+              "file": "confusion_busters/polity/parliament/lok_sabha_rajya_sabha.json",
+              "id": "cb_polity_parliament_lok_sabha_rajya_sabha"
+            },
+            "parliamentary_lawmaking": {
+              "title_en": "Ordinary Bill vs Money Bill vs Amendment Bill",
+              "title_hi": "साधारण विधेयक बनाम धन विधेयक बनाम संशोधन विधेयक",
+              "topic_tag": "polity.legislature.parliament_and_lawmaking",
+              "file": "confusion_busters/polity/parliament/parliamentary_lawmaking.json",
+              "id": "cb_polity_parliament_parliamentary_lawmaking"
+            },
+            "parliamentary_officers_budget": {
+              "title_en": "Question Hour vs Zero Hour; Budget vs Grants",
+              "title_hi": "प्रश्नकाल बनाम शून्यकाल; बजट बनाम अनुदान",
+              "topic_tag": "polity.legislature.parliament_and_lawmaking",
+              "file": "confusion_busters/polity/parliament/parliamentary_officers_budget.json",
+              "id": "cb_polity_parliament_parliamentary_officers_budget"
+            }
+          }
+        },
+        "union_executive": {
+          "chapter_no": 5,
+          "title_en": "Union Executive: President, Prime Minister & Council",
+          "title_hi": "केंद्रीय कार्यपालिका: राष्ट्रपति, प्रधानमंत्री एवं मंत्रिपरिषद",
+          "subtopics": {
+            "president_and_vice_president": {
+              "title_en": "President and Vice-President: Constitutional Roles",
+              "title_hi": "राष्ट्रपति एवं उपराष्ट्रपति: संवैधानिक भूमिकाएँ",
+              "topic_tag": "polity.union_executive.president_vice_president_and_prime_minister",
+              "file": "confusion_busters/polity/union_executive/president_and_vice_president.json",
+              "id": "cb_polity_union_executive_president_and_vice_president"
+            },
+            "prime_minister_and_council": {
+              "title_en": "Prime Minister vs Council of Ministers",
+              "title_hi": "प्रधानमंत्री बनाम मंत्रिपरिषद",
+              "topic_tag": "polity.union_executive.president_vice_president_and_prime_minister",
+              "file": "confusion_busters/polity/union_executive/prime_minister_and_council.json",
+              "id": "cb_polity_union_executive_prime_minister_and_council"
+            },
+            "ordinances_and_executive_power": {
+              "title_en": "Ordinance vs Act: Temporary Law-making",
+              "title_hi": "अध्यादेश बनाम अधिनियम: अस्थायी कानून-निर्माण",
+              "topic_tag": "polity.union_executive.president_vice_president_and_prime_minister",
+              "file": "confusion_busters/polity/union_executive/ordinances_and_executive_power.json",
+              "id": "cb_polity_union_executive_ordinances_and_executive_power"
+            }
+          }
+        },
+        "judiciary": {
+          "chapter_no": 6,
+          "title_en": "Indian Judiciary: Courts, Rights & Review",
+          "title_hi": "भारतीय न्यायपालिका: अदालतें, अधिकार एवं समीक्षा",
+          "subtopics": {
+            "supreme_court_and_high_courts": {
+              "title_en": "Supreme Court vs High Courts",
+              "title_hi": "सर्वोच्च न्यायालय बनाम उच्च न्यायालय",
+              "topic_tag": "polity.judiciary.courts_and_judicial_system",
+              "file": "confusion_busters/polity/judiciary/supreme_court_and_high_courts.json",
+              "id": "cb_polity_judiciary_supreme_court_and_high_courts"
+            },
+            "writs_and_remedies": {
+              "title_en": "Five Writs: Which Remedy Fits?",
+              "title_hi": "पाँच रिट: कौन-सा उपाय किस स्थिति में?",
+              "topic_tag": "polity.judiciary.courts_and_judicial_system",
+              "file": "confusion_busters/polity/judiciary/writs_and_remedies.json",
+              "id": "cb_polity_judiciary_writs_and_remedies"
+            },
+            "judicial_review_and_pil": {
+              "title_en": "Judicial Review, PIL and Court Independence",
+              "title_hi": "न्यायिक समीक्षा, जनहित याचिका एवं स्वतंत्रता",
+              "topic_tag": "polity.judiciary.courts_and_judicial_system",
+              "file": "confusion_busters/polity/judiciary/judicial_review_and_pil.json",
+              "id": "cb_polity_judiciary_judicial_review_and_pil"
+            }
+          }
+        },
+        "state_and_local_government": {
+          "chapter_no": 7,
+          "title_en": "State Government and Local Self-Government",
+          "title_hi": "राज्य सरकार एवं स्थानीय स्वशासन",
+          "subtopics": {
+            "governor_and_chief_minister": {
+              "title_en": "Governor vs Chief Minister",
+              "title_hi": "राज्यपाल बनाम मुख्यमंत्री",
+              "topic_tag": "polity.state_executive.governor_and_chief_minister",
+              "file": "confusion_busters/polity/state_and_local_government/governor_and_chief_minister.json",
+              "id": "cb_polity_state_and_local_government_governor_and_chief_minister"
+            },
+            "state_legislature": {
+              "title_en": "State Assembly vs Legislative Council",
+              "title_hi": "राज्य विधानसभा बनाम विधान परिषद",
+              "topic_tag": "polity.state_legislature.state_legislatures",
+              "file": "confusion_busters/polity/state_and_local_government/state_legislature.json",
+              "id": "cb_polity_state_and_local_government_state_legislature"
+            },
+            "local_self_government": {
+              "title_en": "Panchayat vs Municipality",
+              "title_hi": "पंचायत बनाम नगरपालिका",
+              "topic_tag": "polity.local_government.panchayati_raj_and_municipalities",
+              "file": "confusion_busters/polity/state_and_local_government/local_self_government.json",
+              "id": "cb_polity_state_and_local_government_local_self_government"
+            }
+          }
+        },
+        "federalism_emergency_bodies": {
+          "chapter_no": 8,
+          "title_en": "Federalism, Emergencies & Constitutional Bodies",
+          "title_hi": "संघवाद, आपातकाल एवं संवैधानिक निकाय",
+          "subtopics": {
+            "centre_state_relations": {
+              "title_en": "Union List vs State List vs Concurrent List",
+              "title_hi": "संघ सूची बनाम राज्य सूची बनाम समवर्ती सूची",
+              "topic_tag": "polity.federalism.centre_state_relations",
+              "file": "confusion_busters/polity/federalism_emergency_bodies/centre_state_relations.json",
+              "id": "cb_polity_federalism_emergency_bodies_centre_state_relations"
+            },
+            "emergency_provisions": {
+              "title_en": "National Emergency vs President's Rule vs Financial Emergency",
+              "title_hi": "राष्ट्रीय आपातकाल बनाम राष्ट्रपति शासन बनाम वित्तीय आपातकाल",
+              "topic_tag": "polity.emergency.emergency_provisions",
+              "file": "confusion_busters/polity/federalism_emergency_bodies/emergency_provisions.json",
+              "id": "cb_polity_federalism_emergency_bodies_emergency_provisions"
+            },
+            "constitutional_bodies": {
+              "title_en": "Election Commission vs CAG, UPSC and Finance Commission",
+              "title_hi": "निर्वाचन आयोग बनाम CAG, UPSC एवं वित्त आयोग",
+              "topic_tag": "polity.constitutional_bodies.election_and_audit",
+              "file": "confusion_busters/polity/federalism_emergency_bodies/constitutional_bodies.json",
+              "id": "cb_polity_federalism_emergency_bodies_constitutional_bodies"
+            }
+          }
+        }
+      }
+    }
+  }
+}
