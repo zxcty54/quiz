@@ -1,0 +1,61 @@
+--- a/flutter_app/lib/screens/splash_screen.dart
++++ b/flutter_app/lib/screens/splash_screen.dart
+@@ -84,16 +84,15 @@
+               child: Column(
+                 mainAxisSize: MainAxisSize.min,
+                 children: [
+-                  // 🔷 Branded Gradient App Logo
++                  // 🔷 MockTester launch logo.
++                  // assets/data/launch_logo.png is ALREADY in main's tree and
++                  // pubspec already declares assets/data/, so this needs no new
++                  // file and no pubspec edit. If the asset is ever missing the
++                  // old gradient tile comes back instead of a red error box.
+                   Container(
+                     width: 82,
+                     height: 82,
+                     decoration: BoxDecoration(
+-                      gradient: const LinearGradient(
+-                        colors: [Color(0xFF2563EB), Color(0xFF1D4ED8)],
+-                        begin: Alignment.topLeft,
+-                        end: Alignment.bottomRight,
+-                      ),
+                       borderRadius: BorderRadius.circular(24),
+                       boxShadow: [
+                         BoxShadow(
+@@ -103,11 +102,31 @@
+                         ),
+                       ],
+                     ),
+-                    child: const Center(
+-                      child: Icon(
+-                        Icons.insights_rounded,
+-                        color: Colors.white,
+-                        size: 42,
++                    child: ClipRRect(
++                      borderRadius: BorderRadius.circular(24),
++                      child: Image.asset(
++                        'assets/data/launch_logo.png',
++                        width: 82,
++                        height: 82,
++                        fit: BoxFit.cover,
++                        errorBuilder: (_, __, ___) => Container(
++                          decoration: const BoxDecoration(
++                            gradient: LinearGradient(
++                              colors: [Color(0xFF2563EB), Color(0xFF1D4ED8)],
++                              begin: Alignment.topLeft,
++                              end: Alignment.bottomRight,
++                            ),
++                            borderRadius:
++                                BorderRadius.all(Radius.circular(24)),
++                          ),
++                          child: const Center(
++                            child: Icon(
++                              Icons.insights_rounded,
++                              color: Colors.white,
++                              size: 42,
++                            ),
++                          ),
++                        ),
+                       ),
+                     ),
+                   ),

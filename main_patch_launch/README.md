@@ -1,71 +1,116 @@
-# Main branch par wahi "smoky MT" splash lane ka brief
+# Splash par MockTester logo — `main` ke liye ek-command patch
 
-Arena branch (`arena/203fc61a-quiz`) ke APK me jo halka, smoke-jaisa **MT**
-monogram launch par dikhta hai, wo `main` ke APK me nahi aata. Jaanch poori ho
-chuki hai; wajah do alag jagah ki kami hai, dono `main` par.
+**Status (verified 2026-10-12 against `origin/main` = `b4b1911`):** main ke paas
+logo image **pehle se hai** — `flutter_app/assets/data/launch_logo.png`, blob
+`55bc37e80ac9c186c629da377b54b97a29703d8e`, 37,506 B — bilkul wahi image jo is
+branch par `flutter_app/assets/data/icon/launch_logo.png` par hai. Wo `c170cdd`
+("Refactor path handling for sectional mock exams") me judi thi.
 
-## Diagnosis (blob-level saboot)
+Problem sirf itni hai ki main ka `flutter_app/lib/screens/splash_screen.dart`
+(208 lines) us image ko **kahin load nahi karta**. Uski jagah ek gradient box
+`Icons.insights_rounded` dikhata hai — isliye splash par MT logo nahi aata,
+jabki image APK me bundled hai (`pubspec.yaml` `assets/data/` declare karta hai).
 
-| cheez | `main` | arena branch |
-|---|---|---|
-| `flutter_app/android/` folder | **0 files** — CI har build me `flutter create .` + `cp -R android_overlay/app/. android/app/` karta hai | pehle 9 committed files thin, par CI ka `rm -rf android` unhe har build uda deta tha (**vestigial**; ab saaf ho chuki hain) |
-| `android_overlay/app/src/main/res/` | **nahi hai** ⇒ native launch frame stock `flutter create` wala plain white hai, bina logo | (ab yahan bhi nahi; native frame stock white hi hai) |
-| `lib/screens/splash_screen.dart` | blob `6d191fb` — koi logo asset load hi nahi karta | blob `71ed568` — `assets/data/icon/launch_logo.png` load karta hai, ~900 ms dikha kar fade karta hai |
-| `assets/data/icon/launch_logo.png` | **nahi hai** (`icon/` me sirf `appicon.png.jpeg`) | hai, blob `55bc37e80ac9c186c629da377b54b97a29703d8e` (37,506 B) |
+## Fix — ek command
 
-Net: `main` ka APK = white native frame → bina-logo Flutter splash. Arena ka
-APK = white native frame → **smoky MT** Flutter splash. Fark sirf in do files
-se hai; koi aur branch difference isme shamil nahi.
+Repo root se, `main` checkout par:
 
-## Apply (jis session me `main` par write access hai, wahin)
+```bash
+git apply main_patch_launch/splash_logo_main.patch
+```
+
+Patch 61 lines ka hai aur main ke exact blob ke against `git apply --check`
+pass karta hai. Ye gradient tile ki jagah wahi 82×82 rounded tile lagata hai,
+ab `Image.asset('assets/data/launch_logo.png')` ke saath, aur `errorBuilder`
+me purana gradient+icon fallback rakhta hai (asset kabhi missing ho to laal
+error box nahi dikhega). Baaki splash untouched: 2.2s bar, 2.4s wait,
+onboarding/home navigation, tagline, bottom badge — sab waise ka waisa.
+
+Verify:
+
+```bash
+git apply --check main_patch_launch/splash_logo_main.patch   # pehle, dry run
+grep -n "launch_logo" flutter_app/lib/screens/splash_screen.dart
+```
+
+Koi nayi file nahi, **koi pubspec edit nahi**.
+
+## Zaroori warning — pubspec copy mat karna
+
+Is branch ka `flutter_app/pubspec.yaml` main ke pubspec se 4 lines zyada hai:
+
+```yaml
+    - assets/images/knowyourbihar/     # 19 files, sirf is branch par
+    - assets/images/reality_truth/     # 31 files, sirf is branch par
+```
+
+Wo 50 image files **main par maujood nahi**. Agar is branch ka pubspec main par
+copy kiya gaya bina image dirs ke, to `flutter build` fail hoga
+("asset directory doesn't exist"). Ya to pubspec chhodo, ya dono image dirs
+bhi saath le jao.
+
+## Option B — poora splash file le jana (agar design badalna ho)
+
+Is branch ka splash 101 lines ka alag design hai (logo + fade, ~900 ms). Wo
+`assets/data/icon/launch_logo.png` path expect karta hai, jo main par nahi hai —
+isliye dono files saath me chahiye:
 
 ```bash
 git fetch origin arena/203fc61a-quiz
-git checkout main
-
-# 1. Flutter splash + uska logo (zaroori — isi se MT aata hai)
 git archive origin/arena/203fc61a-quiz \
   flutter_app/lib/screens/splash_screen.dart \
   flutter_app/assets/data/icon/launch_logo.png | tar -x
-
-# 2. Native launch frame par bhi logo (recommended, optional)
-#    8d74375 wo commit hai jisme arena branch par res/ tree abhi maujood tha.
-mkdir -p /tmp/mtres flutter_app/android_overlay/app/src/main
-git archive 8d74375 flutter_app/android/app/src/main/res | tar -x -C /tmp/mtres
-cp -R /tmp/mtres/flutter_app/android/app/src/main/res \
-      flutter_app/android_overlay/app/src/main/
-
-# verify
-ls -l flutter_app/assets/data/icon/launch_logo.png
-git hash-object flutter_app/assets/data/icon/launch_logo.png
-#   ummeed: 55bc37e80ac9c186c629da377b54b97a29703d8e  (37506 bytes)
-ls flutter_app/android_overlay/app/src/main/res/drawable-xhdpi/launch_logo.png
-
-git add flutter_app/lib/screens/splash_screen.dart \
-        flutter_app/assets/data/icon/launch_logo.png \
-        flutter_app/android_overlay
-git commit -m "feat(splash): white launch frame with the smoky MT mark"
-git push
 ```
 
-`pubspec.yaml` me kuch nahi badalna: `main` ka assets block
-`- assets/data/icon/` pehle se declare karta hai, isliye logo apne aap bundle
-ho jayega.
+## Baaki sab main par pahunch chuka hai
 
-## Expected result
+`origin/main` aur is branch ki history **unrelated** hai (koi common ancestor
+nahi), isliye merge/fast-forward possible nahi — files main par GitHub web se
+copy hui hain. Jo 7 widget files check ki gayi, sab **byte-identical** hain:
 
-- Sirf step 1: `main` ka APK arena branch jaisa dikhega — white native frame,
-  phir ~900 ms smoky MT, phir home.
-- Step 1 + 2: MT pehle native frame se hi dikhega (Flutter engine ke uthta hi
-  logo), hand-over aur bhi seamless. Arena branch abhi step-1 wala look rakhti
-  hai.
-- Dono me `values/colors.xml` ka `launch_background = #FFFFFF` native frame ko
-  white rakhta hai, taaki logo ke aas-paas koi colour band na dikhe.
+| file | main vs is branch |
+| --- | --- |
+| `lib/models/concept_widget_models.dart` | identical |
+| `lib/services/concept_widget_service.dart` | identical |
+| `lib/screens/trap_to_truth_topic_screen.dart` | identical |
+| `lib/screens/confusion_buster_topic_screen.dart` | identical |
+| `lib/screens/tabs/home_tab.dart` | identical |
+| `lib/widgets/concept_teaser_card.dart` | identical |
+| `lib/widgets/concept_topic_scaffold.dart` | identical |
+| `lib/screens/splash_screen.dart` | **different** — isi patch ka subject |
+| `pubspec.yaml` | **different** — upar wali warning |
 
-## Kyon overlay me, `android/` me nahi
+Matlab: mastery card, forgiving streak, day-pacing, hub-free cards — sab main
+par hai. Pending sirf splash logo hai.
 
-`main` ka workflow `flutter create .` se poora scaffold har build banata hai aur
-phir overlay copy karta hai; `android/` ko repo me commit karne par wo adhoora
-scaffold (bina `build.gradle`, bina `MainActivity.kt`) build tod sakta hai.
-Isiliye res files ka ghar `android_overlay/app/src/main/res/` hai — `cp -R`
-unhe generated scaffold ke upar merge kar dega.
+## Optional cleanup (main ke APK se 1.4 MB)
+
+Main par abhi bhi `flutter_app/assets/data/science_stories_month_01..12.json`
+bundled hain, jabki `home_tab.dart` main par bhi identical hai — yaani
+science-story card wahan se hat chuka hai aur in JSONs ko koi screen nahi
+kholta. Is branch par ye 12 files `flutter_app/content/science_stories/` me
+move kar di gayi thi (git me rehti hain, APK se bahar). Main par wahi karna ho:
+
+```bash
+mkdir -p flutter_app/content/science_stories
+git mv flutter_app/assets/data/science_stories_month_*.json \
+       flutter_app/content/science_stories/
+```
+
+`lib/services/science_story_service.dart` me `assetFolder = 'assets/data'`
+likha rahega, to `bundledMonths` kuch nahi milega (wahi behaviour jo is branch
+par hai) — dobara bundle karna ho to files wapas `git mv` kar dena.
+
+## Native launch frame
+
+Ye patch Flutter splash theek karta hai (jo user ko dikhta hai). Usse pehle ka
+native window background main par stock white hi rahega, kyunki dono build
+workflows `android/` ko `rm -rf` karke `flutter create` se banate hain aur sirf
+`android_overlay/` copy karte hain — main ke overlay me `res/` hai hi nahi. Wo
+bhi chahiye to is branch ka `8d74375` wala overlay res le jana padega:
+
+```bash
+git archive 8d74375 flutter_app/android_overlay/app/src/main/res | tar -x -C /tmp/mtres
+cp -R /tmp/mtres/flutter_app/android_overlay/app/src/main/res/. \
+      flutter_app/android_overlay/app/src/main/res/
+```
