@@ -329,7 +329,7 @@ class ConceptWidgetService {
       final key = _masteredKey(kind);
       final current = prefs.getStringList(key) ?? const <String>[];
       if (current.contains(subtopicId)) return false;
-      await prefs.setString(key, <String>[...current, subtopicId]);
+      await prefs.setStringList(key, <String>[...current, subtopicId]);
       return true;
     } catch (error) {
       debugPrint('Concept widgets: could not store a mastered id ($error)');
