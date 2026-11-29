@@ -84,30 +84,48 @@ class _SplashScreenState extends State<SplashScreen>
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  // 🔷 Branded Gradient App Logo
+                  // 🔷 MockTester launch logo.
+                  // Ye artwork (assets/data/launch_logo.png) transparent
+                  // background par HALKA lavender MT monogram hai — light
+                  // splash par ye dikhta hi nahi, isliye ab tak kahin nahi
+                  // aaya. Ye launcher icon wali deep blue-violet tile par
+                  // baithne ke liye bana hai, to tile yahin paint hoti hai
+                  // aur monogram uske upar.
                   Container(
-                    width: 82,
-                    height: 82,
+                    width: 128,
+                    height: 128,
                     decoration: BoxDecoration(
                       gradient: const LinearGradient(
-                        colors: [Color(0xFF2563EB), Color(0xFF1D4ED8)],
+                        colors: <Color>[
+                          Color(0xFF1E3A8A),
+                          Color(0xFF1D4ED8),
+                          Color(0xFF5B21B6),
+                        ],
                         begin: Alignment.topLeft,
                         end: Alignment.bottomRight,
                       ),
-                      borderRadius: BorderRadius.circular(24),
+                      borderRadius: BorderRadius.circular(30),
                       boxShadow: [
                         BoxShadow(
-                          color: const Color(0xFF2563EB).withOpacity(0.35),
-                          blurRadius: 22,
-                          offset: const Offset(0, 10),
+                          color: const Color(0xFF1D4ED8).withOpacity(0.35),
+                          blurRadius: 26,
+                          offset: const Offset(0, 12),
                         ),
                       ],
                     ),
-                    child: const Center(
-                      child: Icon(
-                        Icons.insights_rounded,
-                        color: Colors.white,
-                        size: 42,
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(30),
+                      child: Padding(
+                        padding: const EdgeInsets.all(22),
+                        child: Image.asset(
+                          'assets/data/launch_logo.png',
+                          fit: BoxFit.contain,
+                          errorBuilder: (_, __, ___) => const Icon(
+                            Icons.insights_rounded,
+                            color: Colors.white,
+                            size: 56,
+                          ),
+                        ),
                       ),
                     ),
                   ),
