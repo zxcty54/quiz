@@ -1,0 +1,124 @@
+{
+  "config_version": 2,
+  "maintenance": {
+    "enabled": false,
+    "message": "App update chal raha hai. Kripya 10 minute baad kholein."
+  },
+  "app": {
+    "latest_version": 1,
+    "force_update": false,
+    "update_url": ""
+  },
+  "ai_config": {
+    "is_ai_active": true,
+    "primary_model": "openai/gpt-oss-20b",
+    "fallback_model_1": "gemini-3.5-flash-lite",
+    "fallback_model_2": "openai/gpt-oss-120b",
+    "fallback_model_3": "gemini-3.1-flash-lite"
+  },
+  "featured_mock": {
+    "title": "BPSC Mega Mock 01",
+    "subtitle": "Real CBT Interface • 150 Qs",
+    "json": "sectional_mock/bpsc/cce/set1.json"
+  },
+  "today_update": {
+    "show": true,
+    "title": "🔥 Bihar Current Affairs Special Bulletin",
+    "text": "🔥 Bihar Current Affairs Special Bulletin",
+    "url": "https://www.mocktester.online/p/gkgscurrent-affair-mock-test.html"
+  },
+  "pdf_vault_main_url": "https://t.me/MockTester_Online",
+  "pdf_vault_items": [
+    {
+      "title": "NCERT Science ",
+      "tag": "🔥 MOST READ",
+      "badge": "ADDED TODAY",
+      "meta": "128 Pages • Complete Handnotes",
+      "reads": "18.4k reads",
+      "color": "0xFF2563EB",
+      "url": "https://t.me/MockTester_Online"
+    },
+    {
+      "title": "BPSC & BSSC 3000+ TCS PYQ Formula Sheet",
+      "tag": "⚡ HIGH YIELD",
+      "badge": "NEW ADDED",
+      "meta": "64 Pages • Quick Revision Chart",
+      "reads": "12.1k reads",
+      "color": "0xFFD97706",
+      "url": "https://t.me/MockTester_Online"
+    },
+    {
+      "title": "2026 Monthly Current Affairs Magazine (Aug Edition)",
+      "tag": "📌 LATEST",
+      "badge": "ADDED TODAY",
+      "meta": "Full Edition • Bihar & National",
+      "reads": "9.8k reads",
+      "color": "0xFF059669",
+      "url": "https://t.me/MockTester_Online"
+    },
+    {
+      "title": "Modern Indian History: Timeline & Governor Generals",
+      "tag": "🗺️ MAP CRUX",
+      "badge": "ADDED TODAY",
+      "meta": "52 Pages • Exam Ready Notes",
+      "reads": "8.6k reads",
+      "color": "0xFFDC2626",
+      "url": "https://t.me/MockTester_Online"
+    },
+    {
+      "title": "Quantitative Aptitude & Reasoning Shortcut Tricks",
+      "tag": "🔥 TRICK SHEET",
+      "badge": "NEW ADDED",
+      "meta": "80 Pages • 500+ Solved Examples",
+      "reads": "15.3k reads",
+      "color": "0xEA580C",
+      "url": "https://t.me/MockTester_Online"
+    }
+  ],
+  "launch_roadmap": [
+    {
+      "text": "🔥 Coming Tomorrow: BSSC Inter Level Top 100 Qs",
+      "color": "0xFFFF4757"
+    },
+    {
+      "text": "✅ Just Added: Current Affairs Bulletin 2026",
+      "color": "0xFF059669"
+    },
+    {
+      "text": "📌 test BPSC Mains Answer Writing Practice",
+      "color": "0xFF2563EB"
+    }
+  ],
+  "promo_banners": [
+    {
+      "show": true,
+      "type": "mock",
+      "badge": "NEW MOCK",
+      "title": "BPSC Mega Mock 01",
+      "subtitle": "Real CBT interface - 150 questions, bilkul asal jaisa mahol",
+      "button_text": "Start Mock",
+      "mock_json": "sectional_mock/bpsc/cce/set1.json",
+      "color1": "#1D4ED8",
+      "color2": "#7C3AED",
+      "priority": 1
+    },
+    {
+      "show": true,
+      "type": "exam",
+      "badge": "NEW EXAM",
+      "title": "New Exam Updates",
+      "subtitle": "BPSC, BSSC aur Bihar Police ki taza jaankari yahin milegi",
+      "button_text": "See Updates",
+      "url": "https://www.mocktester.online",
+      "color1": "#065F46",
+      "color2": "#0D9488",
+      "priority": 2
+    }
+  ],
+  "payment": {
+    "upi_id": "me.nitesh47@okhdfcbank",
+    "upi_name": "MockTester",
+    "price": 49,
+    "days": 30
+  }
+}
