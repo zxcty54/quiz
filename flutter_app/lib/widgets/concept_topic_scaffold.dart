@@ -418,6 +418,7 @@ class ConceptMasteryCard extends StatelessWidget {
     required this.recap,
     required this.note,
     required this.nextLine,
+    required this.streakDays,
     required this.onReplay,
   });
 
@@ -431,6 +432,10 @@ class ConceptMasteryCard extends StatelessWidget {
   final String recap;
   final String note;
   final String nextLine;
+
+  /// Days the student has shown up and finished something. Zero hides the
+  /// line entirely - a streak of one is not worth a fanfare.
+  final int streakDays;
   final VoidCallback onReplay;
 
   @override
@@ -563,6 +568,28 @@ class ConceptMasteryCard extends StatelessWidget {
                   ),
                 ],
               ),
+            ),
+          ],
+          if (streakDays > 0) ...<Widget>[
+            const SizedBox(height: 10),
+            Row(
+              children: <Widget>[
+                const Icon(Icons.local_fire_department_rounded,
+                    size: 15, color: Colors.white),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    isHi
+                        ? '$streakDays din ki streak — ruk nahi hai, sirf badhi hai'
+                        : '$streakDays-day streak — it never drops, it only grows',
+                    style: TextStyle(
+                      fontSize: 11.5,
+                      fontWeight: FontWeight.w800,
+                      color: Colors.white.withValues(alpha: 0.95),
+                    ),
+                  ),
+                ),
+              ],
             ),
           ],
           if (note.isNotEmpty) ...<Widget>[

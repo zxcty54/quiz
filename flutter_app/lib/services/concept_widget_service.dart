@@ -338,6 +338,49 @@ class ConceptWidgetService {
   }
 
   // ------------------------------------------------------------------
+  // streak
+  // ------------------------------------------------------------------
+
+  /// How many distinct days the student has finished at least one topic.
+  static const String streakDaysKey = 'concept_streak_days';
+
+  /// The last day that counted, as milliseconds since epoch at local midnight.
+  static const String streakLastKey = 'concept_streak_last';
+
+  /// A streak that forgives: it grows by at most one per day and **never
+  /// shrinks**. Miss a week and the number waits where it was instead of
+  /// punishing the return - the point is to make showing up feel like
+  /// something, not to make absence feel like a loss.
+  static Future<int> streakDays() async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      return prefs.getInt(streakDaysKey) ?? 0;
+    } catch (error) {
+      debugPrint('Concept widgets: could not read the streak ($error)');
+      return 0;
+    }
+  }
+
+  /// Counts today towards the streak, once. Returns the streak after this
+  /// call, so the celebration can quote it.
+  static Future<int> registerStreakDay() async {
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final last = prefs.getInt(streakLastKey);
+      final days = prefs.getInt(streakDaysKey) ?? 0;
+      if (last == today.millisecondsSinceEpoch) return days;
+      await prefs.setInt(streakLastKey, today.millisecondsSinceEpoch);
+      await prefs.setInt(streakDaysKey, days + 1);
+      return days + 1;
+    } catch (error) {
+      debugPrint('Concept widgets: could not store the streak ($error)');
+      return 0;
+    }
+  }
+
+  // ------------------------------------------------------------------
   // day pacing
   // ------------------------------------------------------------------
 

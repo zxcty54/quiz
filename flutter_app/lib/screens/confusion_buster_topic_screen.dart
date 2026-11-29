@@ -37,6 +37,7 @@ class _ConfusionBusterTopicScreenState
   /// "play it again" means here: fresh reveals, fresh tally, nothing stored.
   int _attempt = 0;
   String _masterNote = '';
+  int _streak = 0;
 
   void _register(bool wasCorrect, int total) {
     final finishes = total > 0 && _answered + 1 >= total;
@@ -54,11 +55,13 @@ class _ConfusionBusterTopicScreenState
       ConceptWidgetKind.confusionBuster,
       widget.subtopic.id,
     );
+    final streak = await ConceptWidgetService.registerStreakDay();
     if (!mounted) return;
     setState(() {
       _masterNote = fresh
           ? 'Mastered list me jud gaya ✓'
           : 'Pehle se mastered tha — phir bhi shaaba';
+      _streak = streak;
     });
   }
 
@@ -214,6 +217,7 @@ class _ConfusionBusterTopicScreenState
             total: data.drillMcqs.length,
             recap: firstSentence(data.quickAnchor),
             note: _masterNote,
+            streakDays: _streak,
             nextLine: language == ConceptLanguage.hi
                 ? 'अगला टॉपिक कल खुलेगा — कार्ड पर मिलेगा।'
                 : 'The next topic unlocks tomorrow — it will be on your card.',

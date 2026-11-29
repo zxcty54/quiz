@@ -45,6 +45,7 @@ class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
   /// whole job. Reveals and tallies reset; the theory stays open, earned.
   int _attempt = 0;
   String _masterNote = '';
+  int _streak = 0;
 
   void _registerTrap(bool wasCorrect, TrapToTruth data) {
     final finishes = _trapsAnswered + 1 >= data.trapQuestions.length &&
@@ -78,11 +79,13 @@ class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
       ConceptWidgetKind.trapToTruth,
       widget.subtopic.id,
     );
+    final streak = await ConceptWidgetService.registerStreakDay();
     if (!mounted) return;
     setState(() {
       _masterNote = fresh
           ? 'Mastered list me jud gaya ✓'
           : 'Pehle se mastered tha — phir bhi shaaba';
+      _streak = streak;
     });
   }
 
@@ -284,6 +287,7 @@ class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
                     ? theory.goldenRules.first
                     : theory.hook),
                 note: _masterNote,
+                streakDays: _streak,
                 nextLine: isHi
                     ? 'अगला टॉपिक कल खुलेगा — कार्ड पर मिलेगा।'
                     : 'The next topic unlocks tomorrow — it will be on your card.',

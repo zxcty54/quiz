@@ -59,6 +59,7 @@ class TrapToTruthTeaserCard extends StatefulWidget {
 class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
   _TeaserData? _data;
   ConceptJourney? _journey;
+  int _streak = 0;
   TrapToTruth? _payload;
   bool _loading = true;
   bool _fetchFailed = false;
@@ -73,10 +74,12 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
     final kind = ConceptWidgetKind.trapToTruth;
     final data = await _loadTeaserData(kind);
     final journey = await ConceptWidgetService.journey(kind, data.index);
+    final streak = await ConceptWidgetService.streakDays();
     if (!mounted) return;
     setState(() {
       _data = data;
       _journey = journey;
+      _streak = streak;
       _loading = false;
     });
 
@@ -104,6 +107,7 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
     final kind = ConceptWidgetKind.trapToTruth;
     final seen = await ConceptWidgetService.seenIds(kind);
     final mastered = await ConceptWidgetService.masteredIds(kind);
+    final streak = await ConceptWidgetService.streakDays();
     if (!mounted) return;
     final current = _data;
     if (current == null) return;
@@ -114,6 +118,7 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
         seen: seen,
         mastered: mastered,
       );
+      _streak = streak;
     });
   }
 
@@ -158,6 +163,7 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
       middle: middle,
       journey: journey,
       rightLabel: _rightLabel(data, pick),
+      streakDays: _streak,
       primaryLabel: 'Topic clear karein',
       onPrimary: () async {
         _openTopic(context, ConceptWidgetKind.trapToTruth, pick);
@@ -181,6 +187,7 @@ class ConfusionBusterTeaserCard extends StatefulWidget {
 class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
   _TeaserData? _data;
   ConceptJourney? _journey;
+  int _streak = 0;
   bool _loading = true;
 
   bool _revealed = false;
@@ -198,10 +205,12 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
     final kind = ConceptWidgetKind.confusionBuster;
     final data = await _loadTeaserData(kind);
     final journey = await ConceptWidgetService.journey(kind, data.index);
+    final streak = await ConceptWidgetService.streakDays();
     if (!mounted) return;
     setState(() {
       _data = data;
       _journey = journey;
+      _streak = streak;
       _loading = false;
     });
   }
@@ -224,6 +233,7 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
     final kind = ConceptWidgetKind.confusionBuster;
     final seen = await ConceptWidgetService.seenIds(kind);
     final mastered = await ConceptWidgetService.masteredIds(kind);
+    final streak = await ConceptWidgetService.streakDays();
     if (!mounted) return;
     final current = _data;
     if (current == null) return;
@@ -234,6 +244,7 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
         seen: seen,
         mastered: mastered,
       );
+      _streak = streak;
     });
   }
 
@@ -271,6 +282,7 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
             ),
       journey: journey,
       rightLabel: _rightLabel(data, pick),
+      streakDays: _streak,
       primaryLabel: 'Farak padhein',
       onPrimary: () async {
         _openTopic(context, ConceptWidgetKind.confusionBuster, pick);
@@ -409,6 +421,7 @@ class _TeaserChrome extends StatelessWidget {
     required this.middle,
     required this.journey,
     required this.rightLabel,
+    required this.streakDays,
     required this.primaryLabel,
     required this.onPrimary,
   });
@@ -422,6 +435,7 @@ class _TeaserChrome extends StatelessWidget {
   final Widget middle;
   final ConceptJourney journey;
   final String rightLabel;
+  final int streakDays;
   final String primaryLabel;
   final Future<void> Function() onPrimary;
 
@@ -516,7 +530,7 @@ class _TeaserChrome extends StatelessWidget {
                 alignment: Alignment.topCenter,
                 child: middle,
               ),
-              _progressRow(journey, rightLabel),
+              _progressRow(journey, rightLabel, streakDays),
               const SizedBox(height: 11),
               SizedBox(
                 width: double.infinity,
@@ -532,8 +546,17 @@ class _TeaserChrome extends StatelessWidget {
 
 /// The journey read-out: which day of the walk the student is on, how many
 /// topics that has unlocked, and how far through the pool that is.
-Widget _progressRow(ConceptJourney journey, String rightLabel) {
+Widget _progressRow(
+  ConceptJourney journey,
+  String rightLabel,
+  int streakDays,
+) {
   final total = journey.totalDays;
+  final dayLabel = journey.isComplete
+      ? 'DIN ${journey.dayNumber} · cycle ${journey.cycleNumber}'
+      : 'DIN ${journey.dayNumber} / $total';
+  final leftLabel =
+      streakDays > 0 ? '$dayLabel  ·  🔥 $streakDays din' : dayLabel;
   return Padding(
     padding: const EdgeInsets.only(top: 12),
     child: Column(
@@ -542,9 +565,7 @@ Widget _progressRow(ConceptJourney journey, String rightLabel) {
         Row(
           children: <Widget>[
             Text(
-              journey.isComplete
-                  ? 'DIN ${journey.dayNumber} · cycle ${journey.cycleNumber}'
-                  : 'DIN ${journey.dayNumber} / $total',
+              leftLabel,
               style: TextStyle(
                 fontSize: 9.5,
                 fontWeight: FontWeight.w900,
