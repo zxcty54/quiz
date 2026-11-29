@@ -65,6 +65,12 @@ class ScienceStoryPick {
 class ScienceStoryService {
   ScienceStoryService._();
 
+  /// NOTE: the twelve monthly JSONs no longer ship in the APK. They were moved
+  /// out of `assets/data/` to `flutter_app/content/science_stories/` when the
+  /// home card was retired, so [bundledMonths] now finds nothing and every
+  /// screen built on this service stays silent. The corpus itself is intact in
+  /// the repository; bundling it again is a `git mv` back plus re-wiring the
+  /// card in `home_tab.dart`.
   static const String assetFolder = 'assets/data';
 
   /// The month that is always bundled and therefore always available.
