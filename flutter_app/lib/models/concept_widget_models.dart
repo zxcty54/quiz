@@ -696,10 +696,6 @@ class ConceptJourney {
     growable: false,
   );
 
-  late final Map<String, int> _dayById = <String, int>{
-    for (int day = 0; day < _order.length; day++) _order[day].id: day + 1,
-  };
-
   /// How many days this widget's pool lasts. 206 today; if the corpus grows to
   /// a topic a day for a year, this becomes 365 and nothing else changes.
   int get totalDays => index.subtopicCount;
@@ -711,14 +707,6 @@ class ConceptJourney {
   /// The topic this day's card teases and opens. Cycles once the pool ends.
   ConceptSubtopic? get todaysPick =>
       totalDays == 0 ? null : _order[_mod(dayNumber - 1, totalDays)];
-
-  /// Which day a subtopic unlocks, 1-based, or -1 when it is not in the index.
-  int dayOf(ConceptSubtopic subtopic) => _dayById[subtopic.id] ?? -1;
-
-  bool isUnlocked(ConceptSubtopic subtopic) {
-    final day = dayOf(subtopic);
-    return day > 0 && day <= dayNumber;
-  }
 
   bool get isComplete => unlockedCount >= totalDays && totalDays > 0;
 

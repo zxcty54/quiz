@@ -298,15 +298,6 @@ class ConceptWidgetService {
     }
   }
 
-  static Future<void> clearSeen(ConceptWidgetKind kind) async {
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      await prefs.remove(_seenKey(kind));
-    } catch (error) {
-      debugPrint('Concept widgets: could not clear seen ids ($error)');
-    }
-  }
-
   // ------------------------------------------------------------------
   // day pacing
   // ------------------------------------------------------------------

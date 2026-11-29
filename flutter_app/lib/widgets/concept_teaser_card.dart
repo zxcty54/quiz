@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../models/concept_widget_models.dart';
-import '../screens/concept_hub_screen.dart';
+import '../screens/confusion_buster_topic_screen.dart';
+import '../screens/trap_to_truth_topic_screen.dart';
 import '../services/concept_widget_service.dart';
 
 /// The two fast-track concept cards on the home tab.
@@ -24,6 +25,28 @@ import '../services/concept_widget_service.dart';
 /// day counter and the bar come from the journey — one topic unlocks per day,
 /// from the student's first open — so the card teases today's topic only. An
 /// answer tapped on the card is forgotten the moment it scrolls away.
+/// Confusion Buster reads as indigo, Trap to Truth as burnt orange; the topic
+/// screens own those colours, so the cards ask them rather than keeping a copy.
+Color _accentFor(ConceptWidgetKind kind) =>
+    kind == ConceptWidgetKind.trapToTruth
+        ? TrapToTruthTopicScreen.accent
+        : ConfusionBusterTopicScreen.accent;
+
+/// The only door into either widget now: today's topic, straight from the card.
+void _openTopic(
+  BuildContext context,
+  ConceptWidgetKind kind,
+  ConceptSubtopic subtopic,
+) {
+  Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      builder: (_) => kind == ConceptWidgetKind.trapToTruth
+          ? TrapToTruthTopicScreen(subtopic: subtopic)
+          : ConfusionBusterTopicScreen(subtopic: subtopic),
+    ),
+  );
+}
+
 class TrapToTruthTeaserCard extends StatefulWidget {
   const TrapToTruthTeaserCard({super.key, required this.isDarkMode});
 
@@ -123,7 +146,7 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
     }
 
     return _TeaserChrome(
-      accent: ConceptHubScreen.accentFor(ConceptWidgetKind.trapToTruth),
+      accent: _accentFor(ConceptWidgetKind.trapToTruth),
       isDarkMode: widget.isDarkMode,
       eyebrow: '🪤  TRAP TO TRUTH',
       chip: _subjectOf(data.index, pick),
@@ -135,15 +158,7 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
       seenToday: data.seen.contains(pick.id),
       primaryLabel: 'Topic clear karein',
       onPrimary: () async {
-        ConceptHubScreen.openSubtopic(
-          context,
-          ConceptWidgetKind.trapToTruth,
-          pick,
-        );
-        await _refreshSeen();
-      },
-      onBrowse: () async {
-        ConceptHubScreen.open(context, ConceptWidgetKind.trapToTruth);
+        _openTopic(context, ConceptWidgetKind.trapToTruth, pick);
         await _refreshSeen();
       },
     );
@@ -229,7 +244,7 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
     if (pick == null) return const SizedBox.shrink();
 
     return _TeaserChrome(
-      accent: ConceptHubScreen.accentFor(ConceptWidgetKind.confusionBuster),
+      accent: _accentFor(ConceptWidgetKind.confusionBuster),
       isDarkMode: widget.isDarkMode,
       eyebrow: '⚖️  CONFUSION BUSTER',
       chip: _subjectOf(data.index, pick),
@@ -255,15 +270,7 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
       seenToday: data.seen.contains(pick.id),
       primaryLabel: 'Farak padhein',
       onPrimary: () async {
-        ConceptHubScreen.openSubtopic(
-          context,
-          ConceptWidgetKind.confusionBuster,
-          pick,
-        );
-        await _refreshSeen();
-      },
-      onBrowse: () async {
-        ConceptHubScreen.open(context, ConceptWidgetKind.confusionBuster);
+        _openTopic(context, ConceptWidgetKind.confusionBuster, pick);
         await _refreshSeen();
       },
     );
@@ -386,7 +393,6 @@ class _TeaserChrome extends StatelessWidget {
     required this.seenToday,
     required this.primaryLabel,
     required this.onPrimary,
-    required this.onBrowse,
   });
 
   final Color accent;
@@ -401,7 +407,6 @@ class _TeaserChrome extends StatelessWidget {
   final bool seenToday;
   final String primaryLabel;
   final Future<void> Function() onPrimary;
-  final Future<void> Function() onBrowse;
 
   @override
   Widget build(BuildContext context) {
@@ -496,14 +501,9 @@ class _TeaserChrome extends StatelessWidget {
               ),
               _progressRow(journey, seenCount, seenToday),
               const SizedBox(height: 11),
-              Row(
-                children: <Widget>[
-                  Expanded(
-                    child: _primaryButton(primaryLabel, onPrimary),
-                  ),
-                  const SizedBox(width: 8),
-                  _ghostButton('Journey', onBrowse),
-                ],
+              SizedBox(
+                width: double.infinity,
+                child: _primaryButton(primaryLabel, onPrimary),
               ),
             ],
           ),
@@ -601,223 +601,6 @@ Widget _primaryButton(String label, Future<void> Function() onTap) {
       ),
     ),
   );
-}
-
-Widget _ghostButton(String label, Future<void> Function() onTap) {
-  return Material(
-    color: Colors.white.withValues(alpha: 0.16),
-    borderRadius: BorderRadius.circular(12),
-    child: InkWell(
-      borderRadius: BorderRadius.circular(12),
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
-        child: Text(
-          label,
-          style: TextStyle(
-            fontSize: 11,
-            fontWeight: FontWeight.w800,
-            color: Colors.white.withValues(alpha: 0.95),
-          ),
-        ),
-      ),
-    ),
-  );
-}
-
-/// A tag plus one line, on the card's own translucent panel.
-class _LineBlock extends StatelessWidget {
-  const _LineBlock({required this.tag, required this.body});
-
-  final String tag;
-  final String body;
-
-  @override
-  Widget build(BuildContext context) {
-    return _panel(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          _tag(tag),
-          const SizedBox(height: 4),
-          Text(
-            body,
-            style: TextStyle(
-              fontSize: 11.5,
-              fontWeight: FontWeight.w700,
-              height: 1.45,
-              color: Colors.white.withValues(alpha: 0.98),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _HiddenLineBlock extends StatelessWidget {
-  const _HiddenLineBlock({
-    required this.tag,
-    required this.hint,
-    required this.action,
-    required this.busy,
-    required this.onTap,
-  });
-
-  final String tag;
-  final String hint;
-  final String action;
-  final bool busy;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return _panel(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          _tag(tag),
-          const SizedBox(height: 4),
-          Text(
-            hint,
-            style: TextStyle(
-              fontSize: 11.5,
-              fontWeight: FontWeight.w700,
-              height: 1.42,
-              color: Colors.white.withValues(alpha: 0.97),
-            ),
-          ),
-          const SizedBox(height: 8),
-          GestureDetector(
-            onTap: busy ? null : onTap,
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: <Widget>[
-                if (busy)
-                  const SizedBox(
-                    width: 11,
-                    height: 11,
-                    child: CircularProgressIndicator(
-                      strokeWidth: 1.6,
-                      valueColor: AlwaysStoppedAnimation<Color>(Colors.white),
-                    ),
-                  )
-                else
-                  const Icon(Icons.visibility_rounded,
-                      size: 13, color: Colors.white),
-                const SizedBox(width: 6),
-                Text(
-                  action,
-                  style: TextStyle(
-                    fontSize: 10.5,
-                    fontWeight: FontWeight.w900,
-                    letterSpacing: 0.3,
-                    color: Colors.white.withValues(alpha: 0.95),
-                    decoration: TextDecoration.underline,
-                    decorationColor: Colors.white.withValues(alpha: 0.6),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-/// Shown while today's file is on its way. Fixed height so the card does not
-/// jump twice.
-class _WaitingBlock extends StatelessWidget {
-  const _WaitingBlock({required this.lines});
-
-  final int lines;
-
-  @override
-  Widget build(BuildContext context) {
-    return _panel(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Row(
-            children: <Widget>[
-              const SizedBox(
-                width: 10,
-                height: 10,
-                child: CircularProgressIndicator(
-                  strokeWidth: 1.5,
-                  valueColor: AlwaysStoppedAnimation<Color>(Colors.white),
-                ),
-              ),
-              const SizedBox(width: 7),
-              _tag('TRAP LAAYA JA RAHA HAI'),
-            ],
-          ),
-          const SizedBox(height: 8),
-          for (int i = 0; i < lines; i++)
-            Container(
-              height: 8,
-              margin: const EdgeInsets.only(bottom: 6),
-              decoration: BoxDecoration(
-                color: Colors.white.withValues(alpha: i == lines - 1 ? 0.14 : 0.2),
-                borderRadius: BorderRadius.circular(4),
-              ),
-              width: i == lines - 1 ? 140 : double.infinity,
-            ),
-        ],
-      ),
-    );
-  }
-}
-
-class _OfflineBlock extends StatelessWidget {
-  const _OfflineBlock({required this.text, required this.onRetry});
-
-  final String text;
-  final VoidCallback onRetry;
-
-  @override
-  Widget build(BuildContext context) {
-    return _panel(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          _tag('ABHI NAHI MILA'),
-          const SizedBox(height: 4),
-          Text(
-            text,
-            style: TextStyle(
-              fontSize: 11.5,
-              fontWeight: FontWeight.w700,
-              height: 1.45,
-              color: Colors.white.withValues(alpha: 0.95),
-            ),
-          ),
-          const SizedBox(height: 8),
-          GestureDetector(
-            onTap: onRetry,
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: <Widget>[
-                const Icon(Icons.refresh_rounded, size: 13, color: Colors.white),
-                const SizedBox(width: 6),
-                Text(
-                  'Phir koshish karein',
-                  style: TextStyle(
-                    fontSize: 10.5,
-                    fontWeight: FontWeight.w900,
-                    color: Colors.white.withValues(alpha: 0.95),
-                    decoration: TextDecoration.underline,
-                    decorationColor: Colors.white.withValues(alpha: 0.6),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
 }
 
 /// Today's trap question, answerable right on the home card.
