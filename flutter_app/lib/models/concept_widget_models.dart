@@ -119,6 +119,21 @@ const List<String> _boilerplateTails = <String>[
       'anticipate what changes next.',
 ];
 
+/// The first sentence of a teaching line, for screens that celebrate with one
+/// idea instead of a whole paragraph. Ends at a full stop, danda, exclamation
+/// or question mark that is followed by a space, so "R.H. Whittaker" and
+/// "(…rakhta hai!)" stay inside their sentence.
+String firstSentence(String text) {
+  final collapsed = _collapse(text);
+  for (int i = 0; i < collapsed.length; i++) {
+    final char = collapsed[i];
+    final ends = char == '.' || char == '।' || char == '!' || char == '?';
+    final followedBySpace = i + 1 < collapsed.length && collapsed[i + 1] == ' ';
+    if (ends && followedBySpace) return collapsed.substring(0, i + 1).trim();
+  }
+  return collapsed;
+}
+
 /// Drops the placeholder suffix the old generator left in headings, so
 /// "Procurement and the connected idea" reads as "Procurement".
 String cleanHeading(String heading) {

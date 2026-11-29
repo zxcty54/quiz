@@ -101,7 +101,9 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
   }
 
   Future<void> _refreshSeen() async {
-    final seen = await ConceptWidgetService.seenIds(ConceptWidgetKind.trapToTruth);
+    final kind = ConceptWidgetKind.trapToTruth;
+    final seen = await ConceptWidgetService.seenIds(kind);
+    final mastered = await ConceptWidgetService.masteredIds(kind);
     if (!mounted) return;
     final current = _data;
     if (current == null) return;
@@ -110,6 +112,7 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
         index: current.index,
         language: current.language,
         seen: seen,
+        mastered: mastered,
       );
     });
   }
@@ -154,8 +157,7 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
       structureLine: '2 trap  •  topic clear  •  8 rapid  •  5 min',
       middle: middle,
       journey: journey,
-      seenCount: data.seen.length,
-      seenToday: data.seen.contains(pick.id),
+      rightLabel: _rightLabel(data, pick),
       primaryLabel: 'Topic clear karein',
       onPrimary: () async {
         _openTopic(context, ConceptWidgetKind.trapToTruth, pick);
@@ -219,8 +221,9 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
   }
 
   Future<void> _refreshSeen() async {
-    final seen =
-        await ConceptWidgetService.seenIds(ConceptWidgetKind.confusionBuster);
+    final kind = ConceptWidgetKind.confusionBuster;
+    final seen = await ConceptWidgetService.seenIds(kind);
+    final mastered = await ConceptWidgetService.masteredIds(kind);
     if (!mounted) return;
     final current = _data;
     if (current == null) return;
@@ -229,6 +232,7 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
         index: current.index,
         language: current.language,
         seen: seen,
+        mastered: mastered,
       );
     });
   }
@@ -266,8 +270,7 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
               onTap: () => _reveal(pick),
             ),
       journey: journey,
-      seenCount: data.seen.length,
-      seenToday: data.seen.contains(pick.id),
+      rightLabel: _rightLabel(data, pick),
       primaryLabel: 'Farak padhein',
       onPrimary: () async {
         _openTopic(context, ConceptWidgetKind.confusionBuster, pick);
@@ -286,18 +289,34 @@ class _TeaserData {
     required this.index,
     required this.language,
     required this.seen,
+    required this.mastered,
   });
 
   final ConceptIndex index;
   final ConceptLanguage language;
   final Set<String> seen;
+  final Set<String> mastered;
 }
 
 Future<_TeaserData> _loadTeaserData(ConceptWidgetKind kind) async {
   final index = await ConceptWidgetService.loadIndex(kind);
   final language = await ConceptWidgetService.language();
   final seen = await ConceptWidgetService.seenIds(kind);
-  return _TeaserData(index: index, language: language, seen: seen);
+  final mastered = await ConceptWidgetService.masteredIds(kind);
+  return _TeaserData(
+    index: index,
+    language: language,
+    seen: seen,
+    mastered: mastered,
+  );
+}
+
+/// What the card's right-hand slot says about today's topic: finished beats
+/// opened beats untouched.
+String _rightLabel(_TeaserData data, ConceptSubtopic pick) {
+  if (data.mastered.contains(pick.id)) return 'Mastered ✓✓';
+  if (data.seen.contains(pick.id)) return 'Yeh padh chuke ✓';
+  return '${data.seen.length} dekhe';
 }
 
 String _subjectOf(ConceptIndex index, ConceptSubtopic pick) {
@@ -389,8 +408,7 @@ class _TeaserChrome extends StatelessWidget {
     required this.structureLine,
     required this.middle,
     required this.journey,
-    required this.seenCount,
-    required this.seenToday,
+    required this.rightLabel,
     required this.primaryLabel,
     required this.onPrimary,
   });
@@ -403,8 +421,7 @@ class _TeaserChrome extends StatelessWidget {
   final String structureLine;
   final Widget middle;
   final ConceptJourney journey;
-  final int seenCount;
-  final bool seenToday;
+  final String rightLabel;
   final String primaryLabel;
   final Future<void> Function() onPrimary;
 
@@ -499,7 +516,7 @@ class _TeaserChrome extends StatelessWidget {
                 alignment: Alignment.topCenter,
                 child: middle,
               ),
-              _progressRow(journey, seenCount, seenToday),
+              _progressRow(journey, rightLabel),
               const SizedBox(height: 11),
               SizedBox(
                 width: double.infinity,
@@ -515,7 +532,7 @@ class _TeaserChrome extends StatelessWidget {
 
 /// The journey read-out: which day of the walk the student is on, how many
 /// topics that has unlocked, and how far through the pool that is.
-Widget _progressRow(ConceptJourney journey, int seenCount, bool seenToday) {
+Widget _progressRow(ConceptJourney journey, String rightLabel) {
   final total = journey.totalDays;
   return Padding(
     padding: const EdgeInsets.only(top: 12),
@@ -537,7 +554,7 @@ Widget _progressRow(ConceptJourney journey, int seenCount, bool seenToday) {
             ),
             const Spacer(),
             Text(
-              seenToday ? 'Yeh padh chuke ✓' : '$seenCount dekhe',
+              rightLabel,
               style: TextStyle(
                 fontSize: 9.5,
                 fontWeight: FontWeight.w800,

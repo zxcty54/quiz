@@ -269,6 +269,13 @@ class ConceptWidgetService {
 
   static String _seenKey(ConceptWidgetKind kind) => 'concept_seen_${kind.id}';
 
+  /// A mastered marker is the same *kind* of thing as the seen marker: one flag
+  /// per subtopic, no score, no attempt history, no per-question record. It
+  /// exists so finishing a topic leaves something behind that the next day's
+  /// card can acknowledge.
+  static String _masteredKey(ConceptWidgetKind kind) =>
+      'concept_mastered_${kind.id}';
+
   /// Ids of the subtopics opened on this device. A marker, not a score: it only
   /// exists so a chapter can show how much is left.
   static Future<Set<String>> seenIds(ConceptWidgetKind kind) async {
@@ -295,6 +302,38 @@ class ConceptWidgetService {
       await prefs.setStringList(key, <String>[...current, subtopicId]);
     } catch (error) {
       debugPrint('Concept widgets: could not store a seen id ($error)');
+    }
+  }
+
+  /// Ids of the subtopics finished end to end on this device.
+  static Future<Set<String>> masteredIds(ConceptWidgetKind kind) async {
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      return (prefs.getStringList(_masteredKey(kind)) ?? const <String>[])
+          .toSet();
+    } catch (error) {
+      debugPrint('Concept widgets: could not read mastered ids ($error)');
+      return <String>{};
+    }
+  }
+
+  /// Flags a subtopic as mastered. Returns true when this call is the one that
+  /// added it, so the screen can say "jud gaya" versus "pehle se tha".
+  static Future<bool> markMastered(
+    ConceptWidgetKind kind,
+    String subtopicId,
+  ) async {
+    if (subtopicId.isEmpty) return false;
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final key = _masteredKey(kind);
+      final current = prefs.getStringList(key) ?? const <String>[];
+      if (current.contains(subtopicId)) return false;
+      await prefs.setString(key, <String>[...current, subtopicId]);
+      return true;
+    } catch (error) {
+      debugPrint('Concept widgets: could not store a mastered id ($error)');
+      return false;
     }
   }
 

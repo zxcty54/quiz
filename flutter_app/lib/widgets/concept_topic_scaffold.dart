@@ -399,3 +399,247 @@ class ConceptCard extends StatelessWidget {
     );
   }
 }
+
+/// The finish line of a topic: shown the moment the last question of the
+/// widget has been revealed.
+///
+/// These widgets are not tests, so mastery means "finished end to end", not
+/// "scored above a line" — the tally is here for satisfaction, not as a gate.
+/// The card closes the loop three ways: it stamps the topic, hands over one
+/// line worth keeping, and points at tomorrow's locked topic so finishing
+/// today is what creates tomorrow's curiosity.
+class ConceptMasteryCard extends StatelessWidget {
+  const ConceptMasteryCard({
+    super.key,
+    required this.language,
+    required this.accent,
+    required this.correct,
+    required this.total,
+    required this.recap,
+    required this.note,
+    required this.nextLine,
+    required this.onReplay,
+  });
+
+  final ConceptLanguage language;
+  final Color accent;
+  final int correct;
+  final int total;
+
+  /// The one line to walk away with: the anchor for a Confusion Buster, a
+  /// golden rule for a Trap to Truth.
+  final String recap;
+  final String note;
+  final String nextLine;
+  final VoidCallback onReplay;
+
+  @override
+  Widget build(BuildContext context) {
+    final isHi = language == ConceptLanguage.hi;
+    final deep = Color.alphaBlend(Colors.black.withValues(alpha: 0.34), accent);
+    return Container(
+      margin: const EdgeInsets.only(top: 6, bottom: 14),
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: <Color>[accent, deep],
+        ),
+        borderRadius: BorderRadius.circular(20),
+        boxShadow: <BoxShadow>[
+          BoxShadow(
+            color: accent.withValues(alpha: 0.30),
+            blurRadius: 20,
+            offset: const Offset(0, 8),
+          ),
+        ],
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Row(
+            children: <Widget>[
+              Container(
+                width: 38,
+                height: 38,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  color: Colors.white.withValues(alpha: 0.2),
+                  shape: BoxShape.circle,
+                ),
+                child: const Icon(
+                  Icons.emoji_events_rounded,
+                  size: 20,
+                  color: Colors.white,
+                ),
+              ),
+              const SizedBox(width: 11),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    Text(
+                      isHi ? 'टॉपिक मास्टर!' : 'TOPIC MASTERED',
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w900,
+                        letterSpacing: 0.4,
+                        color: Colors.white,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      isHi
+                          ? 'सारे $total सवाल निपट गए'
+                          : 'All $total questions cleared',
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w700,
+                        color: Colors.white.withValues(alpha: 0.88),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(20),
+                ),
+                child: Text(
+                  '$correct / $total',
+                  style: TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w900,
+                    color: correct == total ? const Color(0xFF15803D) : deep,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          if (correct == total && total > 0) ...<Widget>[
+            const SizedBox(height: 10),
+            Text(
+              isHi ? 'बिना फँसे — पूरा साफ़!' : 'Not one trap sprang — clean sweep!',
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w800,
+                color: Colors.white.withValues(alpha: 0.95),
+              ),
+            ),
+          ],
+          if (recap.isNotEmpty) ...<Widget>[
+            const SizedBox(height: 12),
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.all(11),
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: 0.16),
+                borderRadius: BorderRadius.circular(13),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Text(
+                    isHi ? 'साथ ले जाने वाली लाइन' : 'THE LINE TO KEEP',
+                    style: TextStyle(
+                      fontSize: 8.5,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: 0.7,
+                      color: Colors.white.withValues(alpha: 0.85),
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    recap,
+                    style: TextStyle(
+                      fontSize: 12.5,
+                      height: 1.46,
+                      fontWeight: FontWeight.w700,
+                      color: Colors.white.withValues(alpha: 0.98),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
+          if (note.isNotEmpty) ...<Widget>[
+            const SizedBox(height: 10),
+            Row(
+              children: <Widget>[
+                Icon(Icons.verified_rounded, size: 14, color: Colors.white),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text(
+                    note,
+                    style: TextStyle(
+                      fontSize: 11,
+                      fontWeight: FontWeight.w700,
+                      color: Colors.white.withValues(alpha: 0.92),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ],
+          const SizedBox(height: 12),
+          Row(
+            children: <Widget>[
+              Expanded(
+                child: Material(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(12),
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(12),
+                    onTap: onReplay,
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 10),
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: <Widget>[
+                          Icon(
+                            Icons.refresh_rounded,
+                            size: 14,
+                            color: deep,
+                          ),
+                          const SizedBox(width: 6),
+                          Text(
+                            isHi ? 'दोबारा खेलो' : 'Play it again',
+                            style: TextStyle(
+                              fontSize: 11.5,
+                              fontWeight: FontWeight.w900,
+                              color: deep,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 10),
+          Row(
+            children: <Widget>[
+              Icon(Icons.lock_rounded, size: 12, color: Colors.white.withValues(alpha: 0.85)),
+              const SizedBox(width: 6),
+              Expanded(
+                child: Text(
+                  nextLine,
+                  style: TextStyle(
+                    fontSize: 10.5,
+                    fontWeight: FontWeight.w700,
+                    color: Colors.white.withValues(alpha: 0.85),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show HapticFeedback;
 
 import '../models/concept_widget_models.dart';
 import '../services/concept_widget_service.dart';
@@ -32,6 +33,35 @@ class _ConfusionBusterTopicScreenState
   int _answered = 0;
   int _correct = 0;
 
+  /// Bumping this rebuilds the question list from scratch, which is what
+  /// "play it again" means here: fresh reveals, fresh tally, nothing stored.
+  int _attempt = 0;
+  String _masterNote = '';
+
+  void _register(bool wasCorrect, int total) {
+    final finishes = total > 0 && _answered + 1 >= total;
+    setState(() {
+      _answered += 1;
+      if (wasCorrect) _correct += 1;
+    });
+    if (wasCorrect) HapticFeedback.lightImpact();
+    if (finishes) _celebrate();
+  }
+
+  Future<void> _celebrate() async {
+    HapticFeedback.mediumImpact();
+    final fresh = await ConceptWidgetService.markMastered(
+      ConceptWidgetKind.confusionBuster,
+      widget.subtopic.id,
+    );
+    if (!mounted) return;
+    setState(() {
+      _masterNote = fresh
+          ? 'Mastered list me jud gaya ✓'
+          : 'Pehle se mastered tha — phir bhi shaaba';
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     return ConceptTopicScaffold<ConfusionBuster>(
@@ -52,6 +82,7 @@ class _ConfusionBusterTopicScreenState
     final header = data.header;
 
     return ListView(
+      key: ValueKey<int>(_attempt),
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 34),
       children: <Widget>[
         Text(
@@ -171,9 +202,26 @@ class _ConfusionBusterTopicScreenState
             language: language,
             accent: accent,
             position: '${i + 1} / ${data.drillMcqs.length}',
-            onAnswered: (wasCorrect) => setState(() {
-              _answered += 1;
-              if (wasCorrect) _correct += 1;
+            onAnswered: (wasCorrect) =>
+                _register(wasCorrect, data.drillMcqs.length),
+          ),
+
+        if (data.drillMcqs.isNotEmpty && _answered >= data.drillMcqs.length)
+          ConceptMasteryCard(
+            language: language,
+            accent: accent,
+            correct: _correct,
+            total: data.drillMcqs.length,
+            recap: firstSentence(data.quickAnchor),
+            note: _masterNote,
+            nextLine: language == ConceptLanguage.hi
+                ? 'अगला टॉपिक कल खुलेगा — कार्ड पर मिलेगा।'
+                : 'The next topic unlocks tomorrow — it will be on your card.',
+            onReplay: () => setState(() {
+              _attempt += 1;
+              _answered = 0;
+              _correct = 0;
+              _masterNote = '';
             }),
           ),
 

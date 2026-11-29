@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show HapticFeedback;
 
 import '../models/concept_widget_models.dart';
 import '../services/concept_widget_service.dart';
@@ -36,8 +37,54 @@ class TrapToTruthTopicScreen extends StatefulWidget {
 class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
   bool _theoryOpen = false;
   int _trapsAnswered = 0;
+  int _trapsCorrect = 0;
   int _rapidAnswered = 0;
   int _rapidCorrect = 0;
+
+  /// Bumping this rebuilds every question from scratch: the replay button's
+  /// whole job. Reveals and tallies reset; the theory stays open, earned.
+  int _attempt = 0;
+  String _masterNote = '';
+
+  void _registerTrap(bool wasCorrect, TrapToTruth data) {
+    final finishes = _trapsAnswered + 1 >= data.trapQuestions.length &&
+        _rapidAnswered >= data.rapidMcqs.length &&
+        data.rapidMcqs.isNotEmpty;
+    setState(() {
+      _trapsAnswered += 1;
+      if (wasCorrect) _trapsCorrect += 1;
+    });
+    if (wasCorrect) HapticFeedback.lightImpact();
+    // Traps sit above the rapid list, but nothing stops a student from doing
+    // the rapid fire first; the finish line must fire from whichever side is
+    // answered last.
+    if (finishes) _celebrate();
+  }
+
+  void _registerRapid(bool wasCorrect, TrapToTruth data) {
+    final finishes = _rapidAnswered + 1 >= data.rapidMcqs.length &&
+        _trapsAnswered >= data.trapQuestions.length;
+    setState(() {
+      _rapidAnswered += 1;
+      if (wasCorrect) _rapidCorrect += 1;
+    });
+    if (wasCorrect) HapticFeedback.lightImpact();
+    if (finishes) _celebrate();
+  }
+
+  Future<void> _celebrate() async {
+    HapticFeedback.mediumImpact();
+    final fresh = await ConceptWidgetService.markMastered(
+      ConceptWidgetKind.trapToTruth,
+      widget.subtopic.id,
+    );
+    if (!mounted) return;
+    setState(() {
+      _masterNote = fresh
+          ? 'Mastered list me jud gaya ✓'
+          : 'Pehle se mastered tha — phir bhi shaaba';
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -60,6 +107,7 @@ class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
         data.trapQuestions.isNotEmpty;
 
     return ListView(
+      key: ValueKey<int>(_attempt),
       padding: const EdgeInsets.fromLTRB(16, 14, 16, 34),
       children: <Widget>[
         Text(
@@ -126,7 +174,7 @@ class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
               language: language,
               accent: warning,
               position: isHi ? 'ट्रैप ${i + 1}' : 'TRAP ${i + 1}',
-              onAnswered: (_) => setState(() => _trapsAnswered += 1),
+              onAnswered: (wasCorrect) => _registerTrap(wasCorrect, data),
             ),
         ],
 
@@ -215,10 +263,7 @@ class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
                 accent: accent,
                 compact: true,
                 position: '${i + 1} / ${data.rapidMcqs.length}',
-                onAnswered: (wasCorrect) => setState(() {
-                  _rapidAnswered += 1;
-                  if (wasCorrect) _rapidCorrect += 1;
-                }),
+                onAnswered: (wasCorrect) => _registerRapid(wasCorrect, data),
               ),
             if (_rapidAnswered >= data.rapidMcqs.length)
               _DoneBanner(
@@ -226,6 +271,30 @@ class _TrapToTruthTopicScreenState extends State<TrapToTruthTopicScreen> {
                 total: data.rapidMcqs.length,
                 accent: accent,
                 language: language,
+              ),
+            if (data.rapidMcqs.isNotEmpty &&
+                _trapsAnswered >= data.trapQuestions.length &&
+                _rapidAnswered >= data.rapidMcqs.length)
+              ConceptMasteryCard(
+                language: language,
+                accent: accent,
+                correct: _trapsCorrect + _rapidCorrect,
+                total: data.trapQuestions.length + data.rapidMcqs.length,
+                recap: firstSentence(theory.goldenRules.isNotEmpty
+                    ? theory.goldenRules.first
+                    : theory.hook),
+                note: _masterNote,
+                nextLine: isHi
+                    ? 'अगला टॉपिक कल खुलेगा — कार्ड पर मिलेगा।'
+                    : 'The next topic unlocks tomorrow — it will be on your card.',
+                onReplay: () => setState(() {
+                  _attempt += 1;
+                  _trapsAnswered = 0;
+                  _trapsCorrect = 0;
+                  _rapidAnswered = 0;
+                  _rapidCorrect = 0;
+                  _masterNote = '';
+                }),
               ),
           ],
         ],
