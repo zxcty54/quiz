@@ -11,6 +11,7 @@ import '../../widgets/district_top_leaderboard_widget.dart';
 import '../../widgets/challenge_card_widget.dart';
 import '../../widgets/due_revision_card.dart';
 import '../../widgets/reality_truth_teaser_card.dart';
+import '../../widgets/concept_teaser_card.dart';
 import '../../widgets/science_story_teaser_card.dart';
 import '../../widgets/home_greeting_header.dart';
 import '../../widgets/promo_banner_carousel.dart';
@@ -117,6 +118,18 @@ class _HomeTabState extends State<HomeTab> {
             // 2C. AAJ KA REALITY CHECK ("Reality Truth" - 800 topics ka index
             // bundled hai, poori jaanch content_base se aati hai)
             RealityTruthTeaserCard(isDarkMode: widget.isDarkMode),
+            const SizedBox(height: 18),
+
+            // 2D. TRAP TO TRUTH (fast-track concept widget #1: pehle 2 trap
+            // question, phir topic clear, phir 8 rapid fire). Index bundled hai,
+            // khula hua topic content_base se aata hai.
+            TrapToTruthTeaserCard(isDarkMode: widget.isDarkMode),
+            const SizedBox(height: 18),
+
+            // 2E. CONFUSION BUSTER (fast-track concept widget #2: "X vs Y" -
+            // comparison table, exceptions, 10 drill). Same delivery path, but
+            // the two widgets stay separate: no cross-link between them.
+            ConfusionBusterTeaserCard(isDarkMode: widget.isDarkMode),
             const SizedBox(height: 18),
 
             // 3. MY COACHING / DISCOVER COACHING
