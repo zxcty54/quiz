@@ -603,6 +603,201 @@ Widget _primaryButton(String label, Future<void> Function() onTap) {
   );
 }
 
+/// A tag plus one line, on the card's own translucent panel.
+class _LineBlock extends StatelessWidget {
+  const _LineBlock({required this.tag, required this.body});
+
+  final String tag;
+  final String body;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          _tag(tag),
+          const SizedBox(height: 4),
+          Text(
+            body,
+            style: TextStyle(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w700,
+              height: 1.45,
+              color: Colors.white.withValues(alpha: 0.98),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _HiddenLineBlock extends StatelessWidget {
+  const _HiddenLineBlock({
+    required this.tag,
+    required this.hint,
+    required this.action,
+    required this.busy,
+    required this.onTap,
+  });
+
+  final String tag;
+  final String hint;
+  final String action;
+  final bool busy;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          _tag(tag),
+          const SizedBox(height: 4),
+          Text(
+            hint,
+            style: TextStyle(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w700,
+              height: 1.42,
+              color: Colors.white.withValues(alpha: 0.97),
+            ),
+          ),
+          const SizedBox(height: 8),
+          GestureDetector(
+            onTap: busy ? null : onTap,
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                if (busy)
+                  const SizedBox(
+                    width: 11,
+                    height: 11,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 1.6,
+                      valueColor: AlwaysStoppedAnimation<Color>(Colors.white),
+                    ),
+                  )
+                else
+                  const Icon(Icons.visibility_rounded,
+                      size: 13, color: Colors.white),
+                const SizedBox(width: 6),
+                Text(
+                  action,
+                  style: TextStyle(
+                    fontSize: 10.5,
+                    fontWeight: FontWeight.w900,
+                    letterSpacing: 0.3,
+                    color: Colors.white.withValues(alpha: 0.95),
+                    decoration: TextDecoration.underline,
+                    decorationColor: Colors.white.withValues(alpha: 0.6),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Shown while today's file is on its way. Fixed height so the card does not
+/// jump twice.
+class _WaitingBlock extends StatelessWidget {
+  const _WaitingBlock({required this.lines});
+
+  final int lines;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Row(
+            children: <Widget>[
+              const SizedBox(
+                width: 10,
+                height: 10,
+                child: CircularProgressIndicator(
+                  strokeWidth: 1.5,
+                  valueColor: AlwaysStoppedAnimation<Color>(Colors.white),
+                ),
+              ),
+              const SizedBox(width: 7),
+              _tag('TRAP LAAYA JA RAHA HAI'),
+            ],
+          ),
+          const SizedBox(height: 8),
+          for (int i = 0; i < lines; i++)
+            Container(
+              height: 8,
+              margin: const EdgeInsets.only(bottom: 6),
+              decoration: BoxDecoration(
+                color: Colors.white.withValues(alpha: i == lines - 1 ? 0.14 : 0.2),
+                borderRadius: BorderRadius.circular(4),
+              ),
+              width: i == lines - 1 ? 140 : double.infinity,
+            ),
+        ],
+      ),
+    );
+  }
+}
+
+class _OfflineBlock extends StatelessWidget {
+  const _OfflineBlock({required this.text, required this.onRetry});
+
+  final String text;
+  final VoidCallback onRetry;
+
+  @override
+  Widget build(BuildContext context) {
+    return _panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          _tag('ABHI NAHI MILA'),
+          const SizedBox(height: 4),
+          Text(
+            text,
+            style: TextStyle(
+              fontSize: 11.5,
+              fontWeight: FontWeight.w700,
+              height: 1.45,
+              color: Colors.white.withValues(alpha: 0.95),
+            ),
+          ),
+          const SizedBox(height: 8),
+          GestureDetector(
+            onTap: onRetry,
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                const Icon(Icons.refresh_rounded, size: 13, color: Colors.white),
+                const SizedBox(width: 6),
+                Text(
+                  'Phir koshish karein',
+                  style: TextStyle(
+                    fontSize: 10.5,
+                    fontWeight: FontWeight.w900,
+                    color: Colors.white.withValues(alpha: 0.95),
+                    decoration: TextDecoration.underline,
+                    decorationColor: Colors.white.withValues(alpha: 0.6),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 /// Today's trap question, answerable right on the home card.
 ///
 /// Generated traps arrive as "Consider the following statements… 1. … 2. …"
