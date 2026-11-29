@@ -1,0 +1,264 @@
+{
+  "id": "cb_geography_population_states_and_maps_maps_scale_and_directions",
+  "widget_type": "confusion_buster",
+  "subject": "geography",
+  "chapter_no": 7,
+  "chapter_slug": "population_states_and_maps",
+  "chapter_title_en": "Population, States and Reading Maps",
+  "chapter_title_hi": "जनसंख्या, राज्य एवं मानचित्र-पठन",
+  "subtopic_no": 3,
+  "slug": "maps_scale_and_directions",
+  "title_en": "Map Scale vs Direction vs Grid References",
+  "title_hi": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ",
+  "pair_a_en": "Scale and distance",
+  "pair_a_hi": "मापक एवं दूरी",
+  "pair_b_en": "Direction and coordinates",
+  "pair_b_hi": "दिशा एवं निर्देशांक",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "geography.cartography.maps_and_indian_regions",
+  "quick_anchor": "A large-scale map covers a smaller area with more detail; a small-scale map covers a larger area with less detail. Representative fraction 1:50,000 means one unit on the map equals 50,000 of the same units on the ground. Always convert units consistently.",
+  "comparison_rows": [
+    {
+      "criteria": "What it answers",
+      "a": "Scale: how far on ground?",
+      "b": "Direction: which way?"
+    },
+    {
+      "criteria": "Coverage",
+      "a": "Large scale: small area, more detail",
+      "b": "Small scale: large area, less detail"
+    },
+    {
+      "criteria": "Symbol meaning",
+      "a": "Legend explains mapped symbols",
+      "b": "North arrow gives orientation"
+    },
+    {
+      "criteria": "Position",
+      "a": "Latitude/longitude coordinate",
+      "b": "Grid reference locates point"
+    },
+    {
+      "criteria": "Relief",
+      "a": "Contour line joins equal elevation",
+      "b": "Close lines mean steep slope"
+    },
+    {
+      "criteria": "Digital tools",
+      "a": "Remote sensing gathers data",
+      "b": "GIS stores, analyzes and maps it"
+    }
+  ],
+  "exception_alerts": [
+    "On \"Coverage\" the two are not interchangeable: Large scale: small area, more detail — whereas Small scale: large area, less detail.",
+    "A familiar label is not proof. Check \"Symbol meaning\" and \"Position\" separately before choosing between \"Scale and distance\" and \"Direction and coordinates\".",
+    "Small-scale map is the most-quoted term in this topic, and its definition is what fixes the scope — read it whole: A small-scale map shows a larger area with less detail than a large-scale map."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_01",
+      "qe": "In the context of Map Scale vs Direction vs Grid References, which statement correctly defines Map scale?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ के संदर्भ में, मानचित्र मापक की सही परिभाषा कौन-सा कथन है?",
+      "oe": [
+        "India's physical regions such as Himalaya, plains, plateau, desert and coasts cross or shape State boundaries.",
+        "Map scale is the ratio between a distance on a map and the corresponding ground distance.",
+        "Fertile alluvial plains support intensive agriculture in Bihar, though holdings, water access and productivity vary widely.",
+        "India has 28 States and 8 Union Territories as of 2026; these are different constitutional categories."
+      ],
+      "oh": [
+        "हिमालय, मैदान, पठार, मरुस्थल और तट जैसे भौतिक प्रदेश राज्यों की सीमाओं को पार या प्रभावित करते हैं।",
+        "मानचित्र मापक मानचित्र की दूरी और धरातल की संबंधित दूरी का अनुपात है।",
+        "उपजाऊ जलोढ़ मैदान बिहार में गहन खेती सहारा देते हैं, पर जोत, पानी और उत्पादकता में बड़ा अंतर है।",
+        "2026 तक भारत में 28 राज्य और 8 केंद्रशासित प्रदेश हैं; ये अलग संवैधानिक श्रेणियाँ हैं।"
+      ],
+      "a": 1,
+      "e": "Map scale is the ratio between a distance on a map and the corresponding ground distance. The other three options are the defining statements of Regional geography, India's States and UTs and Agricultural land, which are separate ideas and must not be interchanged with Map scale.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_02",
+      "qe": "Between Large-scale map and Latitude-longitude grid in Map Scale vs Direction vs Grid References, which statement is true only of Latitude-longitude grid?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ में बड़े मापक का मानचित्र तथा अक्षांश-देशांतर जाल में से, कौन-सा कथन केवल अक्षांश-देशांतर जाल के लिए सही है?",
+      "oe": [
+        "State reorganization can reflect administrative, linguistic and other considerations, but States remain parts of the Union.",
+        "The Kosi has shifted its channel across its broad alluvial fan over historical time, creating flood and sediment challenges.",
+        "India has single citizenship; moving between States does not create a new State nationality.",
+        "Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines."
+      ],
+      "oh": [
+        "राज्य पुनर्गठन प्रशासनिक, भाषायी और अन्य विचारों पर हो सकता है, पर राज्य संघ के भाग रहते हैं।",
+        "कोसी ऐतिहासिक समय में अपने विस्तृत जलोढ़ पंखे पर धारा बदलती रही, जिससे बाढ़ और अवसाद की चुनौती बनी।",
+        "भारत में एकल नागरिकता है; राज्यों के बीच जाने से नई राज्य-राष्ट्रीयता नहीं बनती।",
+        "अक्षांश और देशांतर वैश्विक निर्देशांक जाल बनाते हैं जो संदर्भ रेखाओं से कोणीय दूरी द्वारा स्थान बताते हैं।"
+      ],
+      "a": 3,
+      "e": "Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines. This belongs to Latitude-longitude grid. The contrast is with Large-scale map, whose defining fact is: A large-scale map shows a smaller area with greater detail than a small-scale map. The remaining options describe No separate State citizenship, State reorganization, Kosi channel shifting.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_03",
+      "qe": "The statement \"A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground.\" refers to which one of the following?",
+      "qh": "\"1:50,000 भिन्नात्मक मापक में मानचित्र की एक इकाई धरातल की उसी इकाई की 50,000 गुना दूरी दर्शाती है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Regional geography",
+        "Representative fraction",
+        "Migration",
+        "State reorganization"
+      ],
+      "oh": [
+        "क्षेत्रीय भूगोल",
+        "भिन्नात्मक मापक",
+        "प्रवास",
+        "राज्य पुनर्गठन"
+      ],
+      "a": 1,
+      "e": "This line defines Representative fraction. A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_04",
+      "qe": "With reference to Map Scale vs Direction vs Grid References, which one of the following is true about Map legend?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ के प्रसंग में, मानचित्र संकेत-सूची के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "A flood occurs when water overflows normally dry land, often after intense rainfall, river overflow, storm surge or dam release.",
+        "Tropical deciduous forests shed leaves in the dry season to reduce water loss and are widespread across monsoon India.",
+        "A legend or key explains the colours and symbols used on a map.",
+        "State reorganization can reflect administrative, linguistic and other considerations, but States remain parts of the Union."
+      ],
+      "oh": [
+        "बाढ़ तब होती है जब पानी सामान्यतः सूखी भूमि पर फैल जाए; कारण भारी वर्षा, नदी उफान, तूफानी ज्वार या बाँध जल छोड़ना हो सकता है।",
+        "उष्णकटिबंधीय पर्णपाती वन जल हानि घटाने हेतु शुष्क ऋतु में पत्ते गिराते हैं और मानसूनी भारत में व्यापक हैं।",
+        "मानचित्र की संकेत-सूची उसमें प्रयुक्त रंगों और प्रतीकों का अर्थ बताती है।",
+        "राज्य पुनर्गठन प्रशासनिक, भाषायी और अन्य विचारों पर हो सकता है, पर राज्य संघ के भाग रहते हैं।"
+      ],
+      "a": 2,
+      "e": "A legend or key explains the colours and symbols used on a map. The other three options are the defining statements of State reorganization, Flood and Tropical deciduous forest, which are separate ideas and must not be interchanged with Map legend.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_05",
+      "qe": "Consider the following statements about Map Scale vs Direction vs Grid References:\n1. North arrow: A north arrow or orientation marks help the reader determine map directions and bearings.\n2. Latitude-longitude grid: Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines.\nWhich of the statements given above is/are correct?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तर दिशा संकेत: उत्तर तीर या अभिविन्यास संकेत पाठक को मानचित्र की दिशाएँ और दिगंश समझने में मदद करते हैं।\n2. अक्षांश-देशांतर जाल: अक्षांश और देशांतर वैश्विक निर्देशांक जाल बनाते हैं जो संदर्भ रेखाओं से कोणीय दूरी द्वारा स्थान बताते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 0,
+      "e": "Statement 1 is the standard definition of North arrow, and statement 2 is that of Latitude-longitude grid. Both are correct, so the answer is 'Both 1 and 2'. A north arrow or orientation marks help the reader determine map directions and bearings. Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_06",
+      "qe": "While separating Contour lines from Representative fraction in Map Scale vs Direction vs Grid References, which statement is on the Representative fraction side?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ में समोच्च रेखाएँ और भिन्नात्मक मापक को अलग करते समय, कौन-सा कथन भिन्नात्मक मापक पक्ष में है?",
+      "oe": [
+        "A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground.",
+        "Tropical evergreen forests grow in very wet regions and retain foliage because rainfall is sufficient through much of the year.",
+        "Migration is movement that changes a person's usual place of residence, either within a country or across borders.",
+        "Census literacy is measured using the ability to read and write with understanding under the stated age and census definition."
+      ],
+      "oh": [
+        "1:50,000 भिन्नात्मक मापक में मानचित्र की एक इकाई धरातल की उसी इकाई की 50,000 गुना दूरी दर्शाती है।",
+        "उष्णकटिबंधीय सदाबहार वन बहुत नम क्षेत्रों में उगते और वर्ष के बड़े भाग में पर्याप्त वर्षा से पत्तियाँ बनाए रखते हैं।",
+        "प्रवास ऐसा स्थानांतरण है जिससे व्यक्ति का सामान्य निवास बदलता है, देश के भीतर या सीमा पार।",
+        "जनगणना साक्षरता तय आयु और परिभाषा के अनुसार समझकर पढ़ने-लिखने की क्षमता से मापी जाती है।"
+      ],
+      "a": 0,
+      "e": "A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground. This belongs to Representative fraction. The contrast is with Contour lines, whose defining fact is: Contour lines join points of equal elevation; close spacing indicates a steep slope and wide spacing a gentler slope. The remaining options describe Literacy rate, Migration, Tropical evergreen forest.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_07",
+      "qe": "In Map Scale vs Direction vs Grid References, Remote sensing and GIS is best described by which one of these statements?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ में दूरसंवेदी और GIS को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "A Union Territory is administered by the President through an appointed Administrator or Lieutenant Governor under constitutional law.",
+        "Kosi, Gandak and Bagmati systems bring water and sediment from Nepal and the Himalaya into north Bihar.",
+        "Natural increase is births minus deaths, excluding migration from the calculation.",
+        "Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data."
+      ],
+      "oh": [
+        "केंद्रशासित प्रदेश का प्रशासन संवैधानिक कानून के तहत राष्ट्रपति द्वारा नियुक्त प्रशासक या उपराज्यपाल के माध्यम से होता है।",
+        "कोसी, गंडक और बागमती प्रणालियाँ नेपाल तथा हिमालय से जल और अवसाद उत्तर बिहार लाती हैं।",
+        "प्राकृतिक वृद्धि में जन्मों से मृत्यु घटाई जाती है; प्रवास इसमें शामिल नहीं होता।",
+        "दूरसंवेदी उपग्रह आदि से दूरी पर जानकारी जुटाता है; GIS भौगोलिक संदर्भित डेटा रखकर विश्लेषित और मानचित्रित करता है।"
+      ],
+      "a": 3,
+      "e": "Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data. The other three options are the defining statements of Natural increase, Union Territory administration and Himalayan tributaries, which are separate ideas and must not be interchanged with Remote sensing and GIS.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_08",
+      "qe": "Which concept is defined by this line: \"Map scale is the ratio between a distance on a map and the corresponding ground distance.\"?",
+      "qh": "इस पंक्ति द्वारा किस अवधारणा की परिभाषा दी गई है: \"मानचित्र मापक मानचित्र की दूरी और धरातल की संबंधित दूरी का अनुपात है।\"?",
+      "oe": [
+        "Map boundaries and physical features",
+        "Map scale",
+        "UT with legislature",
+        "Sex ratio in India"
+      ],
+      "oh": [
+        "मानचित्र सीमा और भौतिक विशेषताएँ",
+        "मानचित्र मापक",
+        "विधानसभा वाला केंद्रशासित प्रदेश",
+        "भारत में लिंगानुपात"
+      ],
+      "a": 1,
+      "e": "This line defines Map scale. Map scale is the ratio between a distance on a map and the corresponding ground distance.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_09",
+      "qe": "Consider Map Scale vs Direction vs Grid References. Which statement about Small-scale map is correct?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ पर विचार कीजिए। छोटे मापक का मानचित्र के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "A small-scale map shows a larger area with less detail than a large-scale map.",
+        "State reorganization can reflect administrative, linguistic and other considerations, but States remain parts of the Union.",
+        "Political boundaries show administrative units; physical maps show relief, rivers and landforms, and the two kinds of boundaries need not follow the same lines.",
+        "Market-oriented industries locate near consumers when fast delivery, service or distribution cost is important."
+      ],
+      "oh": [
+        "छोटे मापक का मानचित्र बड़े क्षेत्र को कम विवरण में दिखाता है।",
+        "राज्य पुनर्गठन प्रशासनिक, भाषायी और अन्य विचारों पर हो सकता है, पर राज्य संघ के भाग रहते हैं।",
+        "राजनीतिक सीमाएँ प्रशासनिक इकाइयाँ दिखातीं; भौतिक मानचित्र ऊँचाई, नदियाँ और स्थलरूप दिखाते; दोनों सीमाएँ हमेशा समान नहीं।",
+        "जहाँ तेज आपूर्ति, सेवा या वितरण लागत महत्वपूर्ण हो, उद्योग उपभोक्ता बाजार के पास लगते हैं।"
+      ],
+      "a": 0,
+      "e": "A small-scale map shows a larger area with less detail than a large-scale map. The other three options are the defining statements of State reorganization, Map boundaries and physical features and Market factor, which are separate ideas and must not be interchanged with Small-scale map.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "cb_geo_7_maps_scale_and_directions_10",
+      "qe": "Map Scale vs Direction vs Grid References asks you to keep Map legend and Latitude-longitude grid apart. Which statement describes only Latitude-longitude grid?",
+      "qh": "मानचित्र संकेत-सूची तथा अक्षांश-देशांतर जाल में अंतर करते हुए, कौन-सा कथन केवल अक्षांश-देशांतर जाल पर लागू होता है?",
+      "oe": [
+        "A monsoon break is a temporary weak spell in rainfall over a region during the rainy season, not the permanent end of the monsoon.",
+        "Census literacy is measured using the ability to read and write with understanding under the stated age and census definition.",
+        "Push factors encourage people to leave a place, while pull factors attract them elsewhere, such as jobs or safety.",
+        "Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines."
+      ],
+      "oh": [
+        "मानसून विराम वर्षा ऋतु में किसी क्षेत्र में वर्षा का अस्थायी कमजोर दौर है, मानसून का स्थायी अंत नहीं।",
+        "जनगणना साक्षरता तय आयु और परिभाषा के अनुसार समझकर पढ़ने-लिखने की क्षमता से मापी जाती है।",
+        "धकेलने वाले कारण लोगों को स्थान छोड़ने प्रेरित करते; खींचने वाले कारण नौकरी या सुरक्षा से दूसरे स्थान आकर्षित करते हैं।",
+        "अक्षांश और देशांतर वैश्विक निर्देशांक जाल बनाते हैं जो संदर्भ रेखाओं से कोणीय दूरी द्वारा स्थान बताते हैं।"
+      ],
+      "a": 3,
+      "e": "Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines. This belongs to Latitude-longitude grid. The contrast is with Map legend, whose defining fact is: A legend or key explains the colours and symbols used on a map. The remaining options describe Literacy rate, Push and pull factors, Monsoon break.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    }
+  ]
+}

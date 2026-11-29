@@ -1,0 +1,264 @@
+{
+  "id": "cb_economy_banking_credit_and_monetary_policy_commercial_banks_and_credit",
+  "widget_type": "confusion_buster",
+  "subject": "economy",
+  "chapter_no": 7,
+  "chapter_slug": "banking_credit_and_monetary_policy",
+  "chapter_title_en": "Banking, Credit and Monetary Policy",
+  "chapter_title_hi": "बैंकिंग, ऋण एवं मौद्रिक नीति",
+  "subtopic_no": 1,
+  "slug": "commercial_banks_and_credit",
+  "title_en": "RBI vs Commercial Banks vs NBFCs",
+  "title_hi": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC",
+  "pair_a_en": "RBI and commercial banks",
+  "pair_a_hi": "RBI एवं वाणिज्यिक बैंक",
+  "pair_b_en": "Banks and NBFCs",
+  "pair_b_hi": "बैंक एवं NBFC",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.financial_system.banking_and_credit",
+  "quick_anchor": "A bank deposit is generally a liability of the bank and is protected by deposit insurance only within the applicable DICGC limit and conditions. NBFCs usually cannot accept demand deposits like banks and cannot issue cheques drawn on themselves as a bank does. Always distinguish institution type, product and regulator.",
+  "comparison_rows": [
+    {
+      "criteria": "Role",
+      "a": "RBI: central bank/regulator",
+      "b": "Commercial bank: deposits, payments, loans"
+    },
+    {
+      "criteria": "Deposit",
+      "a": "Bank accepts demand deposits",
+      "b": "NBFC generally cannot take demand deposits"
+    },
+    {
+      "criteria": "Liquidity rule",
+      "a": "CRR: cash with RBI",
+      "b": "SLR: specified liquid assets"
+    },
+    {
+      "criteria": "Credit",
+      "a": "Bank lending creates deposit money",
+      "b": "Subject to prudential limits and risk"
+    },
+    {
+      "criteria": "Customer safety",
+      "a": "DICGC insures eligible deposits within limit",
+      "b": "Not every financial product is insured"
+    },
+    {
+      "criteria": "Loan quality",
+      "a": "NPA reflects serious repayment overdue",
+      "b": "Classification follows RBI rules"
+    }
+  ],
+  "exception_alerts": [
+    "On \"Deposit\" the two are not interchangeable: Bank accepts demand deposits — whereas NBFC generally cannot take demand deposits.",
+    "A familiar label is not proof. Check \"Liquidity rule\" and \"Credit\" separately before choosing between \"RBI and commercial banks\" and \"Banks and NBFCs\".",
+    "Commercial bank is the most-quoted term in this topic, and its definition is what fixes the scope — read it whole: Commercial banks accept deposits, provide payment services and extend loans to households, firms and other borrowers."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_01",
+      "qe": "In the context of RBI vs Commercial Banks vs NBFCs, which statement correctly defines Reserve Bank of India?",
+      "qh": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC के संदर्भ में, भारतीय रिजर्व बैंक की सही परिभाषा कौन-सा कथन है?",
+      "oe": [
+        "Financial inclusion means affordable access to useful formal financial services and their effective use with consumer protection.",
+        "The capital market supports medium- and long-term finance through instruments such as shares and longer-maturity debt.",
+        "RBI is India's central bank and performs monetary, currency, banking-regulation and financial-stability functions under law.",
+        "The secondary market is where investors trade already-issued securities with one another."
+      ],
+      "oh": [
+        "वित्तीय समावेशन किफायती औपचारिक सेवाओं तक पहुँच, उनका प्रभावी उपयोग और उपभोक्ता संरक्षण है।",
+        "पूँजी बाजार शेयर और लंबी अवधि के ऋण जैसे साधनों से मध्यम तथा दीर्घकालीन वित्त देता है।",
+        "RBI भारत का केंद्रीय बैंक है और कानून के तहत मौद्रिक, मुद्रा, बैंक-विनियमन तथा वित्तीय स्थिरता काम करता है।",
+        "द्वितीयक बाजार में निवेशक पहले जारी प्रतिभूतियाँ आपस में खरीदते-बेचते हैं।"
+      ],
+      "a": 2,
+      "e": "RBI is India's central bank and performs monetary, currency, banking-regulation and financial-stability functions under law. The other three options are the defining statements of Secondary market, Capital market and Financial inclusion, which are separate ideas and must not be interchanged with Reserve Bank of India.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_02",
+      "qe": "Between Commercial bank and Demand deposit in RBI vs Commercial Banks vs NBFCs, which statement is true only of Demand deposit?",
+      "qh": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC में वाणिज्यिक बैंक तथा माँग जमा में से, कौन-सा कथन केवल माँग जमा के लिए सही है?",
+      "oe": [
+        "The primary market is where new securities are issued and funds go to the issuer.",
+        "The money market deals mainly in short-term borrowing and lending instruments used to manage liquidity.",
+        "A demand deposit can be withdrawn on demand under account rules, unlike a fixed-term deposit with a stated maturity.",
+        "NDP is GDP minus consumption of fixed capital, commonly called depreciation."
+      ],
+      "oh": [
+        "प्राथमिक बाजार में नई प्रतिभूतियाँ जारी होतीं और धन जारीकर्ता तक जाता है।",
+        "मुद्रा बाजार मुख्यतः तरलता सँभालने वाले अल्पकालीन उधार और ऋण साधनों का बाजार है।",
+        "माँग जमा खाता नियम अनुसार माँग पर निकाला जा सकता है; सावधि जमा की निश्चित परिपक्वता होती है।",
+        "NDP, GDP में से स्थिर पूँजी की खपत यानी मूल्यह्रास घटाने पर मिलता है।"
+      ],
+      "a": 2,
+      "e": "A demand deposit can be withdrawn on demand under account rules, unlike a fixed-term deposit with a stated maturity. This belongs to Demand deposit. The contrast is with Commercial bank, whose defining fact is: Commercial banks accept deposits, provide payment services and extend loans to households, firms and other borrowers. The remaining options describe Primary market, Money market, Net Domestic Product.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_03",
+      "qe": "The statement \"Banks create deposit money when they lend, subject to capital, liquidity, regulation, borrower demand and repayment risk.\" refers to which one of the following?",
+      "qh": "\"बैंक ऋण देते समय जमा मुद्रा बनाते हैं, पर पूँजी, नकदी, नियम, माँग और चुकौती जोखिम इसकी सीमा हैं।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "CRR channel",
+        "RBI liquidity injection",
+        "Yield and bond price",
+        "Credit creation"
+      ],
+      "oh": [
+        "CRR का माध्यम",
+        "RBI तरलता प्रवाह",
+        "प्रतिफल और बॉन्ड मूल्य",
+        "ऋण सृजन"
+      ],
+      "a": 3,
+      "e": "This line defines Credit creation. Banks create deposit money when they lend, subject to capital, liquidity, regulation, borrower demand and repayment risk.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_04",
+      "qe": "With reference to RBI vs Commercial Banks vs NBFCs, which one of the following is true about Non-Banking Financial Company?",
+      "qh": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC के प्रसंग में, गैर-बैंकिंग वित्तीय कंपनी के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "GVA measures output value minus intermediate consumption and shows value added by producers.",
+        "Article 280 provides for a Finance Commission constituted by the President every five years or earlier.",
+        "For an existing fixed-coupon bond, market price and yield generally move in opposite directions, all else equal.",
+        "An NBFC provides financial services such as loans or asset finance but is not a bank and does not have every banking permission."
+      ],
+      "oh": [
+        "GVA उत्पादन मूल्य में से मध्यवर्ती उपभोग घटाकर उत्पादकों द्वारा जोड़ा गया मूल्य दिखाता है।",
+        "अनुच्छेद 280 राष्ट्रपति द्वारा हर पाँच वर्ष या पहले वित्त आयोग गठित करने का प्रावधान करता है।",
+        "मौजूदा निश्चित कूपन बॉन्ड का बाजार मूल्य और प्रतिफल सामान्यतः विपरीत दिशा में चलते हैं, अन्य बातें समान हों।",
+        "NBFC ऋण या परिसंपत्ति वित्त जैसी सेवाएँ देती है, पर बैंक नहीं और उसे हर बैंकिंग अनुमति नहीं।"
+      ],
+      "a": 3,
+      "e": "An NBFC provides financial services such as loans or asset finance but is not a bank and does not have every banking permission. The other three options are the defining statements of Yield and bond price, Article 280 Finance Commission and Gross Value Added, which are separate ideas and must not be interchanged with Non-Banking Financial Company.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_05",
+      "qe": "Consider the following statements about RBI vs Commercial Banks vs NBFCs:\n1. NBFC demand deposits: NBFCs generally cannot accept demand deposits and are not part of the payment system in the same way as banks.\n2. SLR: Statutory Liquidity Ratio requires banks to maintain a prescribed share of liabilities in specified liquid assets under RBI rules.\nWhich of the statements given above is/are correct?",
+      "qh": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. NBFC की माँग जमा: NBFC सामान्यतः माँग जमा नहीं लेती और बैंकों जैसी भुगतान प्रणाली का हिस्सा नहीं होती।\n2. वैधानिक तरलता अनुपात: SLR में बैंक RBI नियम अनुसार देयताओं का तय हिस्सा निर्दिष्ट तरल परिसंपत्तियों में रखते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 0,
+      "e": "Statement 1 is the standard definition of NBFC demand deposits, and statement 2 is that of SLR. Both are correct, so the answer is 'Both 1 and 2'. NBFCs generally cannot accept demand deposits and are not part of the payment system in the same way as banks. Statutory Liquidity Ratio requires banks to maintain a prescribed share of liabilities in specified liquid assets under RBI rules.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_06",
+      "qe": "While separating SLR from Deposit insurance in RBI vs Commercial Banks vs NBFCs, which statement is on the Deposit insurance side?",
+      "qh": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC में वैधानिक तरलता अनुपात और जमा बीमा को अलग करते समय, कौन-सा कथन जमा बीमा पक्ष में है?",
+      "oe": [
+        "Call money is very short-term inter-institutional borrowing, commonly overnight, among eligible financial participants.",
+        "NDP is GDP minus consumption of fixed capital, commonly called depreciation.",
+        "DICGC deposit insurance protects eligible bank deposits up to the notified limit per depositor per bank, subject to rules.",
+        "Monetary policy is conducted by the central bank through money and credit conditions; fiscal policy uses government taxation and spending."
+      ],
+      "oh": [
+        "कॉल मनी पात्र वित्तीय संस्थाओं के बीच बहुत अल्पकालीन, सामान्यतः एक रात का, उधार है।",
+        "NDP, GDP में से स्थिर पूँजी की खपत यानी मूल्यह्रास घटाने पर मिलता है।",
+        "DICGC नियमों के अधीन प्रति जमाकर्ता प्रति बैंक अधिसूचित सीमा तक पात्र बैंक जमा का बीमा करता है।",
+        "मौद्रिक नीति केंद्रीय बैंक धन/ऋण दशाओं से चलाता; राजकोषीय नीति सरकार के कर और खर्च से।"
+      ],
+      "a": 2,
+      "e": "DICGC deposit insurance protects eligible bank deposits up to the notified limit per depositor per bank, subject to rules. This belongs to Deposit insurance. The contrast is with SLR, whose defining fact is: Statutory Liquidity Ratio requires banks to maintain a prescribed share of liabilities in specified liquid assets under RBI rules. The remaining options describe Call money, Monetary versus fiscal policy, Net Domestic Product.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_07",
+      "qe": "In RBI vs Commercial Banks vs NBFCs, Non-performing asset is best described by which one of these statements?",
+      "qh": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC में गैर-निष्पादित परिसंपत्ति को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Open market operations involve the RBI buying or selling government securities to manage durable liquidity in the system.",
+        "Monetary policy can affect credit conditions by changing banks' funding costs, liquidity and willingness to lend.",
+        "When RBI sells government securities in open-market operations, it generally absorbs liquidity from the banking system.",
+        "A loan becomes a non-performing asset when repayment remains overdue beyond the regulatory classification period, subject to applicable rules."
+      ],
+      "oh": [
+        "खुले बाजार परिचालन में RBI प्रणाली की टिकाऊ नकदी सँभालने हेतु सरकारी प्रतिभूतियाँ खरीदता या बेचता है।",
+        "मौद्रिक नीति बैंक की धन लागत, तरलता और ऋण देने की इच्छा बदलकर ऋण दशाएँ प्रभावित कर सकती है।",
+        "RBI खुले बाजार में सरकारी प्रतिभूतियाँ बेचे तो सामान्यतः बैंकिंग प्रणाली से तरलता सोखता है।",
+        "लागू नियमों के वर्गीकरण समय से अधिक भुगतान बकाया रहने पर ऋण गैर-निष्पादित परिसंपत्ति बनता है।"
+      ],
+      "a": 3,
+      "e": "A loan becomes a non-performing asset when repayment remains overdue beyond the regulatory classification period, subject to applicable rules. The other three options are the defining statements of Open market sale, Credit channel and Open market operations, which are separate ideas and must not be interchanged with Non-performing asset.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_08",
+      "qe": "Which concept is defined by this line: \"RBI is India's central bank and performs monetary, currency, banking-regulation and financial-stability functions under law.\"?",
+      "qh": "इस पंक्ति द्वारा किस अवधारणा की परिभाषा दी गई है: \"RBI भारत का केंद्रीय बैंक है और कानून के तहत मौद्रिक, मुद्रा, बैंक-विनियमन तथा वित्तीय स्थिरता काम करता है।\"?",
+      "oe": [
+        "Open market sale",
+        "Equity share",
+        "Money market",
+        "Reserve Bank of India"
+      ],
+      "oh": [
+        "खुले बाजार में बिक्री",
+        "इक्विटी शेयर",
+        "मुद्रा बाजार",
+        "भारतीय रिजर्व बैंक"
+      ],
+      "a": 3,
+      "e": "This line defines Reserve Bank of India. RBI is India's central bank and performs monetary, currency, banking-regulation and financial-stability functions under law.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_09",
+      "qe": "Consider RBI vs Commercial Banks vs NBFCs. Which statement about Demand deposit is correct?",
+      "qh": "RBI बनाम वाणिज्यिक बैंक बनाम NBFC पर विचार कीजिए। माँग जमा के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "A Treasury Bill is a short-term Government of India security issued at a discount and redeemed at face value, with no periodic coupon.",
+        "Liquidity is the availability of funds for payments and lending; very tight or excess liquidity can affect financial conditions.",
+        "A demand deposit can be withdrawn on demand under account rules, unlike a fixed-term deposit with a stated maturity.",
+        "The policy repo rate is the rate at which RBI lends short-term funds to eligible banks against securities under its framework."
+      ],
+      "oh": [
+        "ट्रेजरी बिल भारत सरकार की अल्पकालीन प्रतिभूति है जो छूट पर जारी और अंकित मूल्य पर चुकती होती; आवधिक कूपन नहीं।",
+        "तरलता भुगतान और ऋण हेतु उपलब्ध धन है; बहुत कम या अधिक तरलता वित्तीय दशाओं को प्रभावित कर सकती है।",
+        "माँग जमा खाता नियम अनुसार माँग पर निकाला जा सकता है; सावधि जमा की निश्चित परिपक्वता होती है।",
+        "नीतिगत रेपो दर वह दर है जिस पर RBI अपने ढाँचे में प्रतिभूतियों के बदले पात्र बैंकों को अल्पकालीन धन देता है।"
+      ],
+      "a": 2,
+      "e": "A demand deposit can be withdrawn on demand under account rules, unlike a fixed-term deposit with a stated maturity. The other three options are the defining statements of Treasury Bill, Policy repo rate and Liquidity, which are separate ideas and must not be interchanged with Demand deposit.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    },
+    {
+      "p_id": "cb_eco_7_commercial_banks_and_credit_10",
+      "qe": "RBI vs Commercial Banks vs NBFCs asks you to keep Non-Banking Financial Company and CRR apart. Which statement describes only CRR?",
+      "qh": "गैर-बैंकिंग वित्तीय कंपनी तथा नकद आरक्षित अनुपात में अंतर करते हुए, कौन-सा कथन केवल नकद आरक्षित अनुपात पर लागू होता है?",
+      "oe": [
+        "Cash Reserve Ratio requires banks to keep a prescribed share of specified net demand and time liabilities as cash balance with RBI.",
+        "Call money is very short-term inter-institutional borrowing, commonly overnight, among eligible financial participants.",
+        "Unexpected inflation can benefit a borrower with fixed nominal debt and hurt a lender if repayment buys less than expected.",
+        "SLR requires banks to hold a prescribed share of liabilities in specified liquid assets such as eligible government securities."
+      ],
+      "oh": [
+        "CRR में बैंक निर्धारित शुद्ध माँग और समय देयताओं का तय हिस्सा RBI के पास नकद रखते हैं।",
+        "कॉल मनी पात्र वित्तीय संस्थाओं के बीच बहुत अल्पकालीन, सामान्यतः एक रात का, उधार है।",
+        "अप्रत्याशित मुद्रास्फीति निश्चित नाममात्र ऋण वाले ऋणी को लाभ और ऋणदाता को नुकसान पहुँचा सकती है।",
+        "SLR बैंकों से देयताओं का तय हिस्सा पात्र सरकारी प्रतिभूतियों जैसी निर्दिष्ट तरल संपत्ति में रखने कहता है।"
+      ],
+      "a": 0,
+      "e": "Cash Reserve Ratio requires banks to keep a prescribed share of specified net demand and time liabilities as cash balance with RBI. This belongs to CRR. The contrast is with Non-Banking Financial Company, whose defining fact is: An NBFC provides financial services such as loans or asset finance but is not a bank and does not have every banking permission. The remaining options describe SLR channel, Call money, Borrower and lender.",
+      "topic_tag": "economy.financial_system.banking_and_credit"
+    }
+  ]
+}

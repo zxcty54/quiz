@@ -1,0 +1,264 @@
+{
+  "id": "cb_economy_banking_credit_and_monetary_policy_monetary_policy_and_credit",
+  "widget_type": "confusion_buster",
+  "subject": "economy",
+  "chapter_no": 7,
+  "chapter_slug": "banking_credit_and_monetary_policy",
+  "chapter_title_en": "Banking, Credit and Monetary Policy",
+  "chapter_title_hi": "बैंकिंग, ऋण एवं मौद्रिक नीति",
+  "subtopic_no": 3,
+  "slug": "monetary_policy_and_credit",
+  "title_en": "Repo vs CRR vs Open Market Operations",
+  "title_hi": "रेपो बनाम CRR बनाम खुले बाजार परिचालन",
+  "pair_a_en": "Policy rate tools",
+  "pair_a_hi": "नीतिगत दर साधन",
+  "pair_b_en": "Reserve and liquidity tools",
+  "pair_b_hi": "आरक्षित एवं तरलता साधन",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.financial_system.money_market_and_monetary_policy",
+  "quick_anchor": "A repo-rate change transmits through banks with time lags and affects loan and deposit rates unevenly. CRR is cash held with RBI; SLR is held in specified liquid assets. Open-market purchases generally inject liquidity and sales absorb it, other things equal.",
+  "comparison_rows": [
+    {
+      "criteria": "Instrument",
+      "a": "Repo: price of short-term RBI funds",
+      "b": "CRR: cash reserve held with RBI"
+    },
+    {
+      "criteria": "Asset requirement",
+      "a": "SLR: specified liquid assets",
+      "b": "CRR: cash balance"
+    },
+    {
+      "criteria": "Liquidity action",
+      "a": "RBI buys securities: injects",
+      "b": "RBI sells securities: absorbs"
+    },
+    {
+      "criteria": "Policy maker",
+      "a": "RBI/MPC monetary framework",
+      "b": "Government budget sets fiscal choices"
+    },
+    {
+      "criteria": "Transmission",
+      "a": "Bank rates and credit adjust over time",
+      "b": "Effects lag and vary by borrower"
+    },
+    {
+      "criteria": "Boundary",
+      "a": "Monetary tool changes liquidity/credit",
+      "b": "Does not replace fiscal spending or taxation"
+    }
+  ],
+  "exception_alerts": [
+    "On \"Asset requirement\" the two are not interchangeable: SLR: specified liquid assets — whereas CRR: cash balance.",
+    "A familiar label is not proof. Check \"Liquidity action\" and \"Policy maker\" separately before choosing between \"Policy rate tools\" and \"Reserve and liquidity tools\".",
+    "SLR channel is the most-quoted term in this topic, and its definition is what fixes the scope — read it whole: SLR requires banks to hold a prescribed share of liabilities in specified liquid assets such as eligible government securities."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_01",
+      "qe": "In the context of Repo vs CRR vs Open Market Operations, which statement correctly defines Policy repo rate?",
+      "qh": "रेपो बनाम CRR बनाम खुले बाजार परिचालन के संदर्भ में, नीतिगत रेपो दर की सही परिभाषा कौन-सा कथन है?",
+      "oe": [
+        "A Treasury Bill is a short-term Government of India security issued at a discount and redeemed at face value, with no periodic coupon.",
+        "The policy repo rate is the rate at which RBI lends short-term funds to eligible banks against securities under its framework.",
+        "A large working-age population does not automatically create a dividend if jobs, skills, health or participation are inadequate.",
+        "A government bond is a debt security with a stated maturity and may pay periodic interest depending on its terms."
+      ],
+      "oh": [
+        "ट्रेजरी बिल भारत सरकार की अल्पकालीन प्रतिभूति है जो छूट पर जारी और अंकित मूल्य पर चुकती होती; आवधिक कूपन नहीं।",
+        "नीतिगत रेपो दर वह दर है जिस पर RBI अपने ढाँचे में प्रतिभूतियों के बदले पात्र बैंकों को अल्पकालीन धन देता है।",
+        "कामकाजी आयु की बड़ी आबादी नौकरी, कौशल, स्वास्थ्य या भागीदारी कम हो तो स्वतः लाभांश नहीं बनती।",
+        "सरकारी बॉन्ड तय परिपक्वता वाला ऋण साधन है और शर्तों अनुसार आवधिक ब्याज दे सकता है।"
+      ],
+      "a": 1,
+      "e": "The policy repo rate is the rate at which RBI lends short-term funds to eligible banks against securities under its framework. The other three options are the defining statements of Government bond, Treasury Bill and Working-age share is not a guarantee, which are separate ideas and must not be interchanged with Policy repo rate.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_02",
+      "qe": "Between CRR channel and Standing Deposit Facility in Repo vs CRR vs Open Market Operations, which statement is true only of Standing Deposit Facility?",
+      "qh": "रेपो बनाम CRR बनाम खुले बाजार परिचालन में CRR का माध्यम तथा स्थायी जमा सुविधा में से, कौन-सा कथन केवल स्थायी जमा सुविधा के लिए सही है?",
+      "oe": [
+        "Commercial banks accept deposits, provide payment services and extend loans to households, firms and other borrowers.",
+        "The money market deals mainly in short-term borrowing and lending instruments used to manage liquidity.",
+        "The Standing Deposit Facility allows RBI to absorb liquidity from banks without providing collateral, under its operational framework.",
+        "Opportunity inequality reflects differences in access to education, health, credit, networks and decent work."
+      ],
+      "oh": [
+        "वाणिज्यिक बैंक जमा लेते, भुगतान सेवा देते और परिवार, कंपनियों तथा अन्य उधारकर्ताओं को ऋण देते हैं।",
+        "मुद्रा बाजार मुख्यतः तरलता सँभालने वाले अल्पकालीन उधार और ऋण साधनों का बाजार है।",
+        "स्थायी जमा सुविधा RBI को परिचालन ढाँचे में बिना संपार्श्विक बैंकों से तरलता सोखने देती है।",
+        "अवसर असमानता शिक्षा, स्वास्थ्य, ऋण, संपर्क और सम्मानजनक काम तक अलग पहुँच दर्शाती है।"
+      ],
+      "a": 2,
+      "e": "The Standing Deposit Facility allows RBI to absorb liquidity from banks without providing collateral, under its operational framework. This belongs to Standing Deposit Facility. The contrast is with CRR channel, whose defining fact is: A higher CRR requires banks to keep more prescribed cash with RBI, reducing funds available for other uses, all else equal. The remaining options describe Money market, Commercial bank, Opportunity inequality.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_03",
+      "qe": "The statement \"When RBI buys government securities in open-market operations, it generally injects liquidity into the banking system.\" refers to which one of the following?",
+      "qh": "\"RBI खुले बाजार में सरकारी प्रतिभूतियाँ खरीदे तो सामान्यतः बैंकिंग प्रणाली में तरलता डालता है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "SLR",
+        "Open market purchase",
+        "Deposit insurance",
+        "Non-Banking Financial Company"
+      ],
+      "oh": [
+        "वैधानिक तरलता अनुपात",
+        "खुले बाजार में खरीद",
+        "जमा बीमा",
+        "गैर-बैंकिंग वित्तीय कंपनी"
+      ],
+      "a": 1,
+      "e": "This line defines Open market purchase. When RBI buys government securities in open-market operations, it generally injects liquidity into the banking system.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_04",
+      "qe": "With reference to Repo vs CRR vs Open Market Operations, which one of the following is true about Open market sale?",
+      "qh": "रेपो बनाम CRR बनाम खुले बाजार परिचालन के प्रसंग में, खुले बाजार में बिक्री के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "When RBI sells government securities in open-market operations, it generally absorbs liquidity from the banking system.",
+        "An equity share represents ownership interest in a company and its return is not a guaranteed fixed coupon.",
+        "A grievance mechanism allows beneficiaries to report denial, delay or error and seek timely correction.",
+        "The Finance Commission recommends principles for grants-in-aid to States from the Consolidated Fund of India."
+      ],
+      "oh": [
+        "RBI खुले बाजार में सरकारी प्रतिभूतियाँ बेचे तो सामान्यतः बैंकिंग प्रणाली से तरलता सोखता है।",
+        "इक्विटी शेयर कंपनी में स्वामित्व हिस्सा है और इसका प्रतिफल निश्चित कूपन की गारंटी नहीं।",
+        "शिकायत व्यवस्था लाभार्थी को वंचना, देरी या गलती बताकर समय पर सुधार माँगने देती है।",
+        "वित्त आयोग भारत की संचित निधि से राज्यों को सहायता अनुदान के सिद्धांत सुझाता है।"
+      ],
+      "a": 0,
+      "e": "When RBI sells government securities in open-market operations, it generally absorbs liquidity from the banking system. The other three options are the defining statements of Equity share, Grievance redress and Grants-in-aid, which are separate ideas and must not be interchanged with Open market sale.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_05",
+      "qe": "Consider the following statements about Repo vs CRR vs Open Market Operations:\n1. Standing Deposit Facility: The Standing Deposit Facility allows RBI to absorb liquidity from banks without providing collateral, under its operational framework.\n2. Monetary transmission lag: Policy changes take time to affect bank rates, credit demand, spending and inflation because contracts and decisions adjust gradually.\nWhich of the statements given above is/are correct?",
+      "qh": "रेपो बनाम CRR बनाम खुले बाजार परिचालन के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्थायी जमा सुविधा: स्थायी जमा सुविधा RBI को परिचालन ढाँचे में बिना संपार्श्विक बैंकों से तरलता सोखने देती है।\n2. मौद्रिक प्रसारण विलंब: नीति बदलाव बैंक दर, ऋण माँग, खर्च और महँगाई को देर से प्रभावित करते हैं क्योंकि निर्णय धीरे बदलते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 0,
+      "e": "Statement 1 is the standard definition of Standing Deposit Facility, and statement 2 is that of Monetary transmission lag. Both are correct, so the answer is 'Both 1 and 2'. The Standing Deposit Facility allows RBI to absorb liquidity from banks without providing collateral, under its operational framework. Policy changes take time to affect bank rates, credit demand, spending and inflation because contracts and decisions adjust gradually.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_06",
+      "qe": "While separating Credit channel from Open market purchase in Repo vs CRR vs Open Market Operations, which statement is on the Open market purchase side?",
+      "qh": "रेपो बनाम CRR बनाम खुले बाजार परिचालन में ऋण माध्यम और खुले बाजार में खरीद को अलग करते समय, कौन-सा कथन खुले बाजार में खरीद पक्ष में है?",
+      "oe": [
+        "Commercial banks accept deposits, provide payment services and extend loans to households, firms and other borrowers.",
+        "Agricultural productivity measures output relative to inputs such as land, labour, water or capital.",
+        "RBI is India's central bank and performs monetary, currency, banking-regulation and financial-stability functions under law.",
+        "When RBI buys government securities in open-market operations, it generally injects liquidity into the banking system."
+      ],
+      "oh": [
+        "वाणिज्यिक बैंक जमा लेते, भुगतान सेवा देते और परिवार, कंपनियों तथा अन्य उधारकर्ताओं को ऋण देते हैं।",
+        "कृषि उत्पादकता भूमि, श्रम, जल या पूँजी जैसे इनपुट की तुलना में उत्पादन मापती है।",
+        "RBI भारत का केंद्रीय बैंक है और कानून के तहत मौद्रिक, मुद्रा, बैंक-विनियमन तथा वित्तीय स्थिरता काम करता है।",
+        "RBI खुले बाजार में सरकारी प्रतिभूतियाँ खरीदे तो सामान्यतः बैंकिंग प्रणाली में तरलता डालता है।"
+      ],
+      "a": 3,
+      "e": "When RBI buys government securities in open-market operations, it generally injects liquidity into the banking system. This belongs to Open market purchase. The contrast is with Credit channel, whose defining fact is: Monetary policy can affect credit conditions by changing banks' funding costs, liquidity and willingness to lend. The remaining options describe Commercial bank, Reserve Bank of India, Agricultural productivity.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_07",
+      "qe": "In Repo vs CRR vs Open Market Operations, Monetary versus fiscal policy is best described by which one of these statements?",
+      "qh": "रेपो बनाम CRR बनाम खुले बाजार परिचालन में मौद्रिक बनाम राजकोषीय नीति को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Statutory Liquidity Ratio requires banks to maintain a prescribed share of liabilities in specified liquid assets under RBI rules.",
+        "Commercial banks accept deposits, provide payment services and extend loans to households, firms and other borrowers.",
+        "Monetary policy is conducted by the central bank through money and credit conditions; fiscal policy uses government taxation and spending.",
+        "Liquidity is the availability of funds for payments and lending; very tight or excess liquidity can affect financial conditions."
+      ],
+      "oh": [
+        "SLR में बैंक RBI नियम अनुसार देयताओं का तय हिस्सा निर्दिष्ट तरल परिसंपत्तियों में रखते हैं।",
+        "वाणिज्यिक बैंक जमा लेते, भुगतान सेवा देते और परिवार, कंपनियों तथा अन्य उधारकर्ताओं को ऋण देते हैं।",
+        "मौद्रिक नीति केंद्रीय बैंक धन/ऋण दशाओं से चलाता; राजकोषीय नीति सरकार के कर और खर्च से।",
+        "तरलता भुगतान और ऋण हेतु उपलब्ध धन है; बहुत कम या अधिक तरलता वित्तीय दशाओं को प्रभावित कर सकती है।"
+      ],
+      "a": 2,
+      "e": "Monetary policy is conducted by the central bank through money and credit conditions; fiscal policy uses government taxation and spending. The other three options are the defining statements of Commercial bank, SLR and Liquidity, which are separate ideas and must not be interchanged with Monetary versus fiscal policy.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_08",
+      "qe": "Which concept is defined by this line: \"The policy repo rate is the rate at which RBI lends short-term funds to eligible banks against securities under its framework.\"?",
+      "qh": "इस पंक्ति द्वारा किस अवधारणा की परिभाषा दी गई है: \"नीतिगत रेपो दर वह दर है जिस पर RBI अपने ढाँचे में प्रतिभूतियों के बदले पात्र बैंकों को अल्पकालीन धन देता है।\"?",
+      "oe": [
+        "Policy repo rate",
+        "Deposit insurance",
+        "Commercial bank",
+        "NBFC demand deposits"
+      ],
+      "oh": [
+        "नीतिगत रेपो दर",
+        "जमा बीमा",
+        "वाणिज्यिक बैंक",
+        "NBFC की माँग जमा"
+      ],
+      "a": 0,
+      "e": "This line defines Policy repo rate. The policy repo rate is the rate at which RBI lends short-term funds to eligible banks against securities under its framework.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_09",
+      "qe": "Consider Repo vs CRR vs Open Market Operations. Which statement about SLR channel is correct?",
+      "qh": "रेपो बनाम CRR बनाम खुले बाजार परिचालन पर विचार कीजिए। SLR का माध्यम के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "SLR requires banks to hold a prescribed share of liabilities in specified liquid assets such as eligible government securities.",
+        "PDS distributes essential foodgrains to eligible households through authorized fair-price shops under applicable rules.",
+        "NBFCs generally cannot accept demand deposits and are not part of the payment system in the same way as banks.",
+        "RBI is India's central bank and performs monetary, currency, banking-regulation and financial-stability functions under law."
+      ],
+      "oh": [
+        "SLR बैंकों से देयताओं का तय हिस्सा पात्र सरकारी प्रतिभूतियों जैसी निर्दिष्ट तरल संपत्ति में रखने कहता है।",
+        "PDS लागू नियमों के तहत अधिकृत उचित मूल्य दुकानों से पात्र परिवारों को आवश्यक खाद्यान्न बाँटता है।",
+        "NBFC सामान्यतः माँग जमा नहीं लेती और बैंकों जैसी भुगतान प्रणाली का हिस्सा नहीं होती।",
+        "RBI भारत का केंद्रीय बैंक है और कानून के तहत मौद्रिक, मुद्रा, बैंक-विनियमन तथा वित्तीय स्थिरता काम करता है।"
+      ],
+      "a": 0,
+      "e": "SLR requires banks to hold a prescribed share of liabilities in specified liquid assets such as eligible government securities. The other three options are the defining statements of NBFC demand deposits, Reserve Bank of India and Public Distribution System, which are separate ideas and must not be interchanged with SLR channel.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    },
+    {
+      "p_id": "cb_eco_7_monetary_policy_and_credit_10",
+      "qe": "Repo vs CRR vs Open Market Operations asks you to keep Open market sale and Monetary transmission lag apart. Which statement describes only Monetary transmission lag?",
+      "qh": "खुले बाजार में बिक्री तथा मौद्रिक प्रसारण विलंब में अंतर करते हुए, कौन-सा कथन केवल मौद्रिक प्रसारण विलंब पर लागू होता है?",
+      "oe": [
+        "Cash Reserve Ratio requires banks to keep a prescribed share of specified net demand and time liabilities as cash balance with RBI.",
+        "Policy changes take time to affect bank rates, credit demand, spending and inflation because contracts and decisions adjust gradually.",
+        "A large working-age population does not automatically create a dividend if jobs, skills, health or participation are inadequate.",
+        "An NBFC provides financial services such as loans or asset finance but is not a bank and does not have every banking permission."
+      ],
+      "oh": [
+        "CRR में बैंक निर्धारित शुद्ध माँग और समय देयताओं का तय हिस्सा RBI के पास नकद रखते हैं।",
+        "नीति बदलाव बैंक दर, ऋण माँग, खर्च और महँगाई को देर से प्रभावित करते हैं क्योंकि निर्णय धीरे बदलते हैं।",
+        "कामकाजी आयु की बड़ी आबादी नौकरी, कौशल, स्वास्थ्य या भागीदारी कम हो तो स्वतः लाभांश नहीं बनती।",
+        "NBFC ऋण या परिसंपत्ति वित्त जैसी सेवाएँ देती है, पर बैंक नहीं और उसे हर बैंकिंग अनुमति नहीं।"
+      ],
+      "a": 1,
+      "e": "Policy changes take time to affect bank rates, credit demand, spending and inflation because contracts and decisions adjust gradually. This belongs to Monetary transmission lag. The contrast is with Open market sale, whose defining fact is: When RBI sells government securities in open-market operations, it generally absorbs liquidity from the banking system. The remaining options describe CRR, Non-Banking Financial Company, Working-age share is not a guarantee.",
+      "topic_tag": "economy.financial_system.money_market_and_monetary_policy"
+    }
+  ]
+}

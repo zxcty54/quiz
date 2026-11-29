@@ -1,0 +1,293 @@
+{
+  "id": "ttt_economy_taxation_trade_and_global_economy_gst_and_tax_federalism",
+  "widget_type": "trap_to_truth",
+  "subject": "economy",
+  "chapter_no": 9,
+  "chapter_slug": "taxation_trade_and_global_economy",
+  "chapter_title_en": "Taxation, Trade and the Global Economy",
+  "chapter_title_hi": "कराधान, व्यापार एवं वैश्विक अर्थव्यवस्था",
+  "subtopic_no": 2,
+  "slug": "gst_and_tax_federalism",
+  "title_en": "CGST vs SGST vs IGST",
+  "title_hi": "CGST बनाम SGST बनाम IGST",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.public_finance.taxation",
+  "trap_questions": [
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_01",
+      "qe": "Consider the following statements about CGST vs SGST vs IGST:\n1. Inter-State supply: An inter-State supply generally attracts IGST, which is administered under the GST framework and later apportioned.\n2. Input tax credit: The World Bank Group provides development finance and expertise, including support for projects aimed at reducing poverty and improving living conditions.\nWhich of the statements given above is/are correct?",
+      "qh": "CGST बनाम SGST बनाम IGST के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंतरराज्यीय आपूर्ति: अंतरराज्यीय आपूर्ति पर सामान्यतः IGST लगता है, जिसे GST ढाँचे में लेकर बाद में बाँटा जाता है।\n2. इनपुट कर क्रेडिट: विश्व बैंक समूह गरीबी घटाने और जीवन दशा सुधारने वाली परियोजनाओं सहित विकास वित्त और विशेषज्ञता देता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Inter-State supply. Statement 2 is wrong: the line quoted there defines World Bank Group, not Input tax credit. Input tax credit is defined as: Input tax credit allows eligible tax paid on business inputs to offset tax payable on output supplies, subject to conditions.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_02",
+      "qe": "Consider the following statements about CGST vs SGST vs IGST:\n1. SGST: SGST is the State component generally levied on intra-State supplies within a State.\n2. Input tax credit: A current account deficit means current-account payments exceed receipts and must be matched by financial flows or reserve changes.\nWhich of the statements given above is/are correct?",
+      "qh": "CGST बनाम SGST बनाम IGST के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. राज्य GST: SGST राज्य के भीतर की आपूर्ति पर सामान्यतः लगने वाला राज्य GST हिस्सा है।\n2. इनपुट कर क्रेडिट: चालू खाता घाटा तब है जब भुगतान प्राप्ति से अधिक हों; इसे वित्तीय प्रवाह या आरक्षित बदलाव से संतुलित करना पड़ता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines SGST. Statement 2 is wrong: the line quoted there defines Current account deficit, not Input tax credit. Input tax credit is defined as: Input tax credit allows eligible tax paid on business inputs to offset tax payable on output supplies, subject to conditions.",
+      "topic_tag": "economy.public_finance.taxation"
+    }
+  ],
+  "truth_theory": {
+    "hook": "GST replaced many indirect taxes with a common framework, while preserving a federal role for both Union and States. The type charged depends mainly on whether a supply is within one State or between States, and on place-of-supply rules.",
+    "why_students_fail": "Students treat \"Intra-State GST\" and \"Inter-State IGST\" as one idea because both come up together in this topic. The paper usually tests the \"Supply\" line: Intra-State: CGST + SGST/UTGST, while Inter-State: IGST. Until that line is fixed, Intra-State supply and SGST look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Intra-State supply — what it actually means",
+        "body": "An intra-State supply generally attracts CGST and SGST, or CGST and UTGST in a Union Territory, subject to law. An inter-State supply generally attracts IGST, which is administered under the GST framework and later apportioned. On the \"Supply\" dimension the two are kept apart clearly: Intra-State: CGST + SGST/UTGST, whereas Inter-State: IGST. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "CGST vs SGST: where the line is drawn",
+        "body": "CGST is the Union component of GST generally levied alongside a State component on intra-State supplies. SGST is the State component generally levied on intra-State supplies within a State. On the \"Government share\" dimension the two are kept apart clearly: Union and State components charged together, whereas IGST settled/apportioned under law. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      },
+      {
+        "heading": "Why IGST keeps appearing in the paper",
+        "body": "IGST applies generally to inter-State supplies and imports under the GST law, with revenue settlement between governments. The GST Council is a constitutional federal forum that makes recommendations on GST rates, exemptions and related matters. On the \"Framework\" dimension the two are kept apart clearly: GST Council recommends, whereas Federal coordination. Numbers and agency names change with this distinction, so never answer from the familiar word alone."
+      },
+      {
+        "heading": "Destination-based tax: the detail most students skip",
+        "body": "GST is designed as a destination-based consumption tax, so revenue is associated with the place of consumption under rules. Input tax credit allows eligible tax paid on business inputs to offset tax payable on output supplies, subject to conditions. On the \"Tax base\" dimension the two are kept apart clearly: Destination-based consumption, whereas Place of supply identifies destination. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Connecting Zero-rated exports and Place of supply in one answer",
+        "body": "Exports are generally zero-rated under GST, allowing eligible input credits while taxing the export supply at zero subject to law. Place-of-supply rules determine whether a transaction is inter-State or intra-State and help identify the destination for GST. On the \"Business input\" dimension the two are kept apart clearly: Input tax credit offsets eligible tax, whereas Conditions and records required. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Intra-State GST",
+        "Inter-State IGST"
+      ],
+      "rows": [
+        [
+          "Supply",
+          "Intra-State: CGST + SGST/UTGST",
+          "Inter-State: IGST"
+        ],
+        [
+          "Government share",
+          "Union and State components charged together",
+          "IGST settled/apportioned under law"
+        ],
+        [
+          "Framework",
+          "GST Council recommends",
+          "Federal coordination"
+        ],
+        [
+          "Tax base",
+          "Destination-based consumption",
+          "Place of supply identifies destination"
+        ],
+        [
+          "Business input",
+          "Input tax credit offsets eligible tax",
+          "Conditions and records required"
+        ],
+        [
+          "Export",
+          "Generally zero-rated",
+          "Not simply exempt; credit mechanism matters"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Supply\" or \"Government share\"?",
+      "Match by meaning, never by a familiar word; \"Intra-State GST\" and \"Inter-State IGST\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_03",
+      "qe": "With reference to CGST vs SGST vs IGST, which one of the following is true about Zero-rated exports?",
+      "qh": "CGST बनाम SGST बनाम IGST के प्रसंग में, शून्य-दर निर्यात के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Personal income tax is a direct tax because it is levied on taxable income of the person under law.",
+        "Exports are generally zero-rated under GST, allowing eligible input credits while taxing the export supply at zero subject to law.",
+        "GST is an indirect, destination-based tax on supplies of goods and services, subject to statutory rules and exemptions.",
+        "Transport, power, digital networks, water and logistics are infrastructure that enables firms and households to function."
+      ],
+      "oh": [
+        "व्यक्तिगत आयकर प्रत्यक्ष कर है क्योंकि कानून के तहत व्यक्ति की करयोग्य आय पर लगता है।",
+        "GST में निर्यात सामान्यतः शून्य-दर हैं; कानून अनुसार पात्र इनपुट क्रेडिट रखते हुए निर्यात आपूर्ति पर शून्य दर लगती है।",
+        "GST वस्तु और सेवा की आपूर्ति पर अप्रत्यक्ष, गंतव्य-आधारित कर है; वैधानिक नियम और छूट लागू हैं।",
+        "परिवहन, बिजली, डिजिटल नेटवर्क, जल और लॉजिस्टिक्स वह अवसंरचना हैं जो उद्यम और परिवार चलाते हैं।"
+      ],
+      "a": 1,
+      "e": "Exports are generally zero-rated under GST, allowing eligible input credits while taxing the export supply at zero subject to law. The other three options are the defining statements of Income tax, Goods and Services Tax and Infrastructure, which are separate ideas and must not be interchanged with Zero-rated exports.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_04",
+      "qe": "\"Place-of-supply rules determine whether a transaction is inter-State or intra-State and help identify the destination for GST.\" — this description belongs to which of these?",
+      "qh": "\"आपूर्ति-स्थान नियम तय करते हैं कि लेन-देन अंतरराज्यीय है या राज्य के भीतर और GST गंतव्य बताते हैं।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Exports",
+        "Progressive tax",
+        "Place of supply",
+        "Balance of Payments"
+      ],
+      "oh": [
+        "निर्यात",
+        "प्रगतिशील कर",
+        "आपूर्ति का स्थान",
+        "भुगतान संतुलन"
+      ],
+      "a": 2,
+      "e": "This line defines Place of supply. Place-of-supply rules determine whether a transaction is inter-State or intra-State and help identify the destination for GST.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_05",
+      "qe": "CGST vs SGST vs IGST asks you to keep Intra-State supply and Destination-based tax apart. Which statement describes only Destination-based tax?",
+      "qh": "राज्य के भीतर आपूर्ति तथा गंतव्य-आधारित कर में अंतर करते हुए, कौन-सा कथन केवल गंतव्य-आधारित कर पर लागू होता है?",
+      "oe": [
+        "All-weather rural roads connect farms and villages to schools, health care, markets and emergency services.",
+        "Merchandise trade balance is the value of goods exports minus goods imports.",
+        "GST is designed as a destination-based consumption tax, so revenue is associated with the place of consumption under rules.",
+        "The secondary sector processes raw materials into manufactured goods and includes construction."
+      ],
+      "oh": [
+        "हर मौसम की ग्रामीण सड़क खेत/गाँव को स्कूल, स्वास्थ्य, बाजार और आपात सेवा से जोड़ती है।",
+        "वस्तु व्यापार संतुलन माल निर्यात के मूल्य में से माल आयात घटाने पर मिलता है।",
+        "GST गंतव्य-आधारित उपभोग कर है, इसलिए नियम अनुसार राजस्व उपभोग के स्थान से जुड़ता है।",
+        "द्वितीयक क्षेत्र कच्चे माल को निर्मित वस्तुओं में बदलता है और निर्माण कार्य भी इसमें आता है।"
+      ],
+      "a": 2,
+      "e": "GST is designed as a destination-based consumption tax, so revenue is associated with the place of consumption under rules. This belongs to Destination-based tax. The contrast is with Intra-State supply, whose defining fact is: An intra-State supply generally attracts CGST and SGST, or CGST and UTGST in a Union Territory, subject to law. The remaining options describe Merchandise trade balance, Secondary sector, Rural roads.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_06",
+      "qe": "In CGST vs SGST vs IGST, Inter-State supply is best described by which one of these statements?",
+      "qh": "CGST बनाम SGST बनाम IGST में अंतरराज्यीय आपूर्ति को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "An inter-State supply generally attracts IGST, which is administered under the GST framework and later apportioned.",
+        "Legal incidence identifies the person or business legally required to remit a tax to government.",
+        "A pension provides income in retirement or under defined social-protection rules, with eligibility and benefit design set by the scheme.",
+        "A valid historical comparison states the boundary, price base, time period and data method being used."
+      ],
+      "oh": [
+        "अंतरराज्यीय आपूर्ति पर सामान्यतः IGST लगता है, जिसे GST ढाँचे में लेकर बाद में बाँटा जाता है।",
+        "वैधानिक कर-भार बताता है कि कानूनन सरकार को कर कौन जमा करने के लिए बाध्य है।",
+        "पेंशन सेवानिवृत्ति या तय सामाजिक सुरक्षा नियमों में आय देती है; पात्रता और लाभ योजना तय करती है।",
+        "वैध ऐतिहासिक तुलना में प्रयुक्त सीमा, कीमत आधार, अवधि और डेटा पद्धति स्पष्ट होती है।"
+      ],
+      "a": 0,
+      "e": "An inter-State supply generally attracts IGST, which is administered under the GST framework and later apportioned. The other three options are the defining statements of Legal incidence, Historical baseline and Pension, which are separate ideas and must not be interchanged with Inter-State supply.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_07",
+      "qe": "The statement \"The GST Council is a constitutional federal forum that makes recommendations on GST rates, exemptions and related matters.\" refers to which one of the following?",
+      "qh": "\"GST परिषद संवैधानिक संघीय मंच है जो GST दर, छूट और संबंधित मामलों पर सिफारिश करती है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Tax base",
+        "GST Council",
+        "Balance of Payments",
+        "Progressive tax"
+      ],
+      "oh": [
+        "कर आधार",
+        "GST परिषद",
+        "भुगतान संतुलन",
+        "प्रगतिशील कर"
+      ],
+      "a": 1,
+      "e": "This line defines GST Council. The GST Council is a constitutional federal forum that makes recommendations on GST rates, exemptions and related matters.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_08",
+      "qe": "Consider CGST vs SGST vs IGST. Which statement about Destination-based tax is correct?",
+      "qh": "CGST बनाम SGST बनाम IGST पर विचार कीजिए। गंतव्य-आधारित कर के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "The IMF promotes international monetary cooperation and can provide financial assistance to members facing balance-of-payments problems.",
+        "Fiscal policy uses government spending, taxation and borrowing to influence demand, public services and distribution.",
+        "GST is designed as a destination-based consumption tax, so revenue is associated with the place of consumption under rules.",
+        "NNI is national income after deducting depreciation from gross national income, with valuation conventions specified."
+      ],
+      "oh": [
+        "IMF अंतरराष्ट्रीय मौद्रिक सहयोग बढ़ाता और भुगतान संतुलन समस्या वाले सदस्यों को वित्तीय सहायता दे सकता है।",
+        "राजकोषीय नीति सरकारी खर्च, कर और उधारी से माँग, सार्वजनिक सेवाएँ और वितरण प्रभावित करती है।",
+        "GST गंतव्य-आधारित उपभोग कर है, इसलिए नियम अनुसार राजस्व उपभोग के स्थान से जुड़ता है।",
+        "NNI सकल राष्ट्रीय आय में से मूल्यह्रास घटाने पर मिलता है; मूल्यांकन की परिभाषा स्पष्ट करनी चाहिए।"
+      ],
+      "a": 2,
+      "e": "GST is designed as a destination-based consumption tax, so revenue is associated with the place of consumption under rules. The other three options are the defining statements of International Monetary Fund, Fiscal policy and Net National Income, which are separate ideas and must not be interchanged with Destination-based tax.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_09",
+      "qe": "While separating CGST from Place of supply in CGST vs SGST vs IGST, which statement is on the Place of supply side?",
+      "qh": "CGST बनाम SGST बनाम IGST में केंद्रीय GST और आपूर्ति का स्थान को अलग करते समय, कौन-सा कथन आपूर्ति का स्थान पक्ष में है?",
+      "oe": [
+        "Personal income tax is a direct tax because it is levied on taxable income of the person under law.",
+        "Place-of-supply rules determine whether a transaction is inter-State or intra-State and help identify the destination for GST.",
+        "A higher policy rate tends to make borrowing costlier and can moderate credit and demand over time.",
+        "Price incentives can influence crop choices, so aligning support with water, nutrition and regional suitability matters."
+      ],
+      "oh": [
+        "व्यक्तिगत आयकर प्रत्यक्ष कर है क्योंकि कानून के तहत व्यक्ति की करयोग्य आय पर लगता है।",
+        "आपूर्ति-स्थान नियम तय करते हैं कि लेन-देन अंतरराज्यीय है या राज्य के भीतर और GST गंतव्य बताते हैं।",
+        "ऊँची नीतिगत दर उधारी महँगी कर सकती और समय के साथ ऋण तथा माँग धीमी कर सकती है।",
+        "मूल्य प्रोत्साहन फसल चुनाव बदलते हैं; समर्थन को जल, पोषण और क्षेत्रीय अनुकूलता से जोड़ना जरूरी है।"
+      ],
+      "a": 1,
+      "e": "Place-of-supply rules determine whether a transaction is inter-State or intra-State and help identify the destination for GST. This belongs to Place of supply. The contrast is with CGST, whose defining fact is: CGST is the Union component of GST generally levied alongside a State component on intra-State supplies. The remaining options describe Income tax, Crop diversification and MSP, Higher policy rate.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_gst_and_tax_federalism_10",
+      "qe": "Which of the following is the defining feature of Input tax credit as used in CGST vs SGST vs IGST?",
+      "qh": "CGST बनाम SGST बनाम IGST के संदर्भ में, निम्नलिखित में से कौन इनपुट कर क्रेडिट की पहचान है?",
+      "oe": [
+        "Climate-smart agriculture aims to sustain productivity, adapt to climate risks and where possible reduce emissions.",
+        "Input tax credit allows eligible tax paid on business inputs to offset tax payable on output supplies, subject to conditions.",
+        "Buffer stocks are public foodgrain reserves used to support food security and manage supply shocks or emergencies.",
+        "Legal incidence identifies the person or business legally required to remit a tax to government."
+      ],
+      "oh": [
+        "जलवायु-स्मार्ट कृषि उत्पादकता बनाए, जलवायु जोखिम से अनुकूल हो और जहाँ संभव उत्सर्जन घटाए।",
+        "इनपुट कर क्रेडिट शर्तों के अधीन व्यावसायिक इनपुट पर चुकता पात्र कर को आउटपुट कर से घटाने देता है।",
+        "बफर स्टॉक खाद्य सुरक्षा और आपूर्ति झटके/आपात स्थिति सँभालने हेतु रखा सार्वजनिक अनाज भंडार है।",
+        "वैधानिक कर-भार बताता है कि कानूनन सरकार को कर कौन जमा करने के लिए बाध्य है।"
+      ],
+      "a": 1,
+      "e": "Input tax credit allows eligible tax paid on business inputs to offset tax payable on output supplies, subject to conditions. The other three options are the defining statements of Legal incidence, Climate-smart farming and Buffer stock, which are separate ideas and must not be interchanged with Input tax credit.",
+      "topic_tag": "economy.public_finance.taxation"
+    }
+  ]
+}

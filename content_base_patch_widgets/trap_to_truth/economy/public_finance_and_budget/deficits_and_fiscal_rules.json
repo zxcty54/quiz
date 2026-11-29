@@ -1,0 +1,293 @@
+{
+  "id": "ttt_economy_public_finance_and_budget_deficits_and_fiscal_rules",
+  "widget_type": "trap_to_truth",
+  "subject": "economy",
+  "chapter_no": 8,
+  "chapter_slug": "public_finance_and_budget",
+  "chapter_title_en": "Public Finance, Budget and Fiscal Policy",
+  "chapter_title_hi": "सार्वजनिक वित्त, बजट एवं राजकोषीय नीति",
+  "subtopic_no": 2,
+  "slug": "deficits_and_fiscal_rules",
+  "title_en": "Fiscal Deficit vs Revenue Deficit vs Primary Deficit",
+  "title_hi": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.public_finance.budget_and_fiscal_policy",
+  "trap_questions": [
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_01",
+      "qe": "Consider the following statements about Fiscal Deficit vs Revenue Deficit vs Primary Deficit:\n1. Borrowing requirement: A positive fiscal deficit indicates how much the government must finance through borrowing or other financing sources.\n2. Interest burden: Vertical devolution concerns sharing divisible Union tax proceeds between the Union and all States.\nWhich of the statements given above is/are correct?",
+      "qh": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. उधारी आवश्यकता: सकारात्मक राजकोषीय घाटा बताता है कि सरकार को उधारी या अन्य वित्त से कितनी राशि जुटानी है।\n2. ब्याज भार: ऊर्ध्वाधर कर-वितरण विभाज्य केंद्रीय करों को केंद्र और सभी राज्यों के बीच बाँटने से जुड़ा है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Borrowing requirement. Statement 2 is wrong: the line quoted there defines Vertical devolution, not Interest burden. Interest burden is defined as: Higher interest payments can reduce room for other spending and keep the fiscal deficit above the primary deficit.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_02",
+      "qe": "Consider the following statements about Fiscal Deficit vs Revenue Deficit vs Primary Deficit:\n1. Primary deficit formula: Primary deficit equals fiscal deficit minus interest payments on accumulated public debt.\n2. GDP denominator: Revenue receipts generally neither create a liability nor reduce government assets; taxes and many fees are examples.\nWhich of the statements given above is/are correct?",
+      "qh": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्राथमिक घाटे का सूत्र: प्राथमिक घाटा राजकोषीय घाटे में से संचित सार्वजनिक ऋण का ब्याज घटाने पर मिलता है।\n2. GDP हर: राजस्व प्राप्तियाँ सामान्यतः देयता नहीं बनातीं और सरकारी संपत्ति नहीं घटातीं; कर और कई शुल्क उदाहरण हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Primary deficit formula. Statement 2 is wrong: the line quoted there defines Revenue receipt, not GDP denominator. GDP denominator is defined as: Deficit-to-GDP ratios compare a fiscal measure with the economy's size and must use consistent definitions and periods.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    }
+  ],
+  "truth_theory": {
+    "hook": "A deficit is not one single number with one meaning. Fiscal deficit tracks the government's overall borrowing need; revenue deficit compares current receipts and current expenditure; primary deficit removes interest on past debt. Together they help explain whether borrowing funds investment, current services or old interest.",
+    "why_students_fail": "Students treat \"Fiscal and revenue deficits\" and \"Primary deficit and public debt\" as one idea because both come up together in this topic. The paper usually tests the \"Formula\" line: Fiscal: total expenditure − non-borrowed receipts, while Revenue: revenue spend − revenue receipts. Until that line is fixed, Fiscal deficit formula and Primary deficit formula look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Fiscal deficit formula — what it actually means",
+        "body": "Fiscal deficit equals total government expenditure minus total receipts excluding borrowings. A positive fiscal deficit indicates how much the government must finance through borrowing or other financing sources. On the \"Formula\" dimension the two are kept apart clearly: Fiscal: total expenditure − non-borrowed receipts, whereas Revenue: revenue spend − revenue receipts. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Revenue deficit formula vs Primary deficit formula: where the line is drawn",
+        "body": "Revenue deficit equals revenue expenditure minus revenue receipts. Primary deficit equals fiscal deficit minus interest payments on accumulated public debt. On the \"Interest\" dimension the two are kept apart clearly: Fiscal deficit includes interest, whereas Primary deficit subtracts interest. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      },
+      {
+        "heading": "Why Zero primary deficit keeps appearing in the paper",
+        "body": "A zero primary deficit means current borrowing requirement equals interest payments, not that total public debt or fiscal deficit is zero. Public debt is a stock measured at a point in time; a fiscal deficit is a flow measured over a period. On the \"Meaning\" dimension the two are kept apart clearly: Overall financing need, whereas Current revenue gap. Numbers and agency names change with this distinction, so never answer from the familiar word alone."
+      },
+      {
+        "heading": "Interest burden: the detail most students skip",
+        "body": "Higher interest payments can reduce room for other spending and keep the fiscal deficit above the primary deficit. Fiscal consolidation aims to improve public finances through durable revenue, expenditure and debt management rather than a single accounting trick. On the \"Type\" dimension the two are kept apart clearly: Deficit is a flow over a period, whereas Debt is a stock at a date. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Connecting Deficit financing trade-off and GDP denominator in one answer",
+        "body": "Borrowing can fund useful investment, but persistent high deficits may increase debt-service costs and fiscal risks. Deficit-to-GDP ratios compare a fiscal measure with the economy's size and must use consistent definitions and periods. On the \"Zero result\" dimension the two are kept apart clearly: Primary deficit zero still allows fiscal deficit, whereas Interest may remain payable. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Fiscal and revenue deficits",
+        "Primary deficit and public debt"
+      ],
+      "rows": [
+        [
+          "Formula",
+          "Fiscal: total expenditure − non-borrowed receipts",
+          "Revenue: revenue spend − revenue receipts"
+        ],
+        [
+          "Interest",
+          "Fiscal deficit includes interest",
+          "Primary deficit subtracts interest"
+        ],
+        [
+          "Meaning",
+          "Overall financing need",
+          "Current revenue gap"
+        ],
+        [
+          "Type",
+          "Deficit is a flow over a period",
+          "Debt is a stock at a date"
+        ],
+        [
+          "Zero result",
+          "Primary deficit zero still allows fiscal deficit",
+          "Interest may remain payable"
+        ],
+        [
+          "Policy issue",
+          "Borrowing can fund assets",
+          "Persistent debt raises future costs"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Formula\" or \"Interest\"?",
+      "Match by meaning, never by a familiar word; \"Fiscal and revenue deficits\" and \"Primary deficit and public debt\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_03",
+      "qe": "With reference to Fiscal Deficit vs Revenue Deficit vs Primary Deficit, which one of the following is true about Deficit financing trade-off?",
+      "qh": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा के प्रसंग में, घाटा वित्तपोषण का समझौता के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Borrowing can fund useful investment, but persistent high deficits may increase debt-service costs and fiscal risks.",
+        "Revenue receipts generally neither create a liability nor reduce government assets; taxes and many fees are examples.",
+        "Tax devolution transfers a share of Union tax proceeds to States under the constitutional and Finance Commission framework.",
+        "Indicative planning guides and coordinates public and private decisions without requiring every producer to follow a single mandatory output plan."
+      ],
+      "oh": [
+        "उधारी उपयोगी निवेश दे सकती है, पर लगातार ऊँचा घाटा ऋण सेवा लागत और राजकोषीय जोखिम बढ़ा सकता है।",
+        "राजस्व प्राप्तियाँ सामान्यतः देयता नहीं बनातीं और सरकारी संपत्ति नहीं घटातीं; कर और कई शुल्क उदाहरण हैं।",
+        "कर हस्तांतरण संवैधानिक और वित्त आयोग ढाँचे में केंद्रीय करों का हिस्सा राज्यों तक पहुँचाता है।",
+        "संकेतात्मक योजना सार्वजनिक-निजी निर्णयों को दिशा और समन्वय देती है, हर उत्पादक पर एक बाध्यकारी उत्पादन योजना नहीं थोपती।"
+      ],
+      "a": 0,
+      "e": "Borrowing can fund useful investment, but persistent high deficits may increase debt-service costs and fiscal risks. The other three options are the defining statements of Revenue receipt, Tax devolution and Indicative planning, which are separate ideas and must not be interchanged with Deficit financing trade-off.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_04",
+      "qe": "\"Deficit-to-GDP ratios compare a fiscal measure with the economy's size and must use consistent definitions and periods.\" — this description belongs to which of these?",
+      "qh": "\"घाटा-GDP अनुपात राजकोषीय माप की अर्थव्यवस्था आकार से तुलना है; परिभाषा और अवधि समान रखें।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Revenue deficit",
+        "GDP denominator",
+        "Revenue receipt",
+        "Grants-in-aid"
+      ],
+      "oh": [
+        "राजस्व घाटा",
+        "GDP हर",
+        "राजस्व प्राप्ति",
+        "सहायता अनुदान"
+      ],
+      "a": 1,
+      "e": "This line defines GDP denominator. Deficit-to-GDP ratios compare a fiscal measure with the economy's size and must use consistent definitions and periods.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_05",
+      "qe": "Fiscal Deficit vs Revenue Deficit vs Primary Deficit asks you to keep Fiscal deficit formula and Primary deficit formula apart. Which statement describes only Primary deficit formula?",
+      "qh": "राजकोषीय घाटे का सूत्र तथा प्राथमिक घाटे का सूत्र में अंतर करते हुए, कौन-सा कथन केवल प्राथमिक घाटे का सूत्र पर लागू होता है?",
+      "oe": [
+        "Article 280 provides for a Finance Commission constituted by the President every five years or earlier.",
+        "The Balance of Payments systematically records economic transactions between residents of a country and the rest of the world.",
+        "Inequality describes how income, wealth or opportunity is distributed across people or groups.",
+        "Primary deficit equals fiscal deficit minus interest payments on accumulated public debt."
+      ],
+      "oh": [
+        "अनुच्छेद 280 राष्ट्रपति द्वारा हर पाँच वर्ष या पहले वित्त आयोग गठित करने का प्रावधान करता है।",
+        "भुगतान संतुलन देश के निवासियों और शेष विश्व के आर्थिक लेन-देन का व्यवस्थित लेखा है।",
+        "असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।",
+        "प्राथमिक घाटा राजकोषीय घाटे में से संचित सार्वजनिक ऋण का ब्याज घटाने पर मिलता है।"
+      ],
+      "a": 3,
+      "e": "Primary deficit equals fiscal deficit minus interest payments on accumulated public debt. This belongs to Primary deficit formula. The contrast is with Fiscal deficit formula, whose defining fact is: Fiscal deficit equals total government expenditure minus total receipts excluding borrowings. The remaining options describe Article 280 Finance Commission, Balance of Payments, Inequality.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_06",
+      "qe": "In Fiscal Deficit vs Revenue Deficit vs Primary Deficit, Borrowing requirement is best described by which one of these statements?",
+      "qh": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा में उधारी आवश्यकता को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.",
+        "A positive fiscal deficit indicates how much the government must finance through borrowing or other financing sources.",
+        "Tax devolution transfers a share of Union tax proceeds to States under the constitutional and Finance Commission framework.",
+        "A social audit lets communities examine programme records and delivery, helping identify gaps and demand accountability."
+      ],
+      "oh": [
+        "GDP डिफ्लेटर नाममात्र और वास्तविक GDP की तुलना करता तथा घरेलू अंतिम उत्पादन की कीमतें दर्शाता है।",
+        "सकारात्मक राजकोषीय घाटा बताता है कि सरकार को उधारी या अन्य वित्त से कितनी राशि जुटानी है।",
+        "कर हस्तांतरण संवैधानिक और वित्त आयोग ढाँचे में केंद्रीय करों का हिस्सा राज्यों तक पहुँचाता है।",
+        "सामाजिक अंकेक्षण समुदाय को योजना अभिलेख और वितरण जाँचने देकर कमी पहचानने तथा जवाबदेही माँगने देता है।"
+      ],
+      "a": 1,
+      "e": "A positive fiscal deficit indicates how much the government must finance through borrowing or other financing sources. The other three options are the defining statements of Tax devolution, GDP deflator and Social audit, which are separate ideas and must not be interchanged with Borrowing requirement.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_07",
+      "qe": "The statement \"Public debt is a stock measured at a point in time; a fiscal deficit is a flow measured over a period.\" refers to which one of the following?",
+      "qh": "\"सार्वजनिक ऋण किसी समय का भंडार है; राजकोषीय घाटा अवधि के दौरान प्रवाह है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Debt stock and deficit flow",
+        "Revenue expenditure",
+        "Public debt",
+        "Horizontal devolution"
+      ],
+      "oh": [
+        "ऋण भंडार और घाटा प्रवाह",
+        "राजस्व व्यय",
+        "सार्वजनिक ऋण",
+        "क्षैतिज कर-वितरण"
+      ],
+      "a": 0,
+      "e": "This line defines Debt stock and deficit flow. Public debt is a stock measured at a point in time; a fiscal deficit is a flow measured over a period.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_08",
+      "qe": "Consider Fiscal Deficit vs Revenue Deficit vs Primary Deficit. Which statement about Interest burden is correct?",
+      "qh": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा पर विचार कीजिए। ब्याज भार के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "Higher interest payments can reduce room for other spending and keep the fiscal deficit above the primary deficit.",
+        "Revenue receipts generally neither create a liability nor reduce government assets; taxes and many fees are examples.",
+        "Job quality includes adequate earnings, safety, stability, rights and social protection as well as whether a person is employed.",
+        "Core inflation commonly excludes volatile food and fuel prices to help assess underlying price pressure; exact definitions can vary."
+      ],
+      "oh": [
+        "अधिक ब्याज भुगतान अन्य खर्च की गुंजाइश घटा सकता और राजकोषीय घाटा प्राथमिक घाटे से ऊपर रखता है।",
+        "राजस्व प्राप्तियाँ सामान्यतः देयता नहीं बनातीं और सरकारी संपत्ति नहीं घटातीं; कर और कई शुल्क उदाहरण हैं।",
+        "रोजगार गुणवत्ता में रोजगार होने के साथ पर्याप्त आय, सुरक्षा, स्थिरता, अधिकार और सामाजिक संरक्षण हैं।",
+        "मूल मुद्रास्फीति अंतर्निहित दबाव देखने हेतु सामान्यतः अस्थिर भोजन और ईंधन कीमतें हटाती है; परिभाषा बदल सकती है।"
+      ],
+      "a": 0,
+      "e": "Higher interest payments can reduce room for other spending and keep the fiscal deficit above the primary deficit. The other three options are the defining statements of Revenue receipt, Job quality and Core inflation, which are separate ideas and must not be interchanged with Interest burden.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_09",
+      "qe": "While separating Revenue deficit formula from GDP denominator in Fiscal Deficit vs Revenue Deficit vs Primary Deficit, which statement is on the GDP denominator side?",
+      "qh": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा में राजस्व घाटे का सूत्र और GDP हर को अलग करते समय, कौन-सा कथन GDP हर पक्ष में है?",
+      "oe": [
+        "Deficit-to-GDP ratios compare a fiscal measure with the economy's size and must use consistent definitions and periods.",
+        "Food security includes availability, access and proper utilization of sufficient, safe and nutritious food.",
+        "A large working-age population does not automatically create a dividend if jobs, skills, health or participation are inadequate.",
+        "A State Budget presents that State government's estimated receipts and expenditure and is approved through its legislature."
+      ],
+      "oh": [
+        "घाटा-GDP अनुपात राजकोषीय माप की अर्थव्यवस्था आकार से तुलना है; परिभाषा और अवधि समान रखें।",
+        "खाद्य सुरक्षा में पर्याप्त, सुरक्षित, पौष्टिक भोजन की उपलब्धता, पहुँच और उचित उपयोग शामिल हैं।",
+        "कामकाजी आयु की बड़ी आबादी नौकरी, कौशल, स्वास्थ्य या भागीदारी कम हो तो स्वतः लाभांश नहीं बनती।",
+        "राज्य बजट राज्य सरकार की अनुमानित प्राप्तियाँ और खर्च रखता और राज्य विधानमंडल से मंजूर होता है।"
+      ],
+      "a": 0,
+      "e": "Deficit-to-GDP ratios compare a fiscal measure with the economy's size and must use consistent definitions and periods. This belongs to GDP denominator. The contrast is with Revenue deficit formula, whose defining fact is: Revenue deficit equals revenue expenditure minus revenue receipts. The remaining options describe State Budget, Food security, Working-age share is not a guarantee.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    },
+    {
+      "p_id": "ttt_eco_8_deficits_and_fiscal_rules_10",
+      "qe": "Which of the following is the defining feature of Fiscal consolidation as used in Fiscal Deficit vs Revenue Deficit vs Primary Deficit?",
+      "qh": "राजकोषीय घाटा बनाम राजस्व घाटा बनाम प्राथमिक घाटा के संदर्भ में, निम्नलिखित में से कौन राजकोषीय समेकन की पहचान है?",
+      "oe": [
+        "A Treasury Bill is a short-term Government of India security issued at a discount and redeemed at face value, with no periodic coupon.",
+        "Public debt is accumulated government borrowing and creates future obligations for interest and repayment.",
+        "Fiscal consolidation aims to improve public finances through durable revenue, expenditure and debt management rather than a single accounting trick.",
+        "Price incentives can influence crop choices, so aligning support with water, nutrition and regional suitability matters."
+      ],
+      "oh": [
+        "ट्रेजरी बिल भारत सरकार की अल्पकालीन प्रतिभूति है जो छूट पर जारी और अंकित मूल्य पर चुकती होती; आवधिक कूपन नहीं।",
+        "सार्वजनिक ऋण सरकार की संचित उधारी है और भविष्य में ब्याज तथा चुकौती दायित्व बनाता है।",
+        "राजकोषीय समेकन टिकाऊ राजस्व, व्यय और ऋण प्रबंधन से सार्वजनिक वित्त सुधारता है, केवल लेखा तरकीब से नहीं।",
+        "मूल्य प्रोत्साहन फसल चुनाव बदलते हैं; समर्थन को जल, पोषण और क्षेत्रीय अनुकूलता से जोड़ना जरूरी है।"
+      ],
+      "a": 2,
+      "e": "Fiscal consolidation aims to improve public finances through durable revenue, expenditure and debt management rather than a single accounting trick. The other three options are the defining statements of Public debt, Crop diversification and MSP and Treasury Bill, which are separate ideas and must not be interchanged with Fiscal consolidation.",
+      "topic_tag": "economy.public_finance.budget_and_fiscal_policy"
+    }
+  ]
+}

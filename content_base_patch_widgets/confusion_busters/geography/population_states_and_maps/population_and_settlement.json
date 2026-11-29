@@ -1,0 +1,264 @@
+{
+  "id": "cb_geography_population_states_and_maps_population_and_settlement",
+  "widget_type": "confusion_buster",
+  "subject": "geography",
+  "chapter_no": 7,
+  "chapter_slug": "population_states_and_maps",
+  "chapter_title_en": "Population, States and Reading Maps",
+  "chapter_title_hi": "जनसंख्या, राज्य एवं मानचित्र-पठन",
+  "subtopic_no": 1,
+  "slug": "population_and_settlement",
+  "title_en": "Population Density vs Growth vs Migration",
+  "title_hi": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास",
+  "pair_a_en": "Population density and growth",
+  "pair_a_hi": "जनसंख्या घनत्व एवं वृद्धि",
+  "pair_b_en": "Migration and urbanization",
+  "pair_b_hi": "प्रवास एवं नगरीकरण",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "geography.human_geography.population_and_settlement",
+  "quick_anchor": "Density is population divided by area; growth is change in population over time; migration is a move between usual residences. A densely populated area need not have the fastest growth, and a city can grow through both natural increase and migration.",
+  "comparison_rows": [
+    {
+      "criteria": "Measure",
+      "a": "Density: people per area",
+      "b": "Growth: population change over time"
+    },
+    {
+      "criteria": "Components",
+      "a": "Births and deaths affect growth",
+      "b": "Migration also changes population"
+    },
+    {
+      "criteria": "Movement",
+      "a": "Migration changes usual residence",
+      "b": "Urbanization raises urban population share"
+    },
+    {
+      "criteria": "Reasons",
+      "a": "Push: hardship or risk",
+      "b": "Pull: jobs, services, safety"
+    },
+    {
+      "criteria": "Data source",
+      "a": "Census counts population at reference time",
+      "b": "Rate definitions need year and denominator"
+    },
+    {
+      "criteria": "Settlement",
+      "a": "Water, work and transport attract",
+      "b": "Hazards and terrain may deter"
+    }
+  ],
+  "exception_alerts": [
+    "On \"Components\" the two are not interchangeable: Births and deaths affect growth — whereas Migration also changes population.",
+    "A familiar label is not proof. Check \"Movement\" and \"Reasons\" separately before choosing between \"Population density and growth\" and \"Migration and urbanization\".",
+    "Population growth is the most-quoted term in this topic, and its definition is what fixes the scope — read it whole: Population growth is the change in population size over time and reflects births, deaths and migration."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_geo_7_population_and_settlement_01",
+      "qe": "In the context of Population Density vs Growth vs Migration, which statement correctly defines Population density?",
+      "qh": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास के संदर्भ में, जनसंख्या घनत्व की सही परिभाषा कौन-सा कथन है?",
+      "oe": [
+        "Population density is the number of people per unit area, commonly expressed as persons per square kilometre.",
+        "India has 28 States and 8 Union Territories as of 2026; these are different constitutional categories.",
+        "Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data.",
+        "In summer, the Indian landmass heats faster than the surrounding ocean, helping create lower pressure over land and a monsoon pressure gradient."
+      ],
+      "oh": [
+        "जनसंख्या घनत्व प्रति इकाई क्षेत्र लोगों की संख्या है, सामान्यतः व्यक्ति प्रति वर्ग किलोमीटर।",
+        "2026 तक भारत में 28 राज्य और 8 केंद्रशासित प्रदेश हैं; ये अलग संवैधानिक श्रेणियाँ हैं।",
+        "दूरसंवेदी उपग्रह आदि से दूरी पर जानकारी जुटाता है; GIS भौगोलिक संदर्भित डेटा रखकर विश्लेषित और मानचित्रित करता है।",
+        "गर्मियों में भारतीय स्थलभाग आसपास के समुद्र से तेजी से गर्म होता है, जिससे स्थल पर कम दबाव और मानसूनी दाब-प्रवणता बनती है।"
+      ],
+      "a": 0,
+      "e": "Population density is the number of people per unit area, commonly expressed as persons per square kilometre. The other three options are the defining statements of India's States and UTs, Remote sensing and GIS and Land-sea heating, which are separate ideas and must not be interchanged with Population density.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_02",
+      "qe": "Between Population growth and Natural increase in Population Density vs Growth vs Migration, which statement is true only of Natural increase?",
+      "qh": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास में जनसंख्या वृद्धि तथा प्राकृतिक वृद्धि में से, कौन-सा कथन केवल प्राकृतिक वृद्धि के लिए सही है?",
+      "oe": [
+        "Natural increase is births minus deaths, excluding migration from the calculation.",
+        "A north arrow or orientation marks help the reader determine map directions and bearings.",
+        "A watershed or water divide is higher land that separates water flowing into different river basins.",
+        "Map scale is the ratio between a distance on a map and the corresponding ground distance."
+      ],
+      "oh": [
+        "प्राकृतिक वृद्धि में जन्मों से मृत्यु घटाई जाती है; प्रवास इसमें शामिल नहीं होता।",
+        "उत्तर तीर या अभिविन्यास संकेत पाठक को मानचित्र की दिशाएँ और दिगंश समझने में मदद करते हैं।",
+        "जल-विभाजक ऊँची भूमि है जो अलग-अलग नदी बेसिनों में जाने वाले पानी को बाँटती है।",
+        "मानचित्र मापक मानचित्र की दूरी और धरातल की संबंधित दूरी का अनुपात है।"
+      ],
+      "a": 0,
+      "e": "Natural increase is births minus deaths, excluding migration from the calculation. This belongs to Natural increase. The contrast is with Population growth, whose defining fact is: Population growth is the change in population size over time and reflects births, deaths and migration. The remaining options describe Map scale, North arrow, Watershed.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_03",
+      "qe": "The statement \"Migration is movement that changes a person's usual place of residence, either within a country or across borders.\" refers to which one of the following?",
+      "qh": "\"प्रवास ऐसा स्थानांतरण है जिससे व्यक्ति का सामान्य निवास बदलता है, देश के भीतर या सीमा पार।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Migration",
+        "Latitude-longitude grid",
+        "No separate State citizenship",
+        "Affected State's views"
+      ],
+      "oh": [
+        "प्रवास",
+        "अक्षांश-देशांतर जाल",
+        "अलग राज्य नागरिकता नहीं",
+        "प्रभावित राज्य के विचार"
+      ],
+      "a": 0,
+      "e": "This line defines Migration. Migration is movement that changes a person's usual place of residence, either within a country or across borders.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_04",
+      "qe": "With reference to Population Density vs Growth vs Migration, which one of the following is true about Push and pull factors?",
+      "qh": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास के प्रसंग में, धकेलने और खींचने वाले कारण के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Weather describes short-term atmospheric conditions; climate describes long-term patterns and averages, commonly assessed over decades.",
+        "At a transform boundary, plates slide horizontally past one another; friction and sudden slip can generate earthquakes.",
+        "For an Article 3 proposal affecting a State, the President refers it to that State Legislature for its views; Parliament is not bound by those views.",
+        "Push factors encourage people to leave a place, while pull factors attract them elsewhere, such as jobs or safety."
+      ],
+      "oh": [
+        "मौसम अल्पकालीन वायुमंडलीय दशा है; जलवायु दीर्घकालीन प्रतिरूप और औसत है, सामान्यतः दशकों में आँकी जाती है।",
+        "रूपांतर सीमा पर प्लेटें क्षैतिज रूप से एक-दूसरे के पास से खिसकती हैं; घर्षण और अचानक फिसलन भूकंप ला सकते हैं।",
+        "राज्य को प्रभावित करने वाला अनुच्छेद 3 प्रस्ताव राष्ट्रपति राज्य विधानमंडल की राय हेतु भेजते हैं; संसद उस राय से बँधी नहीं।",
+        "धकेलने वाले कारण लोगों को स्थान छोड़ने प्रेरित करते; खींचने वाले कारण नौकरी या सुरक्षा से दूसरे स्थान आकर्षित करते हैं।"
+      ],
+      "a": 3,
+      "e": "Push factors encourage people to leave a place, while pull factors attract them elsewhere, such as jobs or safety. The other three options are the defining statements of Affected State's views, Weather vs climate and Transform boundary, which are separate ideas and must not be interchanged with Push and pull factors.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_05",
+      "qe": "Consider the following statements about Population Density vs Growth vs Migration:\n1. Urbanization: Urbanization is the rising share of a population living in urban areas and is linked to migration and natural increase.\n2. Census: A census systematically counts and collects information about a population at a specified reference time.\nWhich of the statements given above is/are correct?",
+      "qh": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. नगरीकरण: नगरीकरण शहरी क्षेत्रों में रहने वाली आबादी का बढ़ता अनुपात है, जो प्रवास और प्राकृतिक वृद्धि से जुड़ा है।\n2. जनगणना: जनगणना निर्धारित संदर्भ समय पर आबादी की व्यवस्थित गणना और जानकारी संग्रह है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 0,
+      "e": "Statement 1 is the standard definition of Urbanization, and statement 2 is that of Census. Both are correct, so the answer is 'Both 1 and 2'. Urbanization is the rising share of a population living in urban areas and is linked to migration and natural increase. A census systematically counts and collects information about a population at a specified reference time.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_06",
+      "qe": "While separating Sex ratio in India from Literacy rate in Population Density vs Growth vs Migration, which statement is on the Literacy rate side?",
+      "qh": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास में भारत में लिंगानुपात और साक्षरता दर को अलग करते समय, कौन-सा कथन साक्षरता दर पक्ष में है?",
+      "oe": [
+        "A north arrow or orientation marks help the reader determine map directions and bearings.",
+        "Parliament may form a State or alter its area, boundaries or name by law, following the constitutional process.",
+        "Wind turbines convert moving air into electricity and work best where wind speeds are suitable and sustained.",
+        "Census literacy is measured using the ability to read and write with understanding under the stated age and census definition."
+      ],
+      "oh": [
+        "उत्तर तीर या अभिविन्यास संकेत पाठक को मानचित्र की दिशाएँ और दिगंश समझने में मदद करते हैं।",
+        "संसद संवैधानिक प्रक्रिया के अनुसार कानून से राज्य बना या उसका क्षेत्र, सीमा अथवा नाम बदल सकती है।",
+        "पवन टरबाइन चलती हवा से बिजली बनाते हैं और उपयुक्त, नियमित हवा वाले स्थानों पर बेहतर काम करते हैं।",
+        "जनगणना साक्षरता तय आयु और परिभाषा के अनुसार समझकर पढ़ने-लिखने की क्षमता से मापी जाती है।"
+      ],
+      "a": 3,
+      "e": "Census literacy is measured using the ability to read and write with understanding under the stated age and census definition. This belongs to Literacy rate. The contrast is with Sex ratio in India, whose defining fact is: India's census sex ratio is commonly reported as females per 1,000 males; always check the stated definition and year. The remaining options describe North arrow, Article 3, Wind energy.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_07",
+      "qe": "In Population Density vs Growth vs Migration, Settlement pattern is best described by which one of these statements?",
+      "qh": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास में बस्ती प्रतिरूप को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Yamuna, Ghaghara, Gandak, Kosi and Son are important tributaries of the Ganga system.",
+        "A Union Territory is administered by the President through an appointed Administrator or Lieutenant Governor under constitutional law.",
+        "Settlements cluster near water, fertile land, transport and work, while steep terrain, hazards and scarcity can limit density.",
+        "Contour lines join points of equal elevation; close spacing indicates a steep slope and wide spacing a gentler slope."
+      ],
+      "oh": [
+        "यमुना, घाघरा, गंडक, कोसी और सोन गंगा नदी प्रणाली की महत्वपूर्ण सहायक नदियाँ हैं।",
+        "केंद्रशासित प्रदेश का प्रशासन संवैधानिक कानून के तहत राष्ट्रपति द्वारा नियुक्त प्रशासक या उपराज्यपाल के माध्यम से होता है।",
+        "जल, उपजाऊ भूमि, परिवहन और काम के पास बस्तियाँ सघन होती हैं; तीखी भूमि, खतरे और कमी घनत्व सीमित कर सकते हैं।",
+        "समोच्च रेखाएँ समान ऊँचाई वाले बिंदु जोड़ती हैं; पास-पास रेखाएँ तीखी और दूर रेखाएँ हल्की ढाल बताती हैं।"
+      ],
+      "a": 2,
+      "e": "Settlements cluster near water, fertile land, transport and work, while steep terrain, hazards and scarcity can limit density. The other three options are the defining statements of Contour lines, Union Territory administration and Ganga tributaries, which are separate ideas and must not be interchanged with Settlement pattern.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_08",
+      "qe": "Which concept is defined by this line: \"Population density is the number of people per unit area, commonly expressed as persons per square kilometre.\"?",
+      "qh": "इस पंक्ति द्वारा किस अवधारणा की परिभाषा दी गई है: \"जनसंख्या घनत्व प्रति इकाई क्षेत्र लोगों की संख्या है, सामान्यतः व्यक्ति प्रति वर्ग किलोमीटर।\"?",
+      "oe": [
+        "State reorganization",
+        "Article 3",
+        "State government",
+        "Population density"
+      ],
+      "oh": [
+        "राज्य पुनर्गठन",
+        "अनुच्छेद 3",
+        "राज्य सरकार",
+        "जनसंख्या घनत्व"
+      ],
+      "a": 3,
+      "e": "This line defines Population density. Population density is the number of people per unit area, commonly expressed as persons per square kilometre.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_09",
+      "qe": "Consider Population Density vs Growth vs Migration. Which statement about Natural increase is correct?",
+      "qh": "जनसंख्या घनत्व बनाम वृद्धि बनाम प्रवास पर विचार कीजिए। प्राकृतिक वृद्धि के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "Natural increase is births minus deaths, excluding migration from the calculation.",
+        "The Himalayas are young fold mountains formed by convergence and collision of the Indian and Eurasian plates.",
+        "A north arrow or orientation marks help the reader determine map directions and bearings.",
+        "India has single citizenship; moving between States does not create a new State nationality."
+      ],
+      "oh": [
+        "प्राकृतिक वृद्धि में जन्मों से मृत्यु घटाई जाती है; प्रवास इसमें शामिल नहीं होता।",
+        "हिमालय भारतीय और यूरेशियाई प्लेटों के अभिसरण और टक्कर से बने नवीन वलित पर्वत हैं।",
+        "उत्तर तीर या अभिविन्यास संकेत पाठक को मानचित्र की दिशाएँ और दिगंश समझने में मदद करते हैं।",
+        "भारत में एकल नागरिकता है; राज्यों के बीच जाने से नई राज्य-राष्ट्रीयता नहीं बनती।"
+      ],
+      "a": 0,
+      "e": "Natural increase is births minus deaths, excluding migration from the calculation. The other three options are the defining statements of No separate State citizenship, North arrow and Himalayan age, which are separate ideas and must not be interchanged with Natural increase.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    },
+    {
+      "p_id": "cb_geo_7_population_and_settlement_10",
+      "qe": "Population Density vs Growth vs Migration asks you to keep Push and pull factors and Census apart. Which statement describes only Census?",
+      "qh": "धकेलने और खींचने वाले कारण तथा जनगणना में अंतर करते हुए, कौन-सा कथन केवल जनगणना पर लागू होता है?",
+      "oe": [
+        "A census systematically counts and collects information about a population at a specified reference time.",
+        "Political boundaries show administrative units; physical maps show relief, rivers and landforms, and the two kinds of boundaries need not follow the same lines.",
+        "Some Union Territories have legislatures under special constitutional provisions, but their powers and arrangements are not identical to States.",
+        "Market-oriented industries locate near consumers when fast delivery, service or distribution cost is important."
+      ],
+      "oh": [
+        "जनगणना निर्धारित संदर्भ समय पर आबादी की व्यवस्थित गणना और जानकारी संग्रह है।",
+        "राजनीतिक सीमाएँ प्रशासनिक इकाइयाँ दिखातीं; भौतिक मानचित्र ऊँचाई, नदियाँ और स्थलरूप दिखाते; दोनों सीमाएँ हमेशा समान नहीं।",
+        "कुछ केंद्रशासित प्रदेशों में विशेष संवैधानिक प्रावधान से विधानसभा है, पर उनकी शक्तियाँ राज्यों जैसी समान नहीं।",
+        "जहाँ तेज आपूर्ति, सेवा या वितरण लागत महत्वपूर्ण हो, उद्योग उपभोक्ता बाजार के पास लगते हैं।"
+      ],
+      "a": 0,
+      "e": "A census systematically counts and collects information about a population at a specified reference time. This belongs to Census. The contrast is with Push and pull factors, whose defining fact is: Push factors encourage people to leave a place, while pull factors attract them elsewhere, such as jobs or safety. The remaining options describe Map boundaries and physical features, UT with legislature, Market factor.",
+      "topic_tag": "geography.human_geography.population_and_settlement"
+    }
+  ]
+}

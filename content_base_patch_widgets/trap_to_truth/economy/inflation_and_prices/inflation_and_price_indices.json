@@ -1,0 +1,293 @@
+{
+  "id": "ttt_economy_inflation_and_prices_inflation_and_price_indices",
+  "widget_type": "trap_to_truth",
+  "subject": "economy",
+  "chapter_no": 2,
+  "chapter_slug": "inflation_and_prices",
+  "chapter_title_en": "Inflation, Prices and Cost of Living",
+  "chapter_title_hi": "मुद्रास्फीति, कीमतें एवं जीवन-यापन लागत",
+  "subtopic_no": 1,
+  "slug": "inflation_and_price_indices",
+  "title_en": "CPI vs WPI vs GDP Deflator",
+  "title_hi": "CPI बनाम WPI बनाम GDP डिफ्लेटर",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.indian_economy.inflation_and_prices",
+  "trap_questions": [
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_01",
+      "qe": "Consider the following statements about CPI vs WPI vs GDP Deflator:\n1. Consumer Price Index: CPI measures price changes in a specified basket of goods and services purchased by consumers.\n2. Headline inflation: Liquidity is the availability of funds for payments and lending; very tight or excess liquidity can affect financial conditions.\nWhich of the statements given above is/are correct?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. उपभोक्ता मूल्य सूचकांक: CPI उपभोक्ताओं द्वारा खरीदी वस्तुओं और सेवाओं की निर्धारित टोकरी की कीमतों में बदलाव मापता है।\n2. समग्र मुद्रास्फीति: तरलता भुगतान और ऋण हेतु उपलब्ध धन है; बहुत कम या अधिक तरलता वित्तीय दशाओं को प्रभावित कर सकती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Consumer Price Index. Statement 2 is wrong: the line quoted there defines Liquidity, not Headline inflation. Headline inflation is defined as: Headline inflation includes the full set of categories in the chosen index, including food and fuel where present.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_02",
+      "qe": "Consider the following statements about CPI vs WPI vs GDP Deflator:\n1. GDP deflator: The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.\n2. Base effect: A higher policy rate tends to make borrowing costlier and can moderate credit and demand over time.\nWhich of the statements given above is/are correct?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. GDP डिफ्लेटर: GDP डिफ्लेटर नाममात्र और वास्तविक GDP की तुलना करता तथा घरेलू अंतिम उत्पादन की कीमतें दर्शाता है।\n2. आधार प्रभाव: ऊँची नीतिगत दर उधारी महँगी कर सकती और समय के साथ ऋण तथा माँग धीमी कर सकती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines GDP deflator. Statement 2 is wrong: the line quoted there defines Higher policy rate, not Base effect. Base effect is defined as: A base effect occurs when the comparison period's unusually high or low index changes the measured current inflation rate.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Inflation means a sustained rise in the general price level, not that every single price rises. Different indices follow different baskets and stages of sale. The index chosen matters because households, producers and national accounts face different price questions.",
+    "why_students_fail": "Students treat \"Consumer Price Index\" and \"Wholesale index and GDP deflator\" as one idea because both come up together in this topic. The paper usually tests the \"Stage\" line: CPI: consumer basket, while WPI: wholesale basket. Until that line is fixed, Inflation and GDP deflator look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Inflation — what it actually means",
+        "body": "Inflation is a sustained increase in the general price level that reduces the purchasing power of money over time. CPI measures price changes in a specified basket of goods and services purchased by consumers. On the \"Stage\" dimension the two are kept apart clearly: CPI: consumer basket, whereas WPI: wholesale basket. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Wholesale Price Index vs GDP deflator: where the line is drawn",
+        "body": "WPI tracks price changes at the wholesale stage for a defined basket and is not the same as a household cost-of-living index. The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output. On the \"Coverage\" dimension the two are kept apart clearly: Household goods and services, whereas Wholesale goods categories. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      },
+      {
+        "heading": "Why Inflation rate keeps appearing in the paper",
+        "body": "Inflation rate is the percentage change in a price index over a stated period, often year over year. Headline inflation includes the full set of categories in the chosen index, including food and fuel where present. On the \"GDP coverage\" dimension the two are kept apart clearly: Not limited to domestic output, whereas Deflator covers domestically produced final output. Numbers and agency names change with this distinction, so never answer from the familiar word alone."
+      },
+      {
+        "heading": "Core inflation: the detail most students skip",
+        "body": "Core inflation commonly excludes volatile food and fuel prices to help assess underlying price pressure; exact definitions can vary. A base effect occurs when the comparison period's unusually high or low index changes the measured current inflation rate. On the \"Rate\" dimension the two are kept apart clearly: Index level is not the inflation rate, whereas Rate is percentage change in index. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Connecting Deflation and Disinflation in one answer",
+        "body": "Deflation is a sustained fall in the general price level, not merely a slower rate of inflation. Disinflation means inflation is still positive but its rate is slowing down. On the \"Price movement\" dimension the two are kept apart clearly: Deflation: general prices fall, whereas Disinflation: prices rise more slowly. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Consumer Price Index",
+        "Wholesale index and GDP deflator"
+      ],
+      "rows": [
+        [
+          "Stage",
+          "CPI: consumer basket",
+          "WPI: wholesale basket"
+        ],
+        [
+          "Coverage",
+          "Household goods and services",
+          "Wholesale goods categories"
+        ],
+        [
+          "GDP coverage",
+          "Not limited to domestic output",
+          "Deflator covers domestically produced final output"
+        ],
+        [
+          "Rate",
+          "Index level is not the inflation rate",
+          "Rate is percentage change in index"
+        ],
+        [
+          "Price movement",
+          "Deflation: general prices fall",
+          "Disinflation: prices rise more slowly"
+        ],
+        [
+          "Volatile items",
+          "Headline includes full basket",
+          "Core measure often excludes food/fuel"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Stage\" or \"Coverage\"?",
+      "Match by meaning, never by a familiar word; \"Consumer Price Index\" and \"Wholesale index and GDP deflator\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_03",
+      "qe": "With reference to CPI vs WPI vs GDP Deflator, which one of the following is true about Deflation?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर के प्रसंग में, अपस्फीति के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Diversified crops, non-farm work, savings and early warnings help rural households withstand weather and price shocks.",
+        "Deflation is a sustained fall in the general price level, not merely a slower rate of inflation.",
+        "Unexpected inflation can erode the real purchasing power of pensions and other incomes that do not adjust quickly.",
+        "Liquidity is the availability of funds for payments and lending; very tight or excess liquidity can affect financial conditions."
+      ],
+      "oh": [
+        "विविध फसल, गैर-कृषि काम, बचत और पूर्व चेतावनी ग्रामीण परिवारों को मौसम तथा कीमत झटके से बचाती है।",
+        "अपस्फीति सामान्य कीमत स्तर में लगातार गिरावट है, केवल मुद्रास्फीति की धीमी दर नहीं।",
+        "अप्रत्याशित मुद्रास्फीति पेंशन और जल्दी न बदलने वाली आय की वास्तविक क्रय शक्ति घटा सकती है।",
+        "तरलता भुगतान और ऋण हेतु उपलब्ध धन है; बहुत कम या अधिक तरलता वित्तीय दशाओं को प्रभावित कर सकती है।"
+      ],
+      "a": 1,
+      "e": "Deflation is a sustained fall in the general price level, not merely a slower rate of inflation. The other three options are the defining statements of Liquidity, Fixed-income impact and Resilient livelihoods, which are separate ideas and must not be interchanged with Deflation.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_04",
+      "qe": "\"Disinflation means inflation is still positive but its rate is slowing down.\" — this description belongs to which of these?",
+      "qh": "\"अवस्फीति में मुद्रास्फीति सकारात्मक रहती है पर उसकी दर धीमी होती है।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Purchasing power",
+        "Repo rate",
+        "Disinflation",
+        "Borrower and lender"
+      ],
+      "oh": [
+        "क्रय शक्ति",
+        "रेपो दर",
+        "अवस्फीति",
+        "ऋणी और ऋणदाता"
+      ],
+      "a": 2,
+      "e": "This line defines Disinflation. Disinflation means inflation is still positive but its rate is slowing down.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_05",
+      "qe": "CPI vs WPI vs GDP Deflator asks you to keep Inflation and GDP deflator apart. Which statement describes only GDP deflator?",
+      "qh": "मुद्रास्फीति तथा GDP डिफ्लेटर में अंतर करते हुए, कौन-सा कथन केवल GDP डिफ्लेटर पर लागू होता है?",
+      "oe": [
+        "The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.",
+        "A Special Economic Zone is a notified area with a distinct policy and customs framework intended to support exports and investment.",
+        "If prices and wages repeatedly adjust upward in response to one another, a wage-price feedback can prolong inflation.",
+        "Multidimensional poverty counts overlapping shortfalls in areas such as schooling, health, housing or sanitation, not income alone."
+      ],
+      "oh": [
+        "GDP डिफ्लेटर नाममात्र और वास्तविक GDP की तुलना करता तथा घरेलू अंतिम उत्पादन की कीमतें दर्शाता है।",
+        "विशेष आर्थिक क्षेत्र निर्यात और निवेश हेतु अलग नीति तथा सीमा-शुल्क ढाँचे वाला अधिसूचित क्षेत्र है।",
+        "कीमत और मजदूरी बार-बार एक-दूसरे के जवाब में बढ़ें तो मजदूरी-कीमत प्रतिक्रिया मुद्रास्फीति लंबी कर सकती है।",
+        "बहुआयामी गरीबी केवल आय नहीं, शिक्षा, स्वास्थ्य, आवास या स्वच्छता जैसे जुड़े अभाव गिनती है।"
+      ],
+      "a": 0,
+      "e": "The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output. This belongs to GDP deflator. The contrast is with Inflation, whose defining fact is: Inflation is a sustained increase in the general price level that reduces the purchasing power of money over time. The remaining options describe Wage-price feedback, Multidimensional poverty, Special Economic Zone.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_06",
+      "qe": "In CPI vs WPI vs GDP Deflator, Consumer Price Index is best described by which one of these statements?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर में उपभोक्ता मूल्य सूचकांक को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "CPI measures price changes in a specified basket of goods and services purchased by consumers.",
+        "A supply shock such as crop failure or a global fuel disruption can raise prices while reducing output.",
+        "Opportunity inequality reflects differences in access to education, health, credit, networks and decent work.",
+        "A demographic dividend is potential faster growth from a rising working-age share when people are healthy, educated and productively employed."
+      ],
+      "oh": [
+        "CPI उपभोक्ताओं द्वारा खरीदी वस्तुओं और सेवाओं की निर्धारित टोकरी की कीमतों में बदलाव मापता है।",
+        "फसल विफलता या वैश्विक ईंधन बाधा जैसा आपूर्ति झटका उत्पादन घटाते हुए कीमतें बढ़ा सकता है।",
+        "अवसर असमानता शिक्षा, स्वास्थ्य, ऋण, संपर्क और सम्मानजनक काम तक अलग पहुँच दर्शाती है।",
+        "जनसांख्यिकीय लाभांश स्वस्थ, शिक्षित और उत्पादक रोजगार मिलने पर कामकाजी आयु हिस्से से संभावित तेज वृद्धि है।"
+      ],
+      "a": 0,
+      "e": "CPI measures price changes in a specified basket of goods and services purchased by consumers. The other three options are the defining statements of Supply shock, Opportunity inequality and Demographic dividend, which are separate ideas and must not be interchanged with Consumer Price Index.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_07",
+      "qe": "The statement \"Headline inflation includes the full set of categories in the chosen index, including food and fuel where present.\" refers to which one of the following?",
+      "qh": "\"समग्र मुद्रास्फीति चुने सूचकांक की सभी श्रेणियाँ शामिल करती है, जहाँ लागू हो भोजन और ईंधन भी।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Supply shock",
+        "Wage-price feedback",
+        "Higher policy rate",
+        "Headline inflation"
+      ],
+      "oh": [
+        "आपूर्ति झटका",
+        "मजदूरी-कीमत प्रतिक्रिया",
+        "ऊँची नीतिगत दर",
+        "समग्र मुद्रास्फीति"
+      ],
+      "a": 3,
+      "e": "This line defines Headline inflation. Headline inflation includes the full set of categories in the chosen index, including food and fuel where present.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_08",
+      "qe": "Consider CPI vs WPI vs GDP Deflator. Which statement about Core inflation is correct?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर पर विचार कीजिए। मूल मुद्रास्फीति के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "Price incentives can influence crop choices, so aligning support with water, nutrition and regional suitability matters.",
+        "Open market operations involve the RBI buying or selling government securities to manage durable liquidity in the system.",
+        "Core inflation commonly excludes volatile food and fuel prices to help assess underlying price pressure; exact definitions can vary.",
+        "A logistics hub consolidates storage, handling and transport services, helping businesses coordinate supply chains."
+      ],
+      "oh": [
+        "मूल्य प्रोत्साहन फसल चुनाव बदलते हैं; समर्थन को जल, पोषण और क्षेत्रीय अनुकूलता से जोड़ना जरूरी है।",
+        "खुले बाजार परिचालन में RBI प्रणाली की टिकाऊ नकदी सँभालने हेतु सरकारी प्रतिभूतियाँ खरीदता या बेचता है।",
+        "मूल मुद्रास्फीति अंतर्निहित दबाव देखने हेतु सामान्यतः अस्थिर भोजन और ईंधन कीमतें हटाती है; परिभाषा बदल सकती है।",
+        "लॉजिस्टिक्स केंद्र भंडारण, लदान और परिवहन जोड़कर व्यवसायों की आपूर्ति श्रृंखला सँभालता है।"
+      ],
+      "a": 2,
+      "e": "Core inflation commonly excludes volatile food and fuel prices to help assess underlying price pressure; exact definitions can vary. The other three options are the defining statements of Open market operations, Logistics hub and Crop diversification and MSP, which are separate ideas and must not be interchanged with Core inflation.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_09",
+      "qe": "While separating Wholesale Price Index from Disinflation in CPI vs WPI vs GDP Deflator, which statement is on the Disinflation side?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर में थोक मूल्य सूचकांक और अवस्फीति को अलग करते समय, कौन-सा कथन अवस्फीति पक्ष में है?",
+      "oe": [
+        "The Commission for Agricultural Costs and Prices recommends MSPs for crops; the Union government takes the final decision.",
+        "Disinflation means inflation is still positive but its rate is slowing down.",
+        "Monetary policy affects the economy with a lag because contracts, bank decisions and household spending adjust gradually.",
+        "Personal income tax is a direct tax because it is levied on taxable income of the person under law."
+      ],
+      "oh": [
+        "कृषि लागत एवं मूल्य आयोग फसलों के MSP की सिफारिश करता है; अंतिम निर्णय केंद्र सरकार लेती है।",
+        "अवस्फीति में मुद्रास्फीति सकारात्मक रहती है पर उसकी दर धीमी होती है।",
+        "मौद्रिक नीति देर से असर करती है क्योंकि अनुबंध, बैंक निर्णय और घरेलू खर्च धीरे बदलते हैं।",
+        "व्यक्तिगत आयकर प्रत्यक्ष कर है क्योंकि कानून के तहत व्यक्ति की करयोग्य आय पर लगता है।"
+      ],
+      "a": 1,
+      "e": "Disinflation means inflation is still positive but its rate is slowing down. This belongs to Disinflation. The contrast is with Wholesale Price Index, whose defining fact is: WPI tracks price changes at the wholesale stage for a defined basket and is not the same as a household cost-of-living index. The remaining options describe Policy lag, CACP role, Income tax.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "ttt_eco_2_inflation_and_price_indices_10",
+      "qe": "Which of the following is the defining feature of Base effect as used in CPI vs WPI vs GDP Deflator?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर के संदर्भ में, निम्नलिखित में से कौन आधार प्रभाव की पहचान है?",
+      "oe": [
+        "A base effect occurs when the comparison period's unusually high or low index changes the measured current inflation rate.",
+        "Integrated nutrient management combines suitable organic and mineral nutrient sources according to soil and crop needs.",
+        "NNI is national income after deducting depreciation from gross national income, with valuation conventions specified.",
+        "If households and firms expect prices to keep rising, they may bring purchases forward or demand higher wages, reinforcing pressure."
+      ],
+      "oh": [
+        "आधार प्रभाव तब होता है जब तुलना अवधि का असामान्य ऊँचा या नीचा सूचकांक वर्तमान मापी मुद्रास्फीति बदल देता है।",
+        "एकीकृत पोषक प्रबंधन मिट्टी और फसल की जरूरत के अनुसार जैविक तथा खनिज पोषक स्रोत जोड़ता है।",
+        "NNI सकल राष्ट्रीय आय में से मूल्यह्रास घटाने पर मिलता है; मूल्यांकन की परिभाषा स्पष्ट करनी चाहिए।",
+        "परिवार और कंपनियाँ कीमतें बढ़ने की अपेक्षा करें तो खरीद पहले कर सकते या अधिक मजदूरी माँग सकते, दबाव बढ़ता है।"
+      ],
+      "a": 0,
+      "e": "A base effect occurs when the comparison period's unusually high or low index changes the measured current inflation rate. The other three options are the defining statements of Inflation expectations, Net National Income and Integrated nutrient management, which are separate ideas and must not be interchanged with Base effect.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    }
+  ]
+}

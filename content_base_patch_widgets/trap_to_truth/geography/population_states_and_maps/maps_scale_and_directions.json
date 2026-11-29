@@ -1,0 +1,293 @@
+{
+  "id": "ttt_geography_population_states_and_maps_maps_scale_and_directions",
+  "widget_type": "trap_to_truth",
+  "subject": "geography",
+  "chapter_no": 7,
+  "chapter_slug": "population_states_and_maps",
+  "chapter_title_en": "Population, States and Reading Maps",
+  "chapter_title_hi": "जनसंख्या, राज्य एवं मानचित्र-पठन",
+  "subtopic_no": 3,
+  "slug": "maps_scale_and_directions",
+  "title_en": "Map Scale vs Direction vs Grid References",
+  "title_hi": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "geography.cartography.maps_and_indian_regions",
+  "trap_questions": [
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_01",
+      "qe": "Consider the following statements about Map Scale vs Direction vs Grid References:\n1. Large-scale map: A large-scale map shows a smaller area with greater detail than a small-scale map.\n2. North arrow: Migration is movement that changes a person's usual place of residence, either within a country or across borders.\nWhich of the statements given above is/are correct?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. बड़े मापक का मानचित्र: बड़े मापक का मानचित्र छोटे क्षेत्र को छोटे मापक के मानचित्र से अधिक विवरण में दिखाता है।\n2. उत्तर दिशा संकेत: प्रवास ऐसा स्थानांतरण है जिससे व्यक्ति का सामान्य निवास बदलता है, देश के भीतर या सीमा पार।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Large-scale map. Statement 2 is wrong: the line quoted there defines Migration, not North arrow. North arrow is defined as: A north arrow or orientation marks help the reader determine map directions and bearings.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_02",
+      "qe": "Consider the following statements about Map Scale vs Direction vs Grid References:\n1. Representative fraction: A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground.\n2. Contour lines: State reorganization can reflect administrative, linguistic and other considerations, but States remain parts of the Union.\nWhich of the statements given above is/are correct?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. भिन्नात्मक मापक: 1:50,000 भिन्नात्मक मापक में मानचित्र की एक इकाई धरातल की उसी इकाई की 50,000 गुना दूरी दर्शाती है।\n2. समोच्च रेखाएँ: राज्य पुनर्गठन प्रशासनिक, भाषायी और अन्य विचारों पर हो सकता है, पर राज्य संघ के भाग रहते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Representative fraction. Statement 2 is wrong: the line quoted there defines State reorganization, not Contour lines. Contour lines is defined as: Contour lines join points of equal elevation; close spacing indicates a steep slope and wide spacing a gentler slope.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    }
+  ],
+  "truth_theory": {
+    "hook": "A map is a reduced, symbolic view of the ground. Scale tells how map distance relates to real distance; direction shows orientation; coordinates locate a point. A legend explains symbols. Reading all four together prevents a map from being just a picture.",
+    "why_students_fail": "Students treat \"Scale and distance\" and \"Direction and coordinates\" as one idea because both come up together in this topic. The paper usually tests the \"What it answers\" line: Scale: how far on ground?, while Direction: which way?. Until that line is fixed, Map scale and Representative fraction look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Map scale — what it actually means",
+        "body": "Map scale is the ratio between a distance on a map and the corresponding ground distance. A large-scale map shows a smaller area with greater detail than a small-scale map. On the \"What it answers\" dimension the two are kept apart clearly: Scale: how far on ground?, whereas Direction: which way?. In the paper this decides which option survives elimination, so fix the location or the process before you compare names."
+      },
+      {
+        "heading": "Small-scale map vs Representative fraction: where the line is drawn",
+        "body": "A small-scale map shows a larger area with less detail than a large-scale map. A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground. On the \"Coverage\" dimension the two are kept apart clearly: Large scale: small area, more detail, whereas Small scale: large area, less detail. Map-based options usually turn on exactly this cause and position, so anchor it to a place before choosing."
+      },
+      {
+        "heading": "Why Map legend keeps appearing in the paper",
+        "body": "A legend or key explains the colours and symbols used on a map. A north arrow or orientation marks help the reader determine map directions and bearings. On the \"Symbol meaning\" dimension the two are kept apart clearly: Legend explains mapped symbols, whereas North arrow gives orientation. Similar landforms and currents get swapped here, so identify the reference point first."
+      },
+      {
+        "heading": "Latitude-longitude grid: the detail most students skip",
+        "body": "Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines. Contour lines join points of equal elevation; close spacing indicates a steep slope and wide spacing a gentler slope. On the \"Position\" dimension the two are kept apart clearly: Latitude/longitude coordinate, whereas Grid reference locates point. In the paper this decides which option survives elimination, so fix the location or the process before you compare names."
+      },
+      {
+        "heading": "Connecting Topographic map and Remote sensing and GIS in one answer",
+        "body": "A topographic map represents relief and selected natural or human-made features, often using contour lines and symbols. Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data. On the \"Relief\" dimension the two are kept apart clearly: Contour line joins equal elevation, whereas Close lines mean steep slope. Map-based options usually turn on exactly this cause and position, so anchor it to a place before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Scale and distance",
+        "Direction and coordinates"
+      ],
+      "rows": [
+        [
+          "What it answers",
+          "Scale: how far on ground?",
+          "Direction: which way?"
+        ],
+        [
+          "Coverage",
+          "Large scale: small area, more detail",
+          "Small scale: large area, less detail"
+        ],
+        [
+          "Symbol meaning",
+          "Legend explains mapped symbols",
+          "North arrow gives orientation"
+        ],
+        [
+          "Position",
+          "Latitude/longitude coordinate",
+          "Grid reference locates point"
+        ],
+        [
+          "Relief",
+          "Contour line joins equal elevation",
+          "Close lines mean steep slope"
+        ],
+        [
+          "Digital tools",
+          "Remote sensing gathers data",
+          "GIS stores, analyzes and maps it"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"What it answers\" or \"Coverage\"?",
+      "Match by meaning, never by a familiar word; \"Scale and distance\" and \"Direction and coordinates\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_03",
+      "qe": "With reference to Map Scale vs Direction vs Grid References, which one of the following is true about Topographic map?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ के प्रसंग में, स्थलाकृतिक मानचित्र के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Some Union Territories have legislatures under special constitutional provisions, but their powers and arrangements are not identical to States.",
+        "A topographic map represents relief and selected natural or human-made features, often using contour lines and symbols.",
+        "Contour ploughing follows land-elevation lines and slows runoff on slopes, helping reduce soil erosion.",
+        "Push factors encourage people to leave a place, while pull factors attract them elsewhere, such as jobs or safety."
+      ],
+      "oh": [
+        "कुछ केंद्रशासित प्रदेशों में विशेष संवैधानिक प्रावधान से विधानसभा है, पर उनकी शक्तियाँ राज्यों जैसी समान नहीं।",
+        "स्थलाकृतिक मानचित्र समोच्च रेखाओं और संकेतों से ऊँचाई तथा चुनी प्राकृतिक/मानवीय विशेषताएँ दिखाता है।",
+        "समोच्च जुताई ढाल की समान ऊँचाई रेखाओं के साथ होती है और बहाव धीमा कर मृदा अपरदन घटाती है।",
+        "धकेलने वाले कारण लोगों को स्थान छोड़ने प्रेरित करते; खींचने वाले कारण नौकरी या सुरक्षा से दूसरे स्थान आकर्षित करते हैं।"
+      ],
+      "a": 1,
+      "e": "A topographic map represents relief and selected natural or human-made features, often using contour lines and symbols. The other three options are the defining statements of Push and pull factors, UT with legislature and Contour farming, which are separate ideas and must not be interchanged with Topographic map.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_04",
+      "qe": "\"Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data.\" — this description belongs to which of these?",
+      "qh": "\"दूरसंवेदी उपग्रह आदि से दूरी पर जानकारी जुटाता है; GIS भौगोलिक संदर्भित डेटा रखकर विश्लेषित और मानचित्रित करता है।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Sex ratio in India",
+        "Remote sensing and GIS",
+        "State government",
+        "Natural increase"
+      ],
+      "oh": [
+        "भारत में लिंगानुपात",
+        "दूरसंवेदी और GIS",
+        "राज्य सरकार",
+        "प्राकृतिक वृद्धि"
+      ],
+      "a": 1,
+      "e": "This line defines Remote sensing and GIS. Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_05",
+      "qe": "Map Scale vs Direction vs Grid References asks you to keep Map scale and Representative fraction apart. Which statement describes only Representative fraction?",
+      "qh": "मानचित्र मापक तथा भिन्नात्मक मापक में अंतर करते हुए, कौन-सा कथन केवल भिन्नात्मक मापक पर लागू होता है?",
+      "oe": [
+        "Storm surge is an abnormal rise of seawater pushed toward the coast by strong cyclone winds and low pressure.",
+        "Orographic rainfall occurs when moist air is forced up a mountain slope, cools and condenses into precipitation.",
+        "Census literacy is measured using the ability to read and write with understanding under the stated age and census definition.",
+        "A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground."
+      ],
+      "oh": [
+        "तूफानी ज्वार चक्रवात की तेज हवाओं और कम दबाव से समुद्र के पानी का तट की ओर असामान्य उठना है।",
+        "नम हवा पर्वतीय ढाल पर ऊपर उठकर ठंडी और संघनित हो वर्षा करे तो पर्वतीय वर्षा होती है।",
+        "जनगणना साक्षरता तय आयु और परिभाषा के अनुसार समझकर पढ़ने-लिखने की क्षमता से मापी जाती है।",
+        "1:50,000 भिन्नात्मक मापक में मानचित्र की एक इकाई धरातल की उसी इकाई की 50,000 गुना दूरी दर्शाती है।"
+      ],
+      "a": 3,
+      "e": "A representative fraction of 1:50,000 means one map unit represents 50,000 of the same units on the ground. This belongs to Representative fraction. The contrast is with Map scale, whose defining fact is: Map scale is the ratio between a distance on a map and the corresponding ground distance. The remaining options describe Literacy rate, Orographic rain, Storm surge.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_06",
+      "qe": "In Map Scale vs Direction vs Grid References, Large-scale map is best described by which one of these statements?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ में बड़े मापक का मानचित्र को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Weather describes short-term atmospheric conditions; climate describes long-term patterns and averages, commonly assessed over decades.",
+        "A large-scale map shows a smaller area with greater detail than a small-scale map.",
+        "A State has an elected legislature and government exercising powers assigned to States by the Constitution.",
+        "Barren Island in the Andaman Sea is India's only confirmed active volcano."
+      ],
+      "oh": [
+        "मौसम अल्पकालीन वायुमंडलीय दशा है; जलवायु दीर्घकालीन प्रतिरूप और औसत है, सामान्यतः दशकों में आँकी जाती है।",
+        "बड़े मापक का मानचित्र छोटे क्षेत्र को छोटे मापक के मानचित्र से अधिक विवरण में दिखाता है।",
+        "राज्य की निर्वाचित विधायिका और सरकार संविधान द्वारा दिए राज्य विषयों पर अधिकार चलाती है।",
+        "अंडमान सागर का बैरन द्वीप भारत का एकमात्र पुष्ट सक्रिय ज्वालामुखी है।"
+      ],
+      "a": 1,
+      "e": "A large-scale map shows a smaller area with greater detail than a small-scale map. The other three options are the defining statements of State government, Weather vs climate and Barren Island, which are separate ideas and must not be interchanged with Large-scale map.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_07",
+      "qe": "The statement \"A north arrow or orientation marks help the reader determine map directions and bearings.\" refers to which one of the following?",
+      "qh": "\"उत्तर तीर या अभिविन्यास संकेत पाठक को मानचित्र की दिशाएँ और दिगंश समझने में मदद करते हैं।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Article 3",
+        "Literacy rate",
+        "North arrow",
+        "Population density"
+      ],
+      "oh": [
+        "अनुच्छेद 3",
+        "साक्षरता दर",
+        "उत्तर दिशा संकेत",
+        "जनसंख्या घनत्व"
+      ],
+      "a": 2,
+      "e": "This line defines North arrow. A north arrow or orientation marks help the reader determine map directions and bearings.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_08",
+      "qe": "Consider Map Scale vs Direction vs Grid References. Which statement about Latitude-longitude grid is correct?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ पर विचार कीजिए। अक्षांश-देशांतर जाल के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "Storm surge is an abnormal rise of seawater pushed toward the coast by strong cyclone winds and low pressure.",
+        "A census systematically counts and collects information about a population at a specified reference time.",
+        "Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines.",
+        "Green Revolution technology combined high-yielding seeds, irrigation, fertilizer and crop protection, raising output especially in wheat and rice."
+      ],
+      "oh": [
+        "तूफानी ज्वार चक्रवात की तेज हवाओं और कम दबाव से समुद्र के पानी का तट की ओर असामान्य उठना है।",
+        "जनगणना निर्धारित संदर्भ समय पर आबादी की व्यवस्थित गणना और जानकारी संग्रह है।",
+        "अक्षांश और देशांतर वैश्विक निर्देशांक जाल बनाते हैं जो संदर्भ रेखाओं से कोणीय दूरी द्वारा स्थान बताते हैं।",
+        "हरित क्रांति ने उच्च उपज बीज, सिंचाई, उर्वरक और फसल सुरक्षा जोड़कर खासकर गेहूँ-चावल उत्पादन बढ़ाया।"
+      ],
+      "a": 2,
+      "e": "Latitude and longitude form a global coordinate grid that identifies positions by angular distance from reference lines. The other three options are the defining statements of Census, Storm surge and Green Revolution, which are separate ideas and must not be interchanged with Latitude-longitude grid.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_09",
+      "qe": "While separating Small-scale map from Remote sensing and GIS in Map Scale vs Direction vs Grid References, which statement is on the Remote sensing and GIS side?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ में छोटे मापक का मानचित्र और दूरसंवेदी और GIS को अलग करते समय, कौन-सा कथन दूरसंवेदी और GIS पक्ष में है?",
+      "oe": [
+        "Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data.",
+        "Settlements cluster near water, fertile land, transport and work, while steep terrain, hazards and scarcity can limit density.",
+        "Maize is an important crop in Bihar and can be grown in different seasons depending on district and irrigation conditions.",
+        "Tropical deciduous forests shed leaves in the dry season to reduce water loss and are widespread across monsoon India."
+      ],
+      "oh": [
+        "दूरसंवेदी उपग्रह आदि से दूरी पर जानकारी जुटाता है; GIS भौगोलिक संदर्भित डेटा रखकर विश्लेषित और मानचित्रित करता है।",
+        "जल, उपजाऊ भूमि, परिवहन और काम के पास बस्तियाँ सघन होती हैं; तीखी भूमि, खतरे और कमी घनत्व सीमित कर सकते हैं।",
+        "मक्का बिहार की महत्वपूर्ण फसल है और जिले तथा सिंचाई के अनुसार अलग ऋतुओं में उगाया जा सकता है।",
+        "उष्णकटिबंधीय पर्णपाती वन जल हानि घटाने हेतु शुष्क ऋतु में पत्ते गिराते हैं और मानसूनी भारत में व्यापक हैं।"
+      ],
+      "a": 0,
+      "e": "Remote sensing collects information from a distance, often by satellite; GIS stores, analyzes and maps geographically referenced data. This belongs to Remote sensing and GIS. The contrast is with Small-scale map, whose defining fact is: A small-scale map shows a larger area with less detail than a large-scale map. The remaining options describe Settlement pattern, Maize in Bihar, Tropical deciduous forest.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_7_maps_scale_and_directions_10",
+      "qe": "Which of the following is the defining feature of Contour lines as used in Map Scale vs Direction vs Grid References?",
+      "qh": "मानचित्र मापक बनाम दिशा बनाम ग्रिड संदर्भ के संदर्भ में, निम्नलिखित में से कौन समोच्च रेखाएँ की पहचान है?",
+      "oe": [
+        "The Damodar Valley, including Jharia, Bokaro and Raniganj fields, is a major coal-producing belt in eastern India.",
+        "A census systematically counts and collects information about a population at a specified reference time.",
+        "Soil erosion removes fertile topsoil through water or wind and can be accelerated by deforestation, overgrazing and poor tillage.",
+        "Contour lines join points of equal elevation; close spacing indicates a steep slope and wide spacing a gentler slope."
+      ],
+      "oh": [
+        "झरिया, बोकारो और रानीगंज सहित दामोदर घाटी पूर्वी भारत की प्रमुख कोयला उत्पादक पट्टी है।",
+        "जनगणना निर्धारित संदर्भ समय पर आबादी की व्यवस्थित गणना और जानकारी संग्रह है।",
+        "जल या हवा उपजाऊ ऊपरी मिट्टी हटाए तो मृदा अपरदन होता है; वनों की कटाई, अति चराई और गलत जुताई इसे बढ़ाते हैं।",
+        "समोच्च रेखाएँ समान ऊँचाई वाले बिंदु जोड़ती हैं; पास-पास रेखाएँ तीखी और दूर रेखाएँ हल्की ढाल बताती हैं।"
+      ],
+      "a": 3,
+      "e": "Contour lines join points of equal elevation; close spacing indicates a steep slope and wide spacing a gentler slope. The other three options are the defining statements of Census, Damodar coal belt and Soil erosion, which are separate ideas and must not be interchanged with Contour lines.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    }
+  ]
+}

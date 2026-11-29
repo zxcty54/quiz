@@ -1,0 +1,264 @@
+{
+  "id": "cb_economy_national_income_and_sectors_national_income_aggregates",
+  "widget_type": "confusion_buster",
+  "subject": "economy",
+  "chapter_no": 1,
+  "chapter_slug": "national_income_and_sectors",
+  "chapter_title_en": "Indian Economy: National Income and Sectors",
+  "chapter_title_hi": "भारतीय अर्थव्यवस्था: राष्ट्रीय आय एवं क्षेत्र",
+  "subtopic_no": 1,
+  "slug": "national_income_aggregates",
+  "title_en": "GDP vs GVA vs GNP vs National Income",
+  "title_hi": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय",
+  "pair_a_en": "GDP and GVA",
+  "pair_a_hi": "GDP एवं GVA",
+  "pair_b_en": "GNP and national income",
+  "pair_b_hi": "GNP एवं राष्ट्रीय आय",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.indian_economy.sectors_and_national_income",
+  "quick_anchor": "GDP measures final output produced within India's economic territory; GVA measures value added by producers and GDP at market prices equals total GVA plus product taxes minus product subsidies. GNP/GNI adjusts domestic product for net primary income from abroad. Per-capita income divides an aggregate by population and is an average, not a typical person's actual income.",
+  "comparison_rows": [
+    {
+      "criteria": "Boundary",
+      "a": "GDP: production within territory",
+      "b": "GNI: income accruing to residents, including net from abroad"
+    },
+    {
+      "criteria": "Value added",
+      "a": "GVA: output minus intermediate inputs",
+      "b": "GDP = GVA + product taxes − subsidies"
+    },
+    {
+      "criteria": "Gross/net",
+      "a": "Gross includes depreciation",
+      "b": "Net deducts consumption of fixed capital"
+    },
+    {
+      "criteria": "Price basis",
+      "a": "Nominal uses current prices",
+      "b": "Real adjusts for price change"
+    },
+    {
+      "criteria": "Average",
+      "a": "Per capita divides by population",
+      "b": "Not the income of every person"
+    },
+    {
+      "criteria": "Counting rule",
+      "a": "Final goods counted",
+      "b": "Intermediate inputs not counted twice"
+    }
+  ],
+  "exception_alerts": [
+    "On \"Value added\" the two are not interchangeable: GVA: output minus intermediate inputs — whereas GDP = GVA + product taxes − subsidies.",
+    "A familiar label is not proof. Check \"Gross/net\" and \"Price basis\" separately before choosing between \"GDP and GVA\" and \"GNP and national income\".",
+    "Gross Domestic Product is the most-quoted term in this topic, and its definition is what fixes the scope — read it whole: GDP is the market value of final goods and services produced within a country's economic territory during a period."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_01",
+      "qe": "In the context of GDP vs GVA vs GNP vs National Income, which statement correctly defines Gross Domestic Product?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय के संदर्भ में, सकल घरेलू उत्पाद की सही परिभाषा कौन-सा कथन है?",
+      "oe": [
+        "A sector's share of output can differ from its share of employment because productivity and wages differ across activities.",
+        "Informal work often lacks stable written contracts or full social-security coverage, making workers more vulnerable to shocks.",
+        "GDP is the market value of final goods and services produced within a country's economic territory during a period.",
+        "Exports are generally zero-rated under GST, allowing eligible input credits while taxing the export supply at zero subject to law."
+      ],
+      "oh": [
+        "किसी क्षेत्र का उत्पादन हिस्सा उसके रोजगार हिस्से से अलग हो सकता है क्योंकि उत्पादकता और मजदूरी अलग होती है।",
+        "अनौपचारिक काम में स्थिर लिखित अनुबंध या पूरी सामाजिक सुरक्षा अक्सर नहीं होती, जिससे श्रमिक जोखिम में रहते हैं।",
+        "GDP किसी अवधि में देश के आर्थिक क्षेत्र के भीतर बने अंतिम माल और सेवाओं का बाजार मूल्य है।",
+        "GST में निर्यात सामान्यतः शून्य-दर हैं; कानून अनुसार पात्र इनपुट क्रेडिट रखते हुए निर्यात आपूर्ति पर शून्य दर लगती है।"
+      ],
+      "a": 2,
+      "e": "GDP is the market value of final goods and services produced within a country's economic territory during a period. The other three options are the defining statements of Informal employment, Output versus jobs and Zero-rated exports, which are separate ideas and must not be interchanged with Gross Domestic Product.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_02",
+      "qe": "Between Final goods and Gross Value Added in GDP vs GVA vs GNP vs National Income, which statement is true only of Gross Value Added?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय में अंतिम वस्तुएँ तथा सकल मूल्य वर्धन में से, कौन-सा कथन केवल सकल मूल्य वर्धन के लिए सही है?",
+      "oe": [
+        "Inequality describes how income, wealth or opportunity is distributed across people or groups.",
+        "Economic growth is an increase in real output or income over time, commonly measured by real GDP growth.",
+        "Call money is very short-term inter-institutional borrowing, commonly overnight, among eligible financial participants.",
+        "GVA measures output value minus intermediate consumption and shows value added by producers."
+      ],
+      "oh": [
+        "असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।",
+        "आर्थिक वृद्धि समय के साथ वास्तविक उत्पादन या आय का बढ़ना है, सामान्यतः वास्तविक GDP वृद्धि से मापी जाती है।",
+        "कॉल मनी पात्र वित्तीय संस्थाओं के बीच बहुत अल्पकालीन, सामान्यतः एक रात का, उधार है।",
+        "GVA उत्पादन मूल्य में से मध्यवर्ती उपभोग घटाकर उत्पादकों द्वारा जोड़ा गया मूल्य दिखाता है।"
+      ],
+      "a": 3,
+      "e": "GVA measures output value minus intermediate consumption and shows value added by producers. This belongs to Gross Value Added. The contrast is with Final goods, whose defining fact is: GDP counts final output to avoid counting the same intermediate input again in the value of the final product. The remaining options describe Economic growth, Inequality, Call money.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_03",
+      "qe": "The statement \"GDP at market prices equals total GVA at basic prices plus product taxes minus product subsidies.\" refers to which one of the following?",
+      "qh": "\"बाजार मूल्य पर GDP, आधार मूल्य के कुल GVA में उत्पाद कर जोड़कर और उत्पाद सब्सिडी घटाकर मिलता है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "GDP and GVA relation",
+        "Tertiary sector",
+        "Output versus jobs",
+        "Secondary sector"
+      ],
+      "oh": [
+        "GDP और GVA का संबंध",
+        "तृतीयक क्षेत्र",
+        "उत्पादन बनाम रोजगार",
+        "द्वितीयक क्षेत्र"
+      ],
+      "a": 0,
+      "e": "This line defines GDP and GVA relation. GDP at market prices equals total GVA at basic prices plus product taxes minus product subsidies.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_04",
+      "qe": "With reference to GDP vs GVA vs GNP vs National Income, which one of the following is true about Gross National Income?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय के प्रसंग में, सकल राष्ट्रीय आय के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "If households and firms expect prices to keep rising, they may bring purchases forward or demand higher wages, reinforcing pressure.",
+        "Economic development includes sustained improvements in living standards, capabilities, institutions and access to opportunity.",
+        "NITI Aayog was established in 2015 and replaced the Planning Commission as a government policy think tank.",
+        "GNI or GNP adds net primary income from abroad to domestic product, focusing on income accruing to residents."
+      ],
+      "oh": [
+        "परिवार और कंपनियाँ कीमतें बढ़ने की अपेक्षा करें तो खरीद पहले कर सकते या अधिक मजदूरी माँग सकते, दबाव बढ़ता है।",
+        "आर्थिक विकास जीवन स्तर, क्षमताओं, संस्थाओं और अवसर तक पहुँच में टिकाऊ सुधार शामिल करता है।",
+        "नीति आयोग 2015 में बना और सरकारी नीति-विचार संस्था के रूप में योजना आयोग का स्थान लिया।",
+        "GNI या GNP घरेलू उत्पाद में विदेश से शुद्ध प्राथमिक आय जोड़ता है और निवासियों को मिलने वाली आय पर ध्यान देता है।"
+      ],
+      "a": 3,
+      "e": "GNI or GNP adds net primary income from abroad to domestic product, focusing on income accruing to residents. The other three options are the defining statements of Economic development, Inflation expectations and NITI Aayog start, which are separate ideas and must not be interchanged with Gross National Income.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_05",
+      "qe": "Consider the following statements about GDP vs GVA vs GNP vs National Income:\n1. Net Domestic Product: NDP is GDP minus consumption of fixed capital, commonly called depreciation.\n2. Net National Income: NNI is national income after deducting depreciation from gross national income, with valuation conventions specified.\nWhich of the statements given above is/are correct?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. शुद्ध घरेलू उत्पाद: NDP, GDP में से स्थिर पूँजी की खपत यानी मूल्यह्रास घटाने पर मिलता है।\n2. शुद्ध राष्ट्रीय आय: NNI सकल राष्ट्रीय आय में से मूल्यह्रास घटाने पर मिलता है; मूल्यांकन की परिभाषा स्पष्ट करनी चाहिए।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 0,
+      "e": "Statement 1 is the standard definition of Net Domestic Product, and statement 2 is that of Net National Income. Both are correct, so the answer is 'Both 1 and 2'. NDP is GDP minus consumption of fixed capital, commonly called depreciation. NNI is national income after deducting depreciation from gross national income, with valuation conventions specified.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_06",
+      "qe": "While separating Nominal GDP from Gross National Income in GDP vs GVA vs GNP vs National Income, which statement is on the Gross National Income side?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय में नाममात्र GDP और सकल राष्ट्रीय आय को अलग करते समय, कौन-सा कथन सकल राष्ट्रीय आय पक्ष में है?",
+      "oe": [
+        "Sectors depend on one another: farming supplies industry, industry makes tools and services move both goods to users.",
+        "GNI or GNP adds net primary income from abroad to domestic product, focusing on income accruing to residents.",
+        "Food subsidy helps bridge the cost of procuring or supplying food and the subsidized price charged to eligible beneficiaries.",
+        "The Planning Commission, established in 1950, prepared Five-Year Plans but was an executive body rather than a constitutional commission."
+      ],
+      "oh": [
+        "क्षेत्र एक-दूसरे पर निर्भर हैं: खेती उद्योग को सामग्री, उद्योग औजार और सेवाएँ माल को ग्राहक तक पहुँचाती हैं।",
+        "GNI या GNP घरेलू उत्पाद में विदेश से शुद्ध प्राथमिक आय जोड़ता है और निवासियों को मिलने वाली आय पर ध्यान देता है।",
+        "खाद्य सब्सिडी खरीद/आपूर्ति लागत और पात्र लाभार्थियों से लिए रियायती मूल्य का अंतर सहारा देती है।",
+        "1950 में बना योजना आयोग पंचवर्षीय योजनाएँ बनाता था, पर संवैधानिक आयोग नहीं बल्कि कार्यकारी निकाय था।"
+      ],
+      "a": 1,
+      "e": "GNI or GNP adds net primary income from abroad to domestic product, focusing on income accruing to residents. This belongs to Gross National Income. The contrast is with Nominal GDP, whose defining fact is: Nominal GDP values current output at current-period prices, so it can rise because quantities or prices rose. The remaining options describe Interdependence of sectors, Planning Commission, Food subsidy.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_07",
+      "qe": "In GDP vs GVA vs GNP vs National Income, Per capita income is best described by which one of these statements?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय में प्रति व्यक्ति आय को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Reliable electricity supports manufacturing, irrigation, cold storage, digital services and household welfare.",
+        "Per capita income is an average aggregate income or output divided by population and does not show how income is distributed.",
+        "A sector's share of output can differ from its share of employment because productivity and wages differ across activities.",
+        "Real growth removes the effect of price increases so it better reflects a change in the volume of goods and services."
+      ],
+      "oh": [
+        "भरोसेमंद बिजली विनिर्माण, सिंचाई, शीत भंडारण, डिजिटल सेवा और घरेलू कल्याण सहारा देती है।",
+        "प्रति व्यक्ति आय कुल आय या उत्पादन को आबादी से भाग देकर औसत बताती है, आय-वितरण नहीं।",
+        "किसी क्षेत्र का उत्पादन हिस्सा उसके रोजगार हिस्से से अलग हो सकता है क्योंकि उत्पादकता और मजदूरी अलग होती है।",
+        "वास्तविक वृद्धि कीमत बढ़ने का असर हटाकर वस्तु और सेवा की मात्रा में बदलाव बेहतर दिखाती है।"
+      ],
+      "a": 1,
+      "e": "Per capita income is an average aggregate income or output divided by population and does not show how income is distributed. The other three options are the defining statements of Output versus jobs, Real growth and Power reliability, which are separate ideas and must not be interchanged with Per capita income.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_08",
+      "qe": "Which concept is defined by this line: \"GDP is the market value of final goods and services produced within a country's economic territory during a period.\"?",
+      "qh": "इस पंक्ति द्वारा किस अवधारणा की परिभाषा दी गई है: \"GDP किसी अवधि में देश के आर्थिक क्षेत्र के भीतर बने अंतिम माल और सेवाओं का बाजार मूल्य है।\"?",
+      "oe": [
+        "Gross Domestic Product",
+        "Primary sector",
+        "Secondary sector",
+        "Poverty"
+      ],
+      "oh": [
+        "सकल घरेलू उत्पाद",
+        "प्राथमिक क्षेत्र",
+        "द्वितीयक क्षेत्र",
+        "गरीबी"
+      ],
+      "a": 0,
+      "e": "This line defines Gross Domestic Product. GDP is the market value of final goods and services produced within a country's economic territory during a period.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_09",
+      "qe": "Consider GDP vs GVA vs GNP vs National Income. Which statement about Gross Value Added is correct?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय पर विचार कीजिए। सकल मूल्य वर्धन के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "GVA measures output value minus intermediate consumption and shows value added by producers.",
+        "Economic development includes sustained improvements in living standards, capabilities, institutions and access to opportunity.",
+        "Economic incidence is who ultimately bears the real cost of a tax after market prices and behaviour adjust.",
+        "Inequality describes how income, wealth or opportunity is distributed across people or groups."
+      ],
+      "oh": [
+        "GVA उत्पादन मूल्य में से मध्यवर्ती उपभोग घटाकर उत्पादकों द्वारा जोड़ा गया मूल्य दिखाता है।",
+        "आर्थिक विकास जीवन स्तर, क्षमताओं, संस्थाओं और अवसर तक पहुँच में टिकाऊ सुधार शामिल करता है।",
+        "आर्थिक कर-भार वह है जो कीमत और व्यवहार बदलने के बाद अंततः कर की वास्तविक लागत उठाता है।",
+        "असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।"
+      ],
+      "a": 0,
+      "e": "GVA measures output value minus intermediate consumption and shows value added by producers. The other three options are the defining statements of Economic development, Inequality and Economic incidence, which are separate ideas and must not be interchanged with Gross Value Added.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "cb_eco_1_national_income_aggregates_10",
+      "qe": "GDP vs GVA vs GNP vs National Income asks you to keep Gross National Income and Final goods apart. Which statement describes only Final goods?",
+      "qh": "सकल राष्ट्रीय आय तथा अंतिम वस्तुएँ में अंतर करते हुए, कौन-सा कथन केवल अंतिम वस्तुएँ पर लागू होता है?",
+      "oe": [
+        "An industrial corridor coordinates transport and infrastructure across a route to connect production centres, cities and markets.",
+        "GDP counts final output to avoid counting the same intermediate input again in the value of the final product.",
+        "Inequality describes how income, wealth or opportunity is distributed across people or groups.",
+        "The Planning Commission, established in 1950, prepared Five-Year Plans but was an executive body rather than a constitutional commission."
+      ],
+      "oh": [
+        "औद्योगिक गलियारा मार्ग पर परिवहन और अवसंरचना जोड़कर उत्पादन केंद्र, शहर और बाजार मिलाता है।",
+        "GDP अंतिम उत्पादन गिनता है ताकि अंतिम उत्पाद में शामिल मध्यवर्ती इनपुट दोबारा न गिने जाएँ।",
+        "असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।",
+        "1950 में बना योजना आयोग पंचवर्षीय योजनाएँ बनाता था, पर संवैधानिक आयोग नहीं बल्कि कार्यकारी निकाय था।"
+      ],
+      "a": 1,
+      "e": "GDP counts final output to avoid counting the same intermediate input again in the value of the final product. This belongs to Final goods. The contrast is with Gross National Income, whose defining fact is: GNI or GNP adds net primary income from abroad to domestic product, focusing on income accruing to residents. The remaining options describe Inequality, Planning Commission, Industrial corridor.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    }
+  ]
+}

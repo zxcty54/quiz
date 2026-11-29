@@ -1,0 +1,293 @@
+{
+  "id": "ttt_economy_national_income_and_sectors_national_income_aggregates",
+  "widget_type": "trap_to_truth",
+  "subject": "economy",
+  "chapter_no": 1,
+  "chapter_slug": "national_income_and_sectors",
+  "chapter_title_en": "Indian Economy: National Income and Sectors",
+  "chapter_title_hi": "भारतीय अर्थव्यवस्था: राष्ट्रीय आय एवं क्षेत्र",
+  "subtopic_no": 1,
+  "slug": "national_income_aggregates",
+  "title_en": "GDP vs GVA vs GNP vs National Income",
+  "title_hi": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.indian_economy.sectors_and_national_income",
+  "trap_questions": [
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_01",
+      "qe": "Consider the following statements about GDP vs GVA vs GNP vs National Income:\n1. Final goods: GDP counts final output to avoid counting the same intermediate input again in the value of the final product.\n2. Net Domestic Product: India's central Five-Year Plan system ended after the Twelfth Plan period, 2012–2017; NITI Aayog does not allocate plan funds in the old manner.\nWhich of the statements given above is/are correct?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंतिम वस्तुएँ: GDP अंतिम उत्पादन गिनता है ताकि अंतिम उत्पाद में शामिल मध्यवर्ती इनपुट दोबारा न गिने जाएँ।\n2. शुद्ध घरेलू उत्पाद: भारत की केंद्रीय पंचवर्षीय योजना व्यवस्था बारहवीं योजना 2012–2017 के बाद समाप्त हुई; नीति आयोग पुराने ढंग से योजना धन नहीं बाँटता।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Final goods. Statement 2 is wrong: the line quoted there defines Five-Year Plans, not Net Domestic Product. Net Domestic Product is defined as: NDP is GDP minus consumption of fixed capital, commonly called depreciation.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_02",
+      "qe": "Consider the following statements about GDP vs GVA vs GNP vs National Income:\n1. GDP and GVA relation: GDP at market prices equals total GVA at basic prices plus product taxes minus product subsidies.\n2. Per capita income: Inequality describes how income, wealth or opportunity is distributed across people or groups.\nWhich of the statements given above is/are correct?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. GDP और GVA का संबंध: बाजार मूल्य पर GDP, आधार मूल्य के कुल GVA में उत्पाद कर जोड़कर और उत्पाद सब्सिडी घटाकर मिलता है।\n2. प्रति व्यक्ति आय: असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines GDP and GVA relation. Statement 2 is wrong: the line quoted there defines Inequality, not Per capita income. Per capita income is defined as: Per capita income is an average aggregate income or output divided by population and does not show how income is distributed.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    }
+  ],
+  "truth_theory": {
+    "hook": "National income accounts measure production and income across an economy. They use related totals, but each asks a different question: where production occurs, who owns the production factors, or what income remains after depreciation. Understanding the boundary prevents mixing domestic output with residents' income.",
+    "why_students_fail": "Students treat \"GDP and GVA\" and \"GNP and national income\" as one idea because both come up together in this topic. The paper usually tests the \"Boundary\" line: GDP: production within territory, while GNI: income accruing to residents, including net from abroad. Until that line is fixed, Gross Domestic Product and GDP and GVA relation look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Gross Domestic Product — what it actually means",
+        "body": "GDP is the market value of final goods and services produced within a country's economic territory during a period. GDP counts final output to avoid counting the same intermediate input again in the value of the final product. On the \"Boundary\" dimension the two are kept apart clearly: GDP: production within territory, whereas GNI: income accruing to residents, including net from abroad. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Gross Value Added vs GDP and GVA relation: where the line is drawn",
+        "body": "GVA measures output value minus intermediate consumption and shows value added by producers. GDP at market prices equals total GVA at basic prices plus product taxes minus product subsidies. On the \"Value added\" dimension the two are kept apart clearly: GVA: output minus intermediate inputs, whereas GDP = GVA + product taxes − subsidies. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      },
+      {
+        "heading": "Why Gross National Income keeps appearing in the paper",
+        "body": "GNI or GNP adds net primary income from abroad to domestic product, focusing on income accruing to residents. NDP is GDP minus consumption of fixed capital, commonly called depreciation. On the \"Gross/net\" dimension the two are kept apart clearly: Gross includes depreciation, whereas Net deducts consumption of fixed capital. Numbers and agency names change with this distinction, so never answer from the familiar word alone."
+      },
+      {
+        "heading": "Net National Income: the detail most students skip",
+        "body": "NNI is national income after deducting depreciation from gross national income, with valuation conventions specified. Nominal GDP values current output at current-period prices, so it can rise because quantities or prices rose. On the \"Price basis\" dimension the two are kept apart clearly: Nominal uses current prices, whereas Real adjusts for price change. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Connecting Real GDP and Per capita income in one answer",
+        "body": "Real GDP values output using constant or chain-linked prices to separate production-volume change from price change. Per capita income is an average aggregate income or output divided by population and does not show how income is distributed. On the \"Average\" dimension the two are kept apart clearly: Per capita divides by population, whereas Not the income of every person. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "GDP and GVA",
+        "GNP and national income"
+      ],
+      "rows": [
+        [
+          "Boundary",
+          "GDP: production within territory",
+          "GNI: income accruing to residents, including net from abroad"
+        ],
+        [
+          "Value added",
+          "GVA: output minus intermediate inputs",
+          "GDP = GVA + product taxes − subsidies"
+        ],
+        [
+          "Gross/net",
+          "Gross includes depreciation",
+          "Net deducts consumption of fixed capital"
+        ],
+        [
+          "Price basis",
+          "Nominal uses current prices",
+          "Real adjusts for price change"
+        ],
+        [
+          "Average",
+          "Per capita divides by population",
+          "Not the income of every person"
+        ],
+        [
+          "Counting rule",
+          "Final goods counted",
+          "Intermediate inputs not counted twice"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Boundary\" or \"Value added\"?",
+      "Match by meaning, never by a familiar word; \"GDP and GVA\" and \"GNP and national income\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_03",
+      "qe": "With reference to GDP vs GVA vs GNP vs National Income, which one of the following is true about Real GDP?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय के प्रसंग में, वास्तविक GDP के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Real GDP values output using constant or chain-linked prices to separate production-volume change from price change.",
+        "Call money is very short-term inter-institutional borrowing, commonly overnight, among eligible financial participants.",
+        "India's central Five-Year Plan system ended after the Twelfth Plan period, 2012–2017; NITI Aayog does not allocate plan funds in the old manner.",
+        "The primary sector obtains or produces natural resources through activities such as farming, fishing, forestry and mining."
+      ],
+      "oh": [
+        "वास्तविक GDP स्थिर या श्रृंखलाबद्ध कीमतों से उत्पादन मात्रा का बदलाव कीमत बदलाव से अलग करता है।",
+        "कॉल मनी पात्र वित्तीय संस्थाओं के बीच बहुत अल्पकालीन, सामान्यतः एक रात का, उधार है।",
+        "भारत की केंद्रीय पंचवर्षीय योजना व्यवस्था बारहवीं योजना 2012–2017 के बाद समाप्त हुई; नीति आयोग पुराने ढंग से योजना धन नहीं बाँटता।",
+        "प्राथमिक क्षेत्र खेती, मछली पकड़ने, वानिकी और खनन से प्राकृतिक संसाधन प्राप्त या उत्पादित करता है।"
+      ],
+      "a": 0,
+      "e": "Real GDP values output using constant or chain-linked prices to separate production-volume change from price change. The other three options are the defining statements of Five-Year Plans, Primary sector and Call money, which are separate ideas and must not be interchanged with Real GDP.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_04",
+      "qe": "\"Per capita income is an average aggregate income or output divided by population and does not show how income is distributed.\" — this description belongs to which of these?",
+      "qh": "\"प्रति व्यक्ति आय कुल आय या उत्पादन को आबादी से भाग देकर औसत बताती है, आय-वितरण नहीं।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Per capita income",
+        "Organised sector",
+        "NITI Aayog",
+        "Informal employment"
+      ],
+      "oh": [
+        "प्रति व्यक्ति आय",
+        "संगठित क्षेत्र",
+        "नीति आयोग",
+        "अनौपचारिक रोजगार"
+      ],
+      "a": 0,
+      "e": "This line defines Per capita income. Per capita income is an average aggregate income or output divided by population and does not show how income is distributed.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_05",
+      "qe": "GDP vs GVA vs GNP vs National Income asks you to keep Gross Domestic Product and Per capita income apart. Which statement describes only Per capita income?",
+      "qh": "सकल घरेलू उत्पाद तथा प्रति व्यक्ति आय में अंतर करते हुए, कौन-सा कथन केवल प्रति व्यक्ति आय पर लागू होता है?",
+      "oe": [
+        "MSP is an announced support price for specified crops intended to signal a price floor and reduce severe market-price risk.",
+        "Inequality describes how income, wealth or opportunity is distributed across people or groups.",
+        "An announced MSP does not guarantee that government will buy every crop or all output from every farmer.",
+        "Per capita income is an average aggregate income or output divided by population and does not show how income is distributed."
+      ],
+      "oh": [
+        "MSP निर्दिष्ट फसलों का घोषित समर्थन मूल्य है जो कीमत का आधार संकेत देकर बाजार जोखिम घटाना चाहता है।",
+        "असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।",
+        "घोषित MSP यह गारंटी नहीं कि सरकार हर फसल या हर किसान की पूरी उपज खरीदेगी।",
+        "प्रति व्यक्ति आय कुल आय या उत्पादन को आबादी से भाग देकर औसत बताती है, आय-वितरण नहीं।"
+      ],
+      "a": 3,
+      "e": "Per capita income is an average aggregate income or output divided by population and does not show how income is distributed. This belongs to Per capita income. The contrast is with Gross Domestic Product, whose defining fact is: GDP is the market value of final goods and services produced within a country's economic territory during a period. The remaining options describe Inequality, Minimum Support Price, MSP is not universal purchase.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_06",
+      "qe": "In GDP vs GVA vs GNP vs National Income, Final goods is best described by which one of these statements?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय में अंतिम वस्तुएँ को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "GDP counts final output to avoid counting the same intermediate input again in the value of the final product.",
+        "A cash transfer gives money to a household, allowing choice but relying on access to functioning markets and payment systems.",
+        "Inequality describes how income, wealth or opportunity is distributed across people or groups.",
+        "The labour force includes people working or actively seeking and available for work under the statistical definition used."
+      ],
+      "oh": [
+        "GDP अंतिम उत्पादन गिनता है ताकि अंतिम उत्पाद में शामिल मध्यवर्ती इनपुट दोबारा न गिने जाएँ।",
+        "नकद हस्तांतरण परिवार को पैसा देता है और चुनाव की स्वतंत्रता देता है, पर बाजार तथा भुगतान व्यवस्था चाहिए।",
+        "असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।",
+        "श्रम बल में काम कर रहे या प्रयुक्त सांख्यिकीय परिभाषा अनुसार सक्रिय रूप से काम खोजकर उपलब्ध लोग आते हैं।"
+      ],
+      "a": 0,
+      "e": "GDP counts final output to avoid counting the same intermediate input again in the value of the final product. The other three options are the defining statements of Inequality, Cash transfer and Labour force, which are separate ideas and must not be interchanged with Final goods.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_07",
+      "qe": "The statement \"NDP is GDP minus consumption of fixed capital, commonly called depreciation.\" refers to which one of the following?",
+      "qh": "\"NDP, GDP में से स्थिर पूँजी की खपत यानी मूल्यह्रास घटाने पर मिलता है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Planning Commission",
+        "Sustainable development",
+        "Net Domestic Product",
+        "Formal employment"
+      ],
+      "oh": [
+        "योजना आयोग",
+        "सतत विकास",
+        "शुद्ध घरेलू उत्पाद",
+        "औपचारिक रोजगार"
+      ],
+      "a": 2,
+      "e": "This line defines Net Domestic Product. NDP is GDP minus consumption of fixed capital, commonly called depreciation.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_08",
+      "qe": "Consider GDP vs GVA vs GNP vs National Income. Which statement about Net National Income is correct?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय पर विचार कीजिए। शुद्ध राष्ट्रीय आय के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "NNI is national income after deducting depreciation from gross national income, with valuation conventions specified.",
+        "Policy changes take time to affect bank rates, credit demand, spending and inflation because contracts and decisions adjust gradually.",
+        "An interest subsidy reduces the borrower's interest cost under programme rules but does not normally cancel the principal borrowed.",
+        "Inequality describes how income, wealth or opportunity is distributed across people or groups."
+      ],
+      "oh": [
+        "NNI सकल राष्ट्रीय आय में से मूल्यह्रास घटाने पर मिलता है; मूल्यांकन की परिभाषा स्पष्ट करनी चाहिए।",
+        "नीति बदलाव बैंक दर, ऋण माँग, खर्च और महँगाई को देर से प्रभावित करते हैं क्योंकि निर्णय धीरे बदलते हैं।",
+        "ब्याज सब्सिडी नियम अनुसार ऋणी की ब्याज लागत घटाती है, पर सामान्यतः मूलधन माफ नहीं करती।",
+        "असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।"
+      ],
+      "a": 0,
+      "e": "NNI is national income after deducting depreciation from gross national income, with valuation conventions specified. The other three options are the defining statements of Inequality, Monetary transmission lag and Interest subsidy, which are separate ideas and must not be interchanged with Net National Income.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_09",
+      "qe": "While separating Gross Value Added from Per capita income in GDP vs GVA vs GNP vs National Income, which statement is on the Per capita income side?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय में सकल मूल्य वर्धन और प्रति व्यक्ति आय को अलग करते समय, कौन-सा कथन प्रति व्यक्ति आय पक्ष में है?",
+      "oe": [
+        "Formal employment is generally covered by recorded rules, contracts or social-security provisions, though actual protections vary.",
+        "Jharkhand became a separate State on 15 November 2000, following the Bihar Reorganisation Act.",
+        "Per capita income is an average aggregate income or output divided by population and does not show how income is distributed.",
+        "Credit provides funds now in exchange for repayment later, usually with interest and other agreed terms."
+      ],
+      "oh": [
+        "औपचारिक रोजगार सामान्यतः दर्ज नियम, अनुबंध या सामाजिक सुरक्षा से जुड़ा है, पर वास्तविक संरक्षण अलग हो सकता है।",
+        "बिहार पुनर्गठन अधिनियम के बाद 15 नवंबर 2000 को झारखंड अलग राज्य बना।",
+        "प्रति व्यक्ति आय कुल आय या उत्पादन को आबादी से भाग देकर औसत बताती है, आय-वितरण नहीं।",
+        "ऋण अभी धन देता है जिसके बदले बाद में मूलधन, सामान्यतः ब्याज सहित, लौटाना होता है।"
+      ],
+      "a": 2,
+      "e": "Per capita income is an average aggregate income or output divided by population and does not show how income is distributed. This belongs to Per capita income. The contrast is with Gross Value Added, whose defining fact is: GVA measures output value minus intermediate consumption and shows value added by producers. The remaining options describe Formal employment, Credit, Jharkhand formation date.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    },
+    {
+      "p_id": "ttt_eco_1_national_income_aggregates_10",
+      "qe": "Which of the following is the defining feature of Nominal GDP as used in GDP vs GVA vs GNP vs National Income?",
+      "qh": "GDP बनाम GVA बनाम GNP बनाम राष्ट्रीय आय के संदर्भ में, निम्नलिखित में से कौन नाममात्र GDP की पहचान है?",
+      "oe": [
+        "CPI measures price changes in a specified basket of goods and services purchased by consumers.",
+        "Nominal GDP values current output at current-period prices, so it can rise because quantities or prices rose.",
+        "The organised sector is registered and subject to applicable government rules on employment and reporting.",
+        "Headline inflation includes the full set of categories in the chosen index, including food and fuel where present."
+      ],
+      "oh": [
+        "CPI उपभोक्ताओं द्वारा खरीदी वस्तुओं और सेवाओं की निर्धारित टोकरी की कीमतों में बदलाव मापता है।",
+        "नाममात्र GDP वर्तमान उत्पादन को वर्तमान कीमतों पर आँकता है; मात्रा या कीमत बढ़ने से यह बढ़ सकता है।",
+        "संगठित क्षेत्र पंजीकृत होता है और रोजगार तथा रिपोर्टिंग के लागू सरकारी नियमों के अधीन रहता है।",
+        "समग्र मुद्रास्फीति चुने सूचकांक की सभी श्रेणियाँ शामिल करती है, जहाँ लागू हो भोजन और ईंधन भी।"
+      ],
+      "a": 1,
+      "e": "Nominal GDP values current output at current-period prices, so it can rise because quantities or prices rose. The other three options are the defining statements of Organised sector, Consumer Price Index and Headline inflation, which are separate ideas and must not be interchanged with Nominal GDP.",
+      "topic_tag": "economy.indian_economy.sectors_and_national_income"
+    }
+  ]
+}

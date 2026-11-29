@@ -1,0 +1,293 @@
+{
+  "id": "ttt_geography_earth_structure_and_landforms_plate_tectonics_and_landforms",
+  "widget_type": "trap_to_truth",
+  "subject": "geography",
+  "chapter_no": 1,
+  "chapter_slug": "earth_structure_and_landforms",
+  "chapter_title_en": "Physical Geography: Earth, Rocks & Landforms",
+  "chapter_title_hi": "भौतिक भूगोल: पृथ्वी, चट्टानें एवं स्थलरूप",
+  "subtopic_no": 2,
+  "slug": "plate_tectonics_and_landforms",
+  "title_en": "Plate Boundaries, Earthquakes and Mountains",
+  "title_hi": "प्लेट सीमाएँ, भूकंप एवं पर्वत",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+  "trap_questions": [
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_01",
+      "qe": "Consider the following statements about Plate Boundaries, Earthquakes and Mountains:\n1. Divergent boundary: At a divergent boundary, plates move apart; magma may rise and cool to create new crust, especially at mid-ocean ridges.\n2. Himalaya formation: Igneous rock forms when molten magma underground or lava at the surface cools and solidifies.\nWhich of the statements given above is/are correct?",
+      "qh": "प्लेट सीमाएँ, भूकंप एवं पर्वत के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. अपसारी सीमा: अपसारी सीमा पर प्लेटें अलग होती हैं; मैग्मा उठकर ठंडा हो नई भूपर्पटी बना सकता है, विशेषकर मध्य-महासागरीय कटक पर।\n2. हिमालय का निर्माण: भूमिगत मैग्मा या सतह के लावा के ठंडा होकर जमने से आग्नेय चट्टान बनती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Divergent boundary. Statement 2 is wrong: the line quoted there defines Igneous rock, not Himalaya formation. Himalaya formation is defined as: The Himalaya formed as the Indian Plate collided with the Eurasian Plate, compressing and uplifting crust; the region remains tectonically active.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_02",
+      "qe": "Consider the following statements about Plate Boundaries, Earthquakes and Mountains:\n1. Subduction: Subduction occurs when a denser lithospheric plate sinks beneath another plate into the mantle, often producing trenches, earthquakes and volcanoes.\n2. Fold mountains: Earth rotates 360° in roughly 24 hours, so a 15° longitude difference corresponds to about one hour of local solar time.\nWhich of the statements given above is/are correct?",
+      "qh": "प्लेट सीमाएँ, भूकंप एवं पर्वत के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. अधोगमन: अधोगमन तब होता है जब अधिक घनी स्थलमंडलीय प्लेट दूसरी के नीचे मैंटल में धँसती है; इससे गर्त, भूकंप और ज्वालामुखी बन सकते हैं।\n2. वलित पर्वत: पृथ्वी लगभग 24 घंटे में 360° घूमती है, इसलिए 15° देशांतर का अंतर स्थानीय सौर समय में लगभग एक घंटे का होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Subduction. Statement 2 is wrong: the line quoted there defines Longitude and time, not Fold mountains. Fold mountains is defined as: Fold mountains form when layers of rock are compressed and bent, commonly at convergent plate margins.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Earth's lithosphere is divided into plates that move slowly. Where they meet, their motion can build mountains, open ocean basins, trigger earthquakes or feed volcanoes. The direction of movement is the clue: plates move apart, collide, or slide past one another.",
+    "why_students_fail": "Students treat \"Convergent boundary\" and \"Divergent and transform boundaries\" as one idea because both come up together in this topic. The paper usually tests the \"Motion\" line: Move apart, while Move together; or slide sideways at transform. Until that line is fixed, Tectonic plate and Subduction look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Tectonic plate — what it actually means",
+        "body": "A tectonic plate is a large rigid piece of lithosphere that moves slowly over the weaker asthenosphere. At a divergent boundary, plates move apart; magma may rise and cool to create new crust, especially at mid-ocean ridges. On the \"Motion\" dimension the two are kept apart clearly: Move apart, whereas Move together; or slide sideways at transform. In the paper this decides which option survives elimination, so fix the location or the process before you compare names."
+      },
+      {
+        "heading": "Convergent boundary vs Subduction: where the line is drawn",
+        "body": "At a convergent boundary, plates move toward each other; collision may build mountains or cause one plate to subduct beneath another. Subduction occurs when a denser lithospheric plate sinks beneath another plate into the mantle, often producing trenches, earthquakes and volcanoes. On the \"New crust\" dimension the two are kept apart clearly: Often at divergent ridges, whereas Usually not at collision; subduction recycles crust. Map-based options usually turn on exactly this cause and position, so anchor it to a place before choosing."
+      },
+      {
+        "heading": "Why Transform boundary keeps appearing in the paper",
+        "body": "At a transform boundary, plates slide horizontally past one another; friction and sudden slip can generate earthquakes. The Himalaya formed as the Indian Plate collided with the Eurasian Plate, compressing and uplifting crust; the region remains tectonically active. On the \"Landform clue\" dimension the two are kept apart clearly: Rift valleys and mid-ocean ridges, whereas Fold mountains, trenches or volcanic arcs. Similar landforms and currents get swapped here, so identify the reference point first."
+      },
+      {
+        "heading": "Mid-ocean ridge: the detail most students skip",
+        "body": "A mid-ocean ridge is an underwater mountain chain commonly formed where oceanic plates diverge and new seafloor is created. Fold mountains form when layers of rock are compressed and bent, commonly at convergent plate margins. On the \"Earthquake link\" dimension the two are kept apart clearly: Can occur as plates separate, whereas Common at collisions and transform slip. In the paper this decides which option survives elimination, so fix the location or the process before you compare names."
+      },
+      {
+        "heading": "Connecting Fault and Earthquake focus and epicentre in one answer",
+        "body": "A fault is a fracture in Earth's crust along which blocks of rock have moved relative to each other. The focus is where an earthquake starts inside Earth; the epicentre is the surface point directly above the focus. On the \"Himalaya\" dimension the two are kept apart clearly: Not a divergent ridge, whereas Collision of Indian and Eurasian plates. Map-based options usually turn on exactly this cause and position, so anchor it to a place before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Convergent boundary",
+        "Divergent and transform boundaries"
+      ],
+      "rows": [
+        [
+          "Motion",
+          "Move apart",
+          "Move together; or slide sideways at transform"
+        ],
+        [
+          "New crust",
+          "Often at divergent ridges",
+          "Usually not at collision; subduction recycles crust"
+        ],
+        [
+          "Landform clue",
+          "Rift valleys and mid-ocean ridges",
+          "Fold mountains, trenches or volcanic arcs"
+        ],
+        [
+          "Earthquake link",
+          "Can occur as plates separate",
+          "Common at collisions and transform slip"
+        ],
+        [
+          "Himalaya",
+          "Not a divergent ridge",
+          "Collision of Indian and Eurasian plates"
+        ],
+        [
+          "Key definition",
+          "Fault: fracture with movement",
+          "Focus inside Earth; epicentre above it"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Motion\" or \"New crust\"?",
+      "Match by meaning, never by a familiar word; \"Convergent boundary\" and \"Divergent and transform boundaries\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_03",
+      "qe": "With reference to Plate Boundaries, Earthquakes and Mountains, which one of the following is true about Fault?",
+      "qh": "प्लेट सीमाएँ, भूकंप एवं पर्वत के प्रसंग में, भ्रंश के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "India has 28 States and 8 Union Territories as of 2026; these are different constitutional categories.",
+        "Indian Standard Time is UTC+5 hours 30 minutes, based on the 82°30′ E Standard Meridian.",
+        "A fault is a fracture in Earth's crust along which blocks of rock have moved relative to each other.",
+        "India's Standard Meridian is 82°30′ east longitude, passing near Mirzapur in Uttar Pradesh."
+      ],
+      "oh": [
+        "2026 तक भारत में 28 राज्य और 8 केंद्रशासित प्रदेश हैं; ये अलग संवैधानिक श्रेणियाँ हैं।",
+        "भारतीय मानक समय 82°30′ पूर्व मानक मध्यान्ह रेखा पर आधारित UTC से 5 घंटे 30 मिनट आगे है।",
+        "भ्रंश पृथ्वी की भूपर्पटी की दरार है जिसके सहारे चट्टानी खंड एक-दूसरे के सापेक्ष खिसके हैं।",
+        "भारत की मानक मध्यान्ह रेखा 82°30′ पूर्व देशांतर है, जो उत्तर प्रदेश के मिर्जापुर के पास से गुजरती है।"
+      ],
+      "a": 2,
+      "e": "A fault is a fracture in Earth's crust along which blocks of rock have moved relative to each other. The other three options are the defining statements of Indian Standard Time offset, India's Standard Meridian and India's States and UTs, which are separate ideas and must not be interchanged with Fault.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_04",
+      "qe": "\"The focus is where an earthquake starts inside Earth; the epicentre is the surface point directly above the focus.\" — this description belongs to which of these?",
+      "qh": "\"भूकंप का केंद्र पृथ्वी के भीतर वह स्थान है जहाँ से भूकंप शुरू होता है; अधिकेंद्र उसके ठीक ऊपर सतह का बिंदु है।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Crust",
+        "Earthquake focus and epicentre",
+        "Sedimentary rock",
+        "Longitude and time"
+      ],
+      "oh": [
+        "भूपर्पटी",
+        "भूकंप केंद्र एवं अधिकेंद्र",
+        "अवसादी चट्टान",
+        "देशांतर और समय"
+      ],
+      "a": 1,
+      "e": "This line defines Earthquake focus and epicentre. The focus is where an earthquake starts inside Earth; the epicentre is the surface point directly above the focus.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_05",
+      "qe": "Plate Boundaries, Earthquakes and Mountains asks you to keep Tectonic plate and Mid-ocean ridge apart. Which statement describes only Mid-ocean ridge?",
+      "qh": "विवर्तनिक प्लेट तथा मध्य-महासागरीय कटक में अंतर करते हुए, कौन-सा कथन केवल मध्य-महासागरीय कटक पर लागू होता है?",
+      "oe": [
+        "A mineral is naturally occurring, inorganic and generally has a definite chemical composition and an ordered crystal structure.",
+        "The Ganga and Brahmaputra system helps form the world's largest delta, shared by India and Bangladesh, including the Sundarbans.",
+        "A mid-ocean ridge is an underwater mountain chain commonly formed where oceanic plates diverge and new seafloor is created.",
+        "The Bhagirathi rises from the Gangotri Glacier region at Gaumukh and is a headstream of the Ganga."
+      ],
+      "oh": [
+        "खनिज प्राकृतिक, अकार्बनिक पदार्थ है और सामान्यतः उसका निश्चित रासायनिक संघटन तथा व्यवस्थित क्रिस्टल संरचना होती है।",
+        "गंगा-ब्रह्मपुत्र प्रणाली भारत और बांग्लादेश में फैला विश्व का सबसे बड़ा डेल्टा बनाती है, जिसमें सुंदरबन शामिल है।",
+        "मध्य-महासागरीय कटक पानी के नीचे पर्वत-श्रृंखला है जो प्रायः महासागरीय प्लेटों के अलग होने और नया तल बनने पर बनती है।",
+        "भागीरथी गौमुख के गंगोत्री हिमनद क्षेत्र से निकलती है और गंगा की स्रोतधारा है।"
+      ],
+      "a": 2,
+      "e": "A mid-ocean ridge is an underwater mountain chain commonly formed where oceanic plates diverge and new seafloor is created. This belongs to Mid-ocean ridge. The contrast is with Tectonic plate, whose defining fact is: A tectonic plate is a large rigid piece of lithosphere that moves slowly over the weaker asthenosphere. The remaining options describe Mineral, Bhagirathi source, Ganga–Brahmaputra delta.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_06",
+      "qe": "In Plate Boundaries, Earthquakes and Mountains, Divergent boundary is best described by which one of these statements?",
+      "qh": "प्लेट सीमाएँ, भूकंप एवं पर्वत में अपसारी सीमा को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "India's Standard Meridian is 82°30′ east longitude, passing near Mirzapur in Uttar Pradesh.",
+        "At a divergent boundary, plates move apart; magma may rise and cool to create new crust, especially at mid-ocean ridges.",
+        "Montane vegetation changes with altitude: broadleaf forests at lower elevations may give way to conifers and alpine grasslands higher up.",
+        "Floodplain farming benefits from fertile deposits but settlement and infrastructure in exposed areas increase disaster losses."
+      ],
+      "oh": [
+        "भारत की मानक मध्यान्ह रेखा 82°30′ पूर्व देशांतर है, जो उत्तर प्रदेश के मिर्जापुर के पास से गुजरती है।",
+        "अपसारी सीमा पर प्लेटें अलग होती हैं; मैग्मा उठकर ठंडा हो नई भूपर्पटी बना सकता है, विशेषकर मध्य-महासागरीय कटक पर।",
+        "पर्वतीय वनस्पति ऊँचाई के साथ बदलती है: नीचे चौड़ी पत्ती वाले वन, ऊपर शंकुधारी वन और अल्पाइन घासभूमि हो सकती है।",
+        "बाढ़भूमि की खेती उपजाऊ निक्षेप पाती है, पर जोखिम वाले क्षेत्र में बस्ती और ढाँचा आपदा नुकसान बढ़ाते हैं।"
+      ],
+      "a": 1,
+      "e": "At a divergent boundary, plates move apart; magma may rise and cool to create new crust, especially at mid-ocean ridges. The other three options are the defining statements of India's Standard Meridian, Flood and land use and Montane forest, which are separate ideas and must not be interchanged with Divergent boundary.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_07",
+      "qe": "The statement \"The Himalaya formed as the Indian Plate collided with the Eurasian Plate, compressing and uplifting crust; the region remains tectonically active.\" refers to which one of the following?",
+      "qh": "\"भारतीय प्लेट के यूरेशियन प्लेट से टकराने पर भूपर्पटी दबकर ऊपर उठी और हिमालय बना; क्षेत्र आज भी विवर्तनिक रूप से सक्रिय है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Himalaya formation",
+        "Latitude",
+        "Igneous rock",
+        "Sedimentary rock"
+      ],
+      "oh": [
+        "हिमालय का निर्माण",
+        "अक्षांश",
+        "आग्नेय चट्टान",
+        "अवसादी चट्टान"
+      ],
+      "a": 0,
+      "e": "This line defines Himalaya formation. The Himalaya formed as the Indian Plate collided with the Eurasian Plate, compressing and uplifting crust; the region remains tectonically active.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_08",
+      "qe": "Consider Plate Boundaries, Earthquakes and Mountains. Which statement about Mid-ocean ridge is correct?",
+      "qh": "प्लेट सीमाएँ, भूकंप एवं पर्वत पर विचार कीजिए। मध्य-महासागरीय कटक के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "A mid-ocean ridge is an underwater mountain chain commonly formed where oceanic plates diverge and new seafloor is created.",
+        "The asthenosphere is a weak, slowly deforming zone of the upper mantle beneath the lithosphere, allowing plates to move over it.",
+        "Political boundaries show administrative units; physical maps show relief, rivers and landforms, and the two kinds of boundaries need not follow the same lines.",
+        "The Greater Himalaya or Himadri is the highest and most continuous Himalayan range and contains many very high peaks."
+      ],
+      "oh": [
+        "मध्य-महासागरीय कटक पानी के नीचे पर्वत-श्रृंखला है जो प्रायः महासागरीय प्लेटों के अलग होने और नया तल बनने पर बनती है।",
+        "दुर्बलतामंडल स्थलमंडल के नीचे ऊपरी मैंटल का कमजोर, धीरे विकृत होने वाला क्षेत्र है जिस पर प्लेटें चलती हैं।",
+        "राजनीतिक सीमाएँ प्रशासनिक इकाइयाँ दिखातीं; भौतिक मानचित्र ऊँचाई, नदियाँ और स्थलरूप दिखाते; दोनों सीमाएँ हमेशा समान नहीं।",
+        "महान हिमालय या हिमाद्रि सबसे ऊँची और सर्वाधिक सतत हिमालयी श्रेणी है तथा इसमें अनेक ऊँची चोटियाँ हैं।"
+      ],
+      "a": 0,
+      "e": "A mid-ocean ridge is an underwater mountain chain commonly formed where oceanic plates diverge and new seafloor is created. The other three options are the defining statements of Asthenosphere, Map boundaries and physical features and Himadri, which are separate ideas and must not be interchanged with Mid-ocean ridge.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_09",
+      "qe": "While separating Convergent boundary from Earthquake focus and epicentre in Plate Boundaries, Earthquakes and Mountains, which statement is on the Earthquake focus and epicentre side?",
+      "qh": "प्लेट सीमाएँ, भूकंप एवं पर्वत में अभिसारी सीमा और भूकंप केंद्र एवं अधिकेंद्र को अलग करते समय, कौन-सा कथन भूकंप केंद्र एवं अधिकेंद्र पक्ष में है?",
+      "oe": [
+        "The focus is where an earthquake starts inside Earth; the epicentre is the surface point directly above the focus.",
+        "The International Date Line roughly follows 180° longitude but bends around land and political boundaries; crossing it changes the calendar date.",
+        "The Thar receives low and highly variable rainfall, has high evaporation and supports sparse xerophytic vegetation.",
+        "Earth's revolution is its orbit around the Sun and takes about 365¼ days, forming the basis of a year."
+      ],
+      "oh": [
+        "भूकंप का केंद्र पृथ्वी के भीतर वह स्थान है जहाँ से भूकंप शुरू होता है; अधिकेंद्र उसके ठीक ऊपर सतह का बिंदु है।",
+        "अंतरराष्ट्रीय तिथि रेखा लगभग 180° देशांतर पर है पर भूभाग और राजनीतिक सीमाओं से मुड़ती है; इसे पार करने पर कैलेंडर की तारीख बदलती है।",
+        "थार में कम और बहुत अनिश्चित वर्षा, अधिक वाष्पीकरण तथा विरल मरुद्भिद वनस्पति मिलती है।",
+        "पृथ्वी की परिक्रमण गति सूर्य के चारों ओर कक्षा है; लगभग 365¼ दिन लेकर वर्ष का आधार बनती है।"
+      ],
+      "a": 0,
+      "e": "The focus is where an earthquake starts inside Earth; the epicentre is the surface point directly above the focus. This belongs to Earthquake focus and epicentre. The contrast is with Convergent boundary, whose defining fact is: At a convergent boundary, plates move toward each other; collision may build mountains or cause one plate to subduct beneath another. The remaining options describe International Date Line, Revolution, Arid climate.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    },
+    {
+      "p_id": "ttt_geo_1_plate_tectonics_and_landforms_10",
+      "qe": "Which of the following is the defining feature of Fold mountains as used in Plate Boundaries, Earthquakes and Mountains?",
+      "qh": "प्लेट सीमाएँ, भूकंप एवं पर्वत के संदर्भ में, निम्नलिखित में से कौन वलित पर्वत की पहचान है?",
+      "oe": [
+        "Fold mountains form when layers of rock are compressed and bent, commonly at convergent plate margins.",
+        "North Bihar's low relief, monsoon rainfall and rivers carrying Himalayan water contribute to recurrent flood exposure.",
+        "A lagoon is a shallow coastal water body partly separated from the sea by a sandbar, reef or barrier island; Chilika is a major example.",
+        "Earth rotates 360° in roughly 24 hours, so a 15° longitude difference corresponds to about one hour of local solar time."
+      ],
+      "oh": [
+        "चट्टानों की परतें दबकर मुड़ती हैं तो वलित पर्वत बनते हैं, अक्सर अभिसारी प्लेट सीमाओं पर।",
+        "उत्तर बिहार की नीची भूमि, मानसूनी वर्षा और हिमालयी जल लाने वाली नदियाँ बार-बार बाढ़ जोखिम बढ़ाती हैं।",
+        "लैगून उथला तटीय जलाशय है जो रेत-पट्टी, भित्ति या अवरोधक द्वीप से समुद्र से आंशिक अलग हो; चिलिका प्रमुख उदाहरण है।",
+        "पृथ्वी लगभग 24 घंटे में 360° घूमती है, इसलिए 15° देशांतर का अंतर स्थानीय सौर समय में लगभग एक घंटे का होता है।"
+      ],
+      "a": 0,
+      "e": "Fold mountains form when layers of rock are compressed and bent, commonly at convergent plate margins. The other three options are the defining statements of Longitude and time, Bihar flood exposure and Coastal lagoon, which are separate ideas and must not be interchanged with Fold mountains.",
+      "topic_tag": "geography.physical_geography.earth_structure_and_landforms"
+    }
+  ]
+}

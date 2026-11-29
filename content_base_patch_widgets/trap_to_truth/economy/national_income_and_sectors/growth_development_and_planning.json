@@ -1,0 +1,293 @@
+{
+  "id": "ttt_economy_national_income_and_sectors_growth_development_and_planning",
+  "widget_type": "trap_to_truth",
+  "subject": "economy",
+  "chapter_no": 1,
+  "chapter_slug": "national_income_and_sectors",
+  "chapter_title_en": "Indian Economy: National Income and Sectors",
+  "chapter_title_hi": "भारतीय अर्थव्यवस्था: राष्ट्रीय आय एवं क्षेत्र",
+  "subtopic_no": 3,
+  "slug": "growth_development_and_planning",
+  "title_en": "Economic Growth vs Development; Planning Institutions",
+  "title_hi": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.indian_economy.planning_and_development",
+  "trap_questions": [
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_01",
+      "qe": "Consider the following statements about Economic Growth vs Development; Planning Institutions:\n1. Economic development: Economic development includes sustained improvements in living standards, capabilities, institutions and access to opportunity.\n2. Inequality: GVA measures output value minus intermediate consumption and shows value added by producers.\nWhich of the statements given above is/are correct?",
+      "qh": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. आर्थिक विकास: आर्थिक विकास जीवन स्तर, क्षमताओं, संस्थाओं और अवसर तक पहुँच में टिकाऊ सुधार शामिल करता है।\n2. असमानता: GVA उत्पादन मूल्य में से मध्यवर्ती उपभोग घटाकर उत्पादकों द्वारा जोड़ा गया मूल्य दिखाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Economic development. Statement 2 is wrong: the line quoted there defines Gross Value Added, not Inequality. Inequality is defined as: Inequality describes how income, wealth or opportunity is distributed across people or groups.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_02",
+      "qe": "Consider the following statements about Economic Growth vs Development; Planning Institutions:\n1. Real growth: Real growth removes the effect of price increases so it better reflects a change in the volume of goods and services.\n2. NITI Aayog: The secondary sector processes raw materials into manufactured goods and includes construction.\nWhich of the statements given above is/are correct?",
+      "qh": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. वास्तविक वृद्धि: वास्तविक वृद्धि कीमत बढ़ने का असर हटाकर वस्तु और सेवा की मात्रा में बदलाव बेहतर दिखाती है।\n2. नीति आयोग: द्वितीयक क्षेत्र कच्चे माल को निर्मित वस्तुओं में बदलता है और निर्माण कार्य भी इसमें आता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Real growth. Statement 2 is wrong: the line quoted there defines Secondary sector, not NITI Aayog. NITI Aayog is defined as: NITI Aayog replaced the Planning Commission in 2015 as a policy think tank promoting cooperative and competitive federalism.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    }
+  ],
+  "truth_theory": {
+    "hook": "A rising GDP signals more measured output, but development asks a wider question: are people's health, education, capabilities, security and opportunities improving? A country can grow while some groups remain poor or excluded. Measures should therefore be read together, not as substitutes.",
+    "why_students_fail": "Students treat \"Economic growth\" and \"Human development and inclusion\" as one idea because both come up together in this topic. The paper usually tests the \"What changes?\" line: Growth: real output/income, while Development: wider well-being and capability. Until that line is fixed, Economic growth and Real growth look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Economic growth — what it actually means",
+        "body": "Economic growth is an increase in real output or income over time, commonly measured by real GDP growth. Economic development includes sustained improvements in living standards, capabilities, institutions and access to opportunity. On the \"What changes?\" dimension the two are kept apart clearly: Growth: real output/income, whereas Development: wider well-being and capability. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Human Development Index vs Real growth: where the line is drawn",
+        "body": "HDI summarizes health, education and income dimensions; it is broader than GDP alone but still cannot capture every aspect of well-being. Real growth removes the effect of price increases so it better reflects a change in the volume of goods and services. On the \"Population\" dimension the two are kept apart clearly: Real GDP growth adjusts prices, whereas Per-capita average adjusts population, not inequality. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      },
+      {
+        "heading": "Why Poverty keeps appearing in the paper",
+        "body": "Poverty measurement identifies deprivation using a stated threshold or multidimensional method; results depend on the method and data. Inequality describes how income, wealth or opportunity is distributed across people or groups. On the \"People measure\" dimension the two are kept apart clearly: HDI: health, education, income, whereas Poverty and inequality measure different problems. Numbers and agency names change with this distinction, so never answer from the familiar word alone."
+      },
+      {
+        "heading": "Planning Commission: the detail most students skip",
+        "body": "The Planning Commission, established in 1950, prepared Five-Year Plans but was an executive body rather than a constitutional commission. NITI Aayog replaced the Planning Commission in 2015 as a policy think tank promoting cooperative and competitive federalism. On the \"Distribution\" dimension the two are kept apart clearly: GDP total can rise, whereas Benefits may not reach every group. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Connecting Five-Year Plans and Sustainable development in one answer",
+        "body": "India's central Five-Year Plan system ended after the Twelfth Plan period, 2012–2017; NITI Aayog does not allocate plan funds in the old manner. Sustainable development meets present needs while protecting the ability of future generations to meet their needs. On the \"Planning\" dimension the two are kept apart clearly: Planning Commission: Five-Year Plans, whereas NITI Aayog: policy advice and cooperative federalism. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Economic growth",
+        "Human development and inclusion"
+      ],
+      "rows": [
+        [
+          "What changes?",
+          "Growth: real output/income",
+          "Development: wider well-being and capability"
+        ],
+        [
+          "Population",
+          "Real GDP growth adjusts prices",
+          "Per-capita average adjusts population, not inequality"
+        ],
+        [
+          "People measure",
+          "HDI: health, education, income",
+          "Poverty and inequality measure different problems"
+        ],
+        [
+          "Distribution",
+          "GDP total can rise",
+          "Benefits may not reach every group"
+        ],
+        [
+          "Planning",
+          "Planning Commission: Five-Year Plans",
+          "NITI Aayog: policy advice and cooperative federalism"
+        ],
+        [
+          "Time horizon",
+          "Current output",
+          "Sustainability includes future generations"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"What changes?\" or \"Population\"?",
+      "Match by meaning, never by a familiar word; \"Economic growth\" and \"Human development and inclusion\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_03",
+      "qe": "With reference to Economic Growth vs Development; Planning Institutions, which one of the following is true about Five-Year Plans?",
+      "qh": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ के प्रसंग में, पंचवर्षीय योजनाएँ के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Targeting directs support to defined eligible groups but can create exclusion errors if eligible people are missed.",
+        "GDP is the market value of final goods and services produced within a country's economic territory during a period.",
+        "Sectors depend on one another: farming supplies industry, industry makes tools and services move both goods to users.",
+        "India's central Five-Year Plan system ended after the Twelfth Plan period, 2012–2017; NITI Aayog does not allocate plan funds in the old manner."
+      ],
+      "oh": [
+        "लक्षित सहायता तय पात्र समूह को जाती है, पर पात्र व्यक्ति छूटें तो बहिष्करण त्रुटि होती है।",
+        "GDP किसी अवधि में देश के आर्थिक क्षेत्र के भीतर बने अंतिम माल और सेवाओं का बाजार मूल्य है।",
+        "क्षेत्र एक-दूसरे पर निर्भर हैं: खेती उद्योग को सामग्री, उद्योग औजार और सेवाएँ माल को ग्राहक तक पहुँचाती हैं।",
+        "भारत की केंद्रीय पंचवर्षीय योजना व्यवस्था बारहवीं योजना 2012–2017 के बाद समाप्त हुई; नीति आयोग पुराने ढंग से योजना धन नहीं बाँटता।"
+      ],
+      "a": 3,
+      "e": "India's central Five-Year Plan system ended after the Twelfth Plan period, 2012–2017; NITI Aayog does not allocate plan funds in the old manner. The other three options are the defining statements of Interdependence of sectors, Gross Domestic Product and Targeting, which are separate ideas and must not be interchanged with Five-Year Plans.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_04",
+      "qe": "\"Sustainable development meets present needs while protecting the ability of future generations to meet their needs.\" — this description belongs to which of these?",
+      "qh": "\"सतत विकास वर्तमान जरूरतें पूरी करते हुए भविष्य की पीढ़ियों की क्षमता सुरक्षित रखता है।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Sustainable development",
+        "Interdependence of sectors",
+        "Primary sector",
+        "Real GDP"
+      ],
+      "oh": [
+        "सतत विकास",
+        "क्षेत्रों की परस्पर निर्भरता",
+        "प्राथमिक क्षेत्र",
+        "वास्तविक GDP"
+      ],
+      "a": 0,
+      "e": "This line defines Sustainable development. Sustainable development meets present needs while protecting the ability of future generations to meet their needs.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_05",
+      "qe": "Economic Growth vs Development; Planning Institutions asks you to keep Economic growth and Sustainable development apart. Which statement describes only Sustainable development?",
+      "qh": "आर्थिक वृद्धि तथा सतत विकास में अंतर करते हुए, कौन-सा कथन केवल सतत विकास पर लागू होता है?",
+      "oe": [
+        "Policy changes take time to affect bank rates, credit demand, spending and inflation because contracts and decisions adjust gradually.",
+        "GVA measures output value minus intermediate consumption and shows value added by producers.",
+        "Sustainable development meets present needs while protecting the ability of future generations to meet their needs.",
+        "Drip irrigation delivers water slowly near plant roots and can reduce evaporation and conveyance losses."
+      ],
+      "oh": [
+        "नीति बदलाव बैंक दर, ऋण माँग, खर्च और महँगाई को देर से प्रभावित करते हैं क्योंकि निर्णय धीरे बदलते हैं।",
+        "GVA उत्पादन मूल्य में से मध्यवर्ती उपभोग घटाकर उत्पादकों द्वारा जोड़ा गया मूल्य दिखाता है।",
+        "सतत विकास वर्तमान जरूरतें पूरी करते हुए भविष्य की पीढ़ियों की क्षमता सुरक्षित रखता है।",
+        "टपक सिंचाई जड़ों के पास धीरे पानी देती है और वाष्पीकरण तथा परिवहन हानि घटा सकती है।"
+      ],
+      "a": 2,
+      "e": "Sustainable development meets present needs while protecting the ability of future generations to meet their needs. This belongs to Sustainable development. The contrast is with Economic growth, whose defining fact is: Economic growth is an increase in real output or income over time, commonly measured by real GDP growth. The remaining options describe Gross Value Added, Monetary transmission lag, Drip irrigation.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_06",
+      "qe": "In Economic Growth vs Development; Planning Institutions, Economic development is best described by which one of these statements?",
+      "qh": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ में आर्थिक विकास को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Capital receipts create liabilities or reduce assets; borrowing and certain asset-sale proceeds are examples.",
+        "GDP at market prices equals total GVA at basic prices plus product taxes minus product subsidies.",
+        "Economic development includes sustained improvements in living standards, capabilities, institutions and access to opportunity.",
+        "The unemployment rate is unemployed people as a share of the labour force, not the entire population."
+      ],
+      "oh": [
+        "पूँजीगत प्राप्तियाँ देयता बनातीं या संपत्ति घटातीं; उधारी और कुछ संपत्ति बिक्री उदाहरण हैं।",
+        "बाजार मूल्य पर GDP, आधार मूल्य के कुल GVA में उत्पाद कर जोड़कर और उत्पाद सब्सिडी घटाकर मिलता है।",
+        "आर्थिक विकास जीवन स्तर, क्षमताओं, संस्थाओं और अवसर तक पहुँच में टिकाऊ सुधार शामिल करता है।",
+        "बेरोजगारी दर श्रम बल में बेरोजगारों का हिस्सा है, पूरी आबादी का नहीं।"
+      ],
+      "a": 2,
+      "e": "Economic development includes sustained improvements in living standards, capabilities, institutions and access to opportunity. The other three options are the defining statements of GDP and GVA relation, Capital receipt and Unemployment rate, which are separate ideas and must not be interchanged with Economic development.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_07",
+      "qe": "The statement \"Inequality describes how income, wealth or opportunity is distributed across people or groups.\" refers to which one of the following?",
+      "qh": "\"असमानता बताती है कि आय, संपत्ति या अवसर लोगों और समूहों में कैसे बँटे हैं।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Gross Value Added",
+        "Formal employment",
+        "Primary sector",
+        "Inequality"
+      ],
+      "oh": [
+        "सकल मूल्य वर्धन",
+        "औपचारिक रोजगार",
+        "प्राथमिक क्षेत्र",
+        "असमानता"
+      ],
+      "a": 3,
+      "e": "This line defines Inequality. Inequality describes how income, wealth or opportunity is distributed across people or groups.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_08",
+      "qe": "Consider Economic Growth vs Development; Planning Institutions. Which statement about Planning Commission is correct?",
+      "qh": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ पर विचार कीजिए। योजना आयोग के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "Reliable health, education, sanitation and transport services can improve well-being beyond what income totals alone reveal.",
+        "The tertiary sector provides services such as transport, trade, banking, health, education and communication.",
+        "Credit provides funds now in exchange for repayment later, usually with interest and other agreed terms.",
+        "The Planning Commission, established in 1950, prepared Five-Year Plans but was an executive body rather than a constitutional commission."
+      ],
+      "oh": [
+        "भरोसेमंद स्वास्थ्य, शिक्षा, स्वच्छता और परिवहन सेवाएँ आय आँकड़ों से आगे कल्याण सुधार सकती हैं।",
+        "तृतीयक क्षेत्र परिवहन, व्यापार, बैंकिंग, स्वास्थ्य, शिक्षा और संचार जैसी सेवाएँ देता है।",
+        "ऋण अभी धन देता है जिसके बदले बाद में मूलधन, सामान्यतः ब्याज सहित, लौटाना होता है।",
+        "1950 में बना योजना आयोग पंचवर्षीय योजनाएँ बनाता था, पर संवैधानिक आयोग नहीं बल्कि कार्यकारी निकाय था।"
+      ],
+      "a": 3,
+      "e": "The Planning Commission, established in 1950, prepared Five-Year Plans but was an executive body rather than a constitutional commission. The other three options are the defining statements of Tertiary sector, Credit and Public services and well-being, which are separate ideas and must not be interchanged with Planning Commission.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_09",
+      "qe": "While separating Human Development Index from NITI Aayog in Economic Growth vs Development; Planning Institutions, which statement is on the NITI Aayog side?",
+      "qh": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ में मानव विकास सूचकांक और नीति आयोग को अलग करते समय, कौन-सा कथन नीति आयोग पक्ष में है?",
+      "oe": [
+        "For an existing fixed-coupon bond, market price and yield generally move in opposite directions, all else equal.",
+        "A basic account can enable savings and transfers, but inclusion also requires nearby access, reliability and awareness.",
+        "GDP is the market value of final goods and services produced within a country's economic territory during a period.",
+        "NITI Aayog replaced the Planning Commission in 2015 as a policy think tank promoting cooperative and competitive federalism."
+      ],
+      "oh": [
+        "मौजूदा निश्चित कूपन बॉन्ड का बाजार मूल्य और प्रतिफल सामान्यतः विपरीत दिशा में चलते हैं, अन्य बातें समान हों।",
+        "मूल खाता बचत और हस्तांतरण दे सकता है, पर समावेशन हेतु निकट पहुँच, भरोसा और जानकारी भी चाहिए।",
+        "GDP किसी अवधि में देश के आर्थिक क्षेत्र के भीतर बने अंतिम माल और सेवाओं का बाजार मूल्य है।",
+        "नीति आयोग ने 2015 में योजना आयोग का स्थान लिया; यह सहकारी और प्रतिस्पर्धी संघवाद बढ़ाने वाली नीति संस्था है।"
+      ],
+      "a": 3,
+      "e": "NITI Aayog replaced the Planning Commission in 2015 as a policy think tank promoting cooperative and competitive federalism. This belongs to NITI Aayog. The contrast is with Human Development Index, whose defining fact is: HDI summarizes health, education and income dimensions; it is broader than GDP alone but still cannot capture every aspect of well-being. The remaining options describe Gross Domestic Product, Yield and bond price, Bank account access.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    },
+    {
+      "p_id": "ttt_eco_1_growth_development_and_planning_10",
+      "qe": "Which of the following is the defining feature of NITI Aayog as used in Economic Growth vs Development; Planning Institutions?",
+      "qh": "आर्थिक वृद्धि बनाम विकास; योजना संस्थाएँ के संदर्भ में, निम्नलिखित में से कौन नीति आयोग की पहचान है?",
+      "oe": [
+        "NITI Aayog replaced the Planning Commission in 2015 as a policy think tank promoting cooperative and competitive federalism.",
+        "Article 280 provides for a Finance Commission constituted by the President every five years or earlier.",
+        "Unexpected inflation can erode the real purchasing power of pensions and other incomes that do not adjust quickly.",
+        "GDP is the market value of final goods and services produced within a country's economic territory during a period."
+      ],
+      "oh": [
+        "नीति आयोग ने 2015 में योजना आयोग का स्थान लिया; यह सहकारी और प्रतिस्पर्धी संघवाद बढ़ाने वाली नीति संस्था है।",
+        "अनुच्छेद 280 राष्ट्रपति द्वारा हर पाँच वर्ष या पहले वित्त आयोग गठित करने का प्रावधान करता है।",
+        "अप्रत्याशित मुद्रास्फीति पेंशन और जल्दी न बदलने वाली आय की वास्तविक क्रय शक्ति घटा सकती है।",
+        "GDP किसी अवधि में देश के आर्थिक क्षेत्र के भीतर बने अंतिम माल और सेवाओं का बाजार मूल्य है।"
+      ],
+      "a": 0,
+      "e": "NITI Aayog replaced the Planning Commission in 2015 as a policy think tank promoting cooperative and competitive federalism. The other three options are the defining statements of Gross Domestic Product, Article 280 Finance Commission and Fixed-income impact, which are separate ideas and must not be interchanged with NITI Aayog.",
+      "topic_tag": "economy.indian_economy.planning_and_development"
+    }
+  ]
+}

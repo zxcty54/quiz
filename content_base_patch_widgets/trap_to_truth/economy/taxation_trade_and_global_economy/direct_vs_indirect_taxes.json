@@ -1,0 +1,293 @@
+{
+  "id": "ttt_economy_taxation_trade_and_global_economy_direct_vs_indirect_taxes",
+  "widget_type": "trap_to_truth",
+  "subject": "economy",
+  "chapter_no": 9,
+  "chapter_slug": "taxation_trade_and_global_economy",
+  "chapter_title_en": "Taxation, Trade and the Global Economy",
+  "chapter_title_hi": "कराधान, व्यापार एवं वैश्विक अर्थव्यवस्था",
+  "subtopic_no": 1,
+  "slug": "direct_vs_indirect_taxes",
+  "title_en": "Direct Tax vs Indirect Tax",
+  "title_hi": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.public_finance.taxation",
+  "trap_questions": [
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_01",
+      "qe": "Consider the following statements about Direct Tax vs Indirect Tax:\n1. Indirect tax: An indirect tax applies to transactions or consumption and may be passed through prices to buyers.\n2. Economic incidence: The WTO provides a forum for trade negotiations and administers multilateral trade agreements and dispute procedures among members.\nWhich of the statements given above is/are correct?",
+      "qh": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. अप्रत्यक्ष कर: अप्रत्यक्ष कर लेन-देन या उपभोग पर लगता है और कीमत से खरीदार तक पहुँच सकता है।\n2. आर्थिक कर-भार: WTO व्यापार वार्ता का मंच देता और सदस्यों के बहुपक्षीय व्यापार समझौते तथा विवाद प्रक्रियाएँ संचालित करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Indirect tax. Statement 2 is wrong: the line quoted there defines World Trade Organization, not Economic incidence. Economic incidence is defined as: Economic incidence is who ultimately bears the real cost of a tax after market prices and behaviour adjust.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_02",
+      "qe": "Consider the following statements about Direct Tax vs Indirect Tax:\n1. Goods and Services Tax: GST is an indirect, destination-based tax on supplies of goods and services, subject to statutory rules and exemptions.\n2. Regressive burden: SGST is the State component generally levied on intra-State supplies within a State.\nWhich of the statements given above is/are correct?",
+      "qh": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. वस्तु एवं सेवा कर: GST वस्तु और सेवा की आपूर्ति पर अप्रत्यक्ष, गंतव्य-आधारित कर है; वैधानिक नियम और छूट लागू हैं।\n2. प्रतिगामी भार: SGST राज्य के भीतर की आपूर्ति पर सामान्यतः लगने वाला राज्य GST हिस्सा है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Goods and Services Tax. Statement 2 is wrong: the line quoted there defines SGST, not Regressive burden. Regressive burden is defined as: A tax burden is regressive when lower-income households bear a larger share of income than higher-income households.",
+      "topic_tag": "economy.public_finance.taxation"
+    }
+  ],
+  "truth_theory": {
+    "hook": "Taxes finance public services and redistribute resources, but taxes differ in who is legally responsible and who may ultimately bear the cost. A direct tax is generally imposed directly on income or profit; an indirect tax is collected on transactions or goods and services, with the burden potentially passed to consumers.",
+    "why_students_fail": "Students treat \"Direct tax\" and \"Indirect tax\" as one idea because both come up together in this topic. The paper usually tests the \"Basis\" line: Direct: income/profit/wealth, while Indirect: transaction/consumption. Until that line is fixed, Direct tax and Goods and Services Tax look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Direct tax — what it actually means",
+        "body": "A direct tax is imposed directly on a person's or entity's income, profit or wealth under the law. An indirect tax applies to transactions or consumption and may be passed through prices to buyers. On the \"Basis\" dimension the two are kept apart clearly: Direct: income/profit/wealth, whereas Indirect: transaction/consumption. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Income tax vs Goods and Services Tax: where the line is drawn",
+        "body": "Personal income tax is a direct tax because it is levied on taxable income of the person under law. GST is an indirect, destination-based tax on supplies of goods and services, subject to statutory rules and exemptions. On the \"Example\" dimension the two are kept apart clearly: Income tax, whereas GST. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      },
+      {
+        "heading": "Why Legal incidence keeps appearing in the paper",
+        "body": "Legal incidence identifies the person or business legally required to remit a tax to government. Economic incidence is who ultimately bears the real cost of a tax after market prices and behaviour adjust. On the \"Remittance\" dimension the two are kept apart clearly: Taxpayer pays directly, whereas Seller often collects and remits. Numbers and agency names change with this distinction, so never answer from the familiar word alone."
+      },
+      {
+        "heading": "Progressive tax: the detail most students skip",
+        "body": "A tax is progressive when the average tax rate rises as the tax base or ability to pay rises. A tax burden is regressive when lower-income households bear a larger share of income than higher-income households. On the \"Incidence\" dimension the two are kept apart clearly: Legal payer may be named, whereas Economic burden can shift through price. In the paper this decides which option survives elimination, so fix the definition before you compare any figure or scheme name."
+      },
+      {
+        "heading": "Connecting Tax base and Tax buoyancy in one answer",
+        "body": "The tax base is the income, transaction, property or other value to which a tax rate is applied. Tax buoyancy measures how tax revenue changes with economic growth, including the effects of policy or compliance changes. On the \"Equity\" dimension the two are kept apart clearly: May be progressive by design, whereas Consumption tax can weigh more on low incomes. Exam options usually swap exactly this scope, so read the payer, the beneficiary and the base before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Direct tax",
+        "Indirect tax"
+      ],
+      "rows": [
+        [
+          "Basis",
+          "Direct: income/profit/wealth",
+          "Indirect: transaction/consumption"
+        ],
+        [
+          "Example",
+          "Income tax",
+          "GST"
+        ],
+        [
+          "Remittance",
+          "Taxpayer pays directly",
+          "Seller often collects and remits"
+        ],
+        [
+          "Incidence",
+          "Legal payer may be named",
+          "Economic burden can shift through price"
+        ],
+        [
+          "Equity",
+          "May be progressive by design",
+          "Consumption tax can weigh more on low incomes"
+        ],
+        [
+          "Revenue response",
+          "Tax base matters",
+          "Growth and compliance affect buoyancy"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Basis\" or \"Example\"?",
+      "Match by meaning, never by a familiar word; \"Direct tax\" and \"Indirect tax\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_03",
+      "qe": "With reference to Direct Tax vs Indirect Tax, which one of the following is true about Tax base?",
+      "qh": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर के प्रसंग में, कर आधार के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Exports are goods or services supplied by residents to non-residents and bring foreign demand or receipts.",
+        "A valid historical comparison states the boundary, price base, time period and data method being used.",
+        "The tax base is the income, transaction, property or other value to which a tax rate is applied.",
+        "Imports are goods or services acquired by residents from non-residents and involve payments to the rest of the world."
+      ],
+      "oh": [
+        "निर्यात वे वस्तु या सेवाएँ हैं जो निवासी गैर-निवासियों को देते हैं और विदेशी माँग/प्राप्ति लाते हैं।",
+        "वैध ऐतिहासिक तुलना में प्रयुक्त सीमा, कीमत आधार, अवधि और डेटा पद्धति स्पष्ट होती है।",
+        "कर आधार आय, लेन-देन, संपत्ति या अन्य मूल्य है जिस पर कर दर लागू होती है।",
+        "आयात वे वस्तु या सेवाएँ हैं जो निवासी गैर-निवासियों से लेते और विदेश को भुगतान करते हैं।"
+      ],
+      "a": 2,
+      "e": "The tax base is the income, transaction, property or other value to which a tax rate is applied. The other three options are the defining statements of Imports, Exports and Historical baseline, which are separate ideas and must not be interchanged with Tax base.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_04",
+      "qe": "\"Tax buoyancy measures how tax revenue changes with economic growth, including the effects of policy or compliance changes.\" — this description belongs to which of these?",
+      "qh": "\"कर लोचशीलता मापती है कि आर्थिक वृद्धि के साथ कर राजस्व कैसे बदले, नीति और अनुपालन बदलाव सहित।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Input tax credit",
+        "Tax buoyancy",
+        "Current account",
+        "CGST"
+      ],
+      "oh": [
+        "इनपुट कर क्रेडिट",
+        "कर लोचशीलता",
+        "चालू खाता",
+        "केंद्रीय GST"
+      ],
+      "a": 1,
+      "e": "This line defines Tax buoyancy. Tax buoyancy measures how tax revenue changes with economic growth, including the effects of policy or compliance changes.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_05",
+      "qe": "Direct Tax vs Indirect Tax asks you to keep Direct tax and Goods and Services Tax apart. Which statement describes only Goods and Services Tax?",
+      "qh": "प्रत्यक्ष कर तथा वस्तु एवं सेवा कर में अंतर करते हुए, कौन-सा कथन केवल वस्तु एवं सेवा कर पर लागू होता है?",
+      "oe": [
+        "GST is an indirect, destination-based tax on supplies of goods and services, subject to statutory rules and exemptions.",
+        "GST is designed as a destination-based consumption tax, so revenue is associated with the place of consumption under rules.",
+        "Revenue receipts generally neither create a liability nor reduce government assets; taxes and many fees are examples.",
+        "An in-kind benefit supplies a good or service directly, such as foodgrain, rather than giving only cash."
+      ],
+      "oh": [
+        "GST वस्तु और सेवा की आपूर्ति पर अप्रत्यक्ष, गंतव्य-आधारित कर है; वैधानिक नियम और छूट लागू हैं।",
+        "GST गंतव्य-आधारित उपभोग कर है, इसलिए नियम अनुसार राजस्व उपभोग के स्थान से जुड़ता है।",
+        "राजस्व प्राप्तियाँ सामान्यतः देयता नहीं बनातीं और सरकारी संपत्ति नहीं घटातीं; कर और कई शुल्क उदाहरण हैं।",
+        "वस्तु लाभ केवल नकद के बजाय खाद्यान्न जैसी वस्तु या सेवा सीधे देता है।"
+      ],
+      "a": 0,
+      "e": "GST is an indirect, destination-based tax on supplies of goods and services, subject to statutory rules and exemptions. This belongs to Goods and Services Tax. The contrast is with Direct tax, whose defining fact is: A direct tax is imposed directly on a person's or entity's income, profit or wealth under the law. The remaining options describe Destination-based tax, Revenue receipt, In-kind benefit.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_06",
+      "qe": "In Direct Tax vs Indirect Tax, Indirect tax is best described by which one of these statements?",
+      "qh": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर में अप्रत्यक्ष कर को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "A base effect occurs when the comparison period's unusually high or low index changes the measured current inflation rate.",
+        "The IMF promotes international monetary cooperation and can provide financial assistance to members facing balance-of-payments problems.",
+        "An indirect tax applies to transactions or consumption and may be passed through prices to buyers.",
+        "NITI Aayog is an executive institution created by government resolution, not a constitutional commission or a statutory regulator."
+      ],
+      "oh": [
+        "आधार प्रभाव तब होता है जब तुलना अवधि का असामान्य ऊँचा या नीचा सूचकांक वर्तमान मापी मुद्रास्फीति बदल देता है।",
+        "IMF अंतरराष्ट्रीय मौद्रिक सहयोग बढ़ाता और भुगतान संतुलन समस्या वाले सदस्यों को वित्तीय सहायता दे सकता है।",
+        "अप्रत्यक्ष कर लेन-देन या उपभोग पर लगता है और कीमत से खरीदार तक पहुँच सकता है।",
+        "नीति आयोग सरकारी प्रस्ताव से बना कार्यकारी निकाय है, संवैधानिक आयोग या वैधानिक नियामक नहीं।"
+      ],
+      "a": 2,
+      "e": "An indirect tax applies to transactions or consumption and may be passed through prices to buyers. The other three options are the defining statements of International Monetary Fund, Base effect and NITI legal status, which are separate ideas and must not be interchanged with Indirect tax.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_07",
+      "qe": "The statement \"Economic incidence is who ultimately bears the real cost of a tax after market prices and behaviour adjust.\" refers to which one of the following?",
+      "qh": "\"आर्थिक कर-भार वह है जो कीमत और व्यवहार बदलने के बाद अंततः कर की वास्तविक लागत उठाता है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Imports",
+        "Destination-based tax",
+        "Exports",
+        "Economic incidence"
+      ],
+      "oh": [
+        "आयात",
+        "गंतव्य-आधारित कर",
+        "निर्यात",
+        "आर्थिक कर-भार"
+      ],
+      "a": 3,
+      "e": "This line defines Economic incidence. Economic incidence is who ultimately bears the real cost of a tax after market prices and behaviour adjust.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_08",
+      "qe": "Consider Direct Tax vs Indirect Tax. Which statement about Progressive tax is correct?",
+      "qh": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर पर विचार कीजिए। प्रगतिशील कर के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "A Treasury Bill is a short-term Government of India security issued at a discount and redeemed at face value, with no periodic coupon.",
+        "A tax is progressive when the average tax rate rises as the tax base or ability to pay rises.",
+        "Unexpected inflation can erode the real purchasing power of pensions and other incomes that do not adjust quickly.",
+        "Exports are generally zero-rated under GST, allowing eligible input credits while taxing the export supply at zero subject to law."
+      ],
+      "oh": [
+        "ट्रेजरी बिल भारत सरकार की अल्पकालीन प्रतिभूति है जो छूट पर जारी और अंकित मूल्य पर चुकती होती; आवधिक कूपन नहीं।",
+        "कर प्रगतिशील है जब कर आधार या भुगतान क्षमता बढ़ने पर औसत कर दर बढ़ती है।",
+        "अप्रत्याशित मुद्रास्फीति पेंशन और जल्दी न बदलने वाली आय की वास्तविक क्रय शक्ति घटा सकती है।",
+        "GST में निर्यात सामान्यतः शून्य-दर हैं; कानून अनुसार पात्र इनपुट क्रेडिट रखते हुए निर्यात आपूर्ति पर शून्य दर लगती है।"
+      ],
+      "a": 1,
+      "e": "A tax is progressive when the average tax rate rises as the tax base or ability to pay rises. The other three options are the defining statements of Zero-rated exports, Treasury Bill and Fixed-income impact, which are separate ideas and must not be interchanged with Progressive tax.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_09",
+      "qe": "While separating Income tax from Tax buoyancy in Direct Tax vs Indirect Tax, which statement is on the Tax buoyancy side?",
+      "qh": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर में आयकर और कर लोचशीलता को अलग करते समय, कौन-सा कथन कर लोचशीलता पक्ष में है?",
+      "oe": [
+        "Income inequality describes how income is distributed across people or groups, not the overall size of the economy.",
+        "A current account deficit means current-account payments exceed receipts and must be matched by financial flows or reserve changes.",
+        "Indicative planning guides and coordinates public and private decisions without requiring every producer to follow a single mandatory output plan.",
+        "Tax buoyancy measures how tax revenue changes with economic growth, including the effects of policy or compliance changes."
+      ],
+      "oh": [
+        "आय असमानता लोगों या समूहों में आय का बँटवारा बताती है, अर्थव्यवस्था का कुल आकार नहीं।",
+        "चालू खाता घाटा तब है जब भुगतान प्राप्ति से अधिक हों; इसे वित्तीय प्रवाह या आरक्षित बदलाव से संतुलित करना पड़ता है।",
+        "संकेतात्मक योजना सार्वजनिक-निजी निर्णयों को दिशा और समन्वय देती है, हर उत्पादक पर एक बाध्यकारी उत्पादन योजना नहीं थोपती।",
+        "कर लोचशीलता मापती है कि आर्थिक वृद्धि के साथ कर राजस्व कैसे बदले, नीति और अनुपालन बदलाव सहित।"
+      ],
+      "a": 3,
+      "e": "Tax buoyancy measures how tax revenue changes with economic growth, including the effects of policy or compliance changes. This belongs to Tax buoyancy. The contrast is with Income tax, whose defining fact is: Personal income tax is a direct tax because it is levied on taxable income of the person under law. The remaining options describe Current account deficit, Indicative planning, Income inequality.",
+      "topic_tag": "economy.public_finance.taxation"
+    },
+    {
+      "p_id": "ttt_eco_9_direct_vs_indirect_taxes_10",
+      "qe": "Which of the following is the defining feature of Regressive burden as used in Direct Tax vs Indirect Tax?",
+      "qh": "प्रत्यक्ष कर बनाम अप्रत्यक्ष कर के संदर्भ में, निम्नलिखित में से कौन प्रतिगामी भार की पहचान है?",
+      "oe": [
+        "Consolidation exchanges scattered parcels so a cultivator may operate fewer, larger and more contiguous plots.",
+        "A tax burden is regressive when lower-income households bear a larger share of income than higher-income households.",
+        "SLR requires banks to hold a prescribed share of liabilities in specified liquid assets such as eligible government securities.",
+        "SGST is the State component generally levied on intra-State supplies within a State."
+      ],
+      "oh": [
+        "चकबंदी बिखरे भूखंड बदलकर किसान को कम, बड़े और जुड़े खेतों पर काम करने देती है।",
+        "कर भार प्रतिगामी है जब कम आय वाले परिवार आय का अधिक हिस्सा कर में देते हैं।",
+        "SLR बैंकों से देयताओं का तय हिस्सा पात्र सरकारी प्रतिभूतियों जैसी निर्दिष्ट तरल संपत्ति में रखने कहता है।",
+        "SGST राज्य के भीतर की आपूर्ति पर सामान्यतः लगने वाला राज्य GST हिस्सा है।"
+      ],
+      "a": 1,
+      "e": "A tax burden is regressive when lower-income households bear a larger share of income than higher-income households. The other three options are the defining statements of SGST, SLR channel and Land consolidation, which are separate ideas and must not be interchanged with Regressive burden.",
+      "topic_tag": "economy.public_finance.taxation"
+    }
+  ]
+}

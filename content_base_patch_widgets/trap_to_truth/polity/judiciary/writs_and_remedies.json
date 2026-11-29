@@ -1,0 +1,293 @@
+{
+  "id": "ttt_polity_judiciary_writs_and_remedies",
+  "widget_type": "trap_to_truth",
+  "subject": "polity",
+  "chapter_no": 6,
+  "chapter_slug": "judiciary",
+  "chapter_title_en": "Indian Judiciary: Courts, Rights & Review",
+  "chapter_title_hi": "भारतीय न्यायपालिका: अदालतें, अधिकार एवं समीक्षा",
+  "subtopic_no": 2,
+  "slug": "writs_and_remedies",
+  "title_en": "Five Writs: Which Remedy Fits?",
+  "title_hi": "पाँच रिट: कौन-सा उपाय किस स्थिति में?",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "polity.judiciary.courts_and_judicial_system",
+  "trap_questions": [
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_01",
+      "qe": "Consider the following statements about Five Writs: Which Remedy Fits?:\n1. Mandamus: Mandamus orders a public authority to perform a legal public duty it has failed or refused to perform.\n2. Article 32 remedy: A personal property, employment or political rivalry dispute does not become a PIL merely by using the public-interest label.\nWhich of the statements given above is/are correct?",
+      "qh": "पाँच रिट: कौन-सा उपाय किस स्थिति में? के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. परमादेश: परमादेश सार्वजनिक प्राधिकारी को वह कानूनी सार्वजनिक कर्तव्य करने का आदेश देता है जिसे उसने नहीं किया या मना किया।\n2. अनुच्छेद 32 का उपाय: केवल जनहित नाम लगा देने से निजी संपत्ति, नौकरी या राजनीतिक प्रतिद्वंद्विता का विवाद जनहित याचिका नहीं बनता।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Mandamus. Statement 2 is wrong: the line quoted there defines PIL is not a private dispute shortcut, not Article 32 remedy. Article 32 remedy is defined as: Article 32 guarantees access to the Supreme Court to enforce Fundamental Rights and is itself a Fundamental Right.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_02",
+      "qe": "Consider the following statements about Five Writs: Which Remedy Fits?:\n1. Certiorari: Certiorari quashes an order already made by a lower court or tribunal when it acted unlawfully or beyond jurisdiction.\n2. Writs and public authorities: Judges have protected tenure and a difficult removal process so they can decide cases without ordinary political pressure.\nWhich of the statements given above is/are correct?",
+      "qh": "पाँच रिट: कौन-सा उपाय किस स्थिति में? के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्प्रेषण: उत्प्रेषण निचली अदालत या अधिकरण के पहले से दिए आदेश को रद्द करता है जब कार्यवाही गैरकानूनी या अधिकार-क्षेत्र से बाहर हो।\n2. रिट और सार्वजनिक प्राधिकारी: न्यायाधीशों का सुरक्षित कार्यकाल और कठिन हटाने की प्रक्रिया उन्हें सामान्य राजनीतिक दबाव से स्वतंत्र निर्णय में मदद करती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Certiorari. Statement 2 is wrong: the line quoted there defines Judicial independence, not Writs and public authorities. Writs and public authorities is defined as: Writ jurisdiction is mainly a public-law remedy against public authorities or bodies performing public duties, subject to legal conditions.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    }
+  ],
+  "truth_theory": {
+    "hook": "A writ is a formal court order used to protect rights or control unlawful public action. The five classic writ names are easy to mix up, so connect each name to the problem it solves: unlawful detention, failure of public duty, excess of authority, wrongful occupation of office, or transfer of a case for review.",
+    "why_students_fail": "Students treat \"Article 32\" and \"Article 226\" as one idea because both come up together in this topic. The paper usually tests the \"Detention\" line: Habeas corpus: produce detainee, while Tests legality of custody. Until that line is fixed, Habeas corpus and Certiorari look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Habeas corpus — what it actually means",
+        "body": "Habeas corpus asks the detaining authority to produce a detained person before court so the legality of detention can be checked. Mandamus orders a public authority to perform a legal public duty it has failed or refused to perform. On the \"Detention\" dimension the two are kept apart clearly: Habeas corpus: produce detainee, whereas Tests legality of custody. In the paper this decides which option survives elimination, so fix the authority or the procedure before you compare names."
+      },
+      {
+        "heading": "Prohibition vs Certiorari: where the line is drawn",
+        "body": "Prohibition is issued by a higher court to stop a lower court or tribunal from continuing a case beyond its jurisdiction. Certiorari quashes an order already made by a lower court or tribunal when it acted unlawfully or beyond jurisdiction. On the \"Unperformed public duty\" dimension the two are kept apart clearly: Mandamus: command performance, whereas Public/legal duty. Options usually swap exactly this power or time limit, so check the Article and the institution before choosing."
+      },
+      {
+        "heading": "Why Quo warranto keeps appearing in the paper",
+        "body": "Quo warranto asks a person holding a public office to show the legal authority by which that office is held. Article 32 guarantees access to the Supreme Court to enforce Fundamental Rights and is itself a Fundamental Right. On the \"Proceeding still underway\" dimension the two are kept apart clearly: Prohibition: stop excess jurisdiction, whereas Preventive. Familiar labels hide different jurisdictions here, so separate who acts from what they may do."
+      },
+      {
+        "heading": "Article 226 remedy: the detail most students skip",
+        "body": "A High Court may issue writs under Article 226 for Fundamental Rights and other legal purposes, not only Part III rights. Writ jurisdiction is mainly a public-law remedy against public authorities or bodies performing public duties, subject to legal conditions. On the \"Order already issued\" dimension the two are kept apart clearly: Certiorari: quash unlawful order, whereas Corrective. In the paper this decides which option survives elimination, so fix the authority or the procedure before you compare names."
+      },
+      {
+        "heading": "Connecting Prohibition vs certiorari and Writ selection in one answer",
+        "body": "Prohibition usually prevents an improper proceeding from continuing; certiorari usually quashes an order already issued. Choose a writ by the legal problem, not by the person's job title: detention points to habeas corpus, while unlawful public-office occupation points to quo warranto. On the \"Wrongful public office\" dimension the two are kept apart clearly: Quo warranto: show authority, whereas Tests title to office. Options usually swap exactly this power or time limit, so check the Article and the institution before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Article 32",
+        "Article 226"
+      ],
+      "rows": [
+        [
+          "Detention",
+          "Habeas corpus: produce detainee",
+          "Tests legality of custody"
+        ],
+        [
+          "Unperformed public duty",
+          "Mandamus: command performance",
+          "Public/legal duty"
+        ],
+        [
+          "Proceeding still underway",
+          "Prohibition: stop excess jurisdiction",
+          "Preventive"
+        ],
+        [
+          "Order already issued",
+          "Certiorari: quash unlawful order",
+          "Corrective"
+        ],
+        [
+          "Wrongful public office",
+          "Quo warranto: show authority",
+          "Tests title to office"
+        ],
+        [
+          "Scope",
+          "Article 32: Fundamental Rights",
+          "Article 226: FR + other legal purposes"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Detention\" or \"Unperformed public duty\"?",
+      "Match by meaning, never by a familiar word; \"Article 32\" and \"Article 226\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_03",
+      "qe": "With reference to Five Writs: Which Remedy Fits?, which one of the following is true about Prohibition vs certiorari?",
+      "qh": "पाँच रिट: कौन-सा उपाय किस स्थिति में? के प्रसंग में, प्रतिषेध बनाम उत्प्रेषण के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "In suitable cases, a person acting in good faith may approach a constitutional court for people whose rights or interests are seriously affected.",
+        "Prohibition usually prevents an improper proceeding from continuing; certiorari usually quashes an order already issued.",
+        "State Legislatures ordinarily make laws on State List matters such as police and public order, subject to constitutional exceptions.",
+        "A court may declare a law or executive action invalid to the extent that it conflicts with the Constitution."
+      ],
+      "oh": [
+        "उचित मामले में सद्भावना से काम करने वाला व्यक्ति प्रभावित लोगों के अधिकार या हित हेतु संवैधानिक अदालत जा सकता है।",
+        "प्रतिषेध सामान्यतः गलत कार्यवाही आगे बढ़ने से रोकता है; उत्प्रेषण सामान्यतः पहले से जारी आदेश रद्द करता है।",
+        "पुलिस और सार्वजनिक व्यवस्था जैसे राज्य सूची विषयों पर संवैधानिक अपवादों के अधीन सामान्यतः राज्य विधानमंडल कानून बनाते हैं।",
+        "संविधान से टकराने की सीमा तक अदालत कानून या कार्यपालिका की कार्रवाई अमान्य घोषित कर सकती है।"
+      ],
+      "a": 1,
+      "e": "Prohibition usually prevents an improper proceeding from continuing; certiorari usually quashes an order already issued. The other three options are the defining statements of Who can file PIL, Result of unconstitutional action and State List, which are separate ideas and must not be interchanged with Prohibition vs certiorari.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_04",
+      "qe": "\"Choose a writ by the legal problem, not by the person's job title: detention points to habeas corpus, while unlawful public-office occupation points to quo warranto.\" — this description belongs to which of these?",
+      "qh": "\"रिट व्यक्ति के पदनाम से नहीं, समस्या से चुनें: हिरासत में बंदी प्रत्यक्षीकरण और गलत सार्वजनिक पद पर अधिकार-पृच्छा याद रखें।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "Writ selection",
+        "Supreme Court appellate role",
+        "Review versus appeal",
+        "Subordinate courts"
+      ],
+      "oh": [
+        "रिट का चयन",
+        "सर्वोच्च न्यायालय की अपीलीय भूमिका",
+        "समीक्षा बनाम अपील",
+        "अधीनस्थ न्यायालय"
+      ],
+      "a": 0,
+      "e": "This line defines Writ selection. Choose a writ by the legal problem, not by the person's job title: detention points to habeas corpus, while unlawful public-office occupation points to quo warranto.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_05",
+      "qe": "Five Writs: Which Remedy Fits? asks you to keep Habeas corpus and Certiorari apart. Which statement describes only Certiorari?",
+      "qh": "बंदी प्रत्यक्षीकरण तथा उत्प्रेषण में अंतर करते हुए, कौन-सा कथन केवल उत्प्रेषण पर लागू होता है?",
+      "oe": [
+        "Certiorari quashes an order already made by a lower court or tribunal when it acted unlawfully or beyond jurisdiction.",
+        "A court may declare a law or executive action invalid to the extent that it conflicts with the Constitution.",
+        "Both Parliament and State Legislatures may legislate on Concurrent List subjects such as education and forests.",
+        "A State law on a Concurrent subject reserved for and assented to by the President may prevail in that State, but Parliament can later override it."
+      ],
+      "oh": [
+        "उत्प्रेषण निचली अदालत या अधिकरण के पहले से दिए आदेश को रद्द करता है जब कार्यवाही गैरकानूनी या अधिकार-क्षेत्र से बाहर हो।",
+        "संविधान से टकराने की सीमा तक अदालत कानून या कार्यपालिका की कार्रवाई अमान्य घोषित कर सकती है।",
+        "शिक्षा और वन जैसे समवर्ती सूची विषयों पर संसद और राज्य विधानमंडल दोनों कानून बना सकते हैं।",
+        "समवर्ती विषय का राष्ट्रपति हेतु सुरक्षित और स्वीकृत राज्य कानून उस राज्य में प्रभावी हो सकता है, पर संसद बाद में उसे बदल सकती है।"
+      ],
+      "a": 0,
+      "e": "Certiorari quashes an order already made by a lower court or tribunal when it acted unlawfully or beyond jurisdiction. This belongs to Certiorari. The contrast is with Habeas corpus, whose defining fact is: Habeas corpus asks the detaining authority to produce a detained person before court so the legality of detention can be checked. The remaining options describe Result of unconstitutional action, Concurrent List, State law with President's assent.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_06",
+      "qe": "In Five Writs: Which Remedy Fits?, Mandamus is best described by which one of these statements?",
+      "qh": "पाँच रिट: कौन-सा उपाय किस स्थिति में? में परमादेश को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Mandamus orders a public authority to perform a legal public duty it has failed or refused to perform.",
+        "Article 32 lets a person approach the Supreme Court for enforcement of Fundamental Rights.",
+        "A State Finance Commission is constituted every five years to review local-body finances and recommend how revenues should be shared or improved.",
+        "A proclamation under Article 356 must be approved by both Houses of Parliament within two months."
+      ],
+      "oh": [
+        "परमादेश सार्वजनिक प्राधिकारी को वह कानूनी सार्वजनिक कर्तव्य करने का आदेश देता है जिसे उसने नहीं किया या मना किया।",
+        "अनुच्छेद 32 व्यक्ति को मौलिक अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाने देता है।",
+        "स्थानीय निकायों के वित्त की समीक्षा और राजस्व बाँटने/सुधारने के सुझाव हेतु हर पाँच वर्ष में राज्य वित्त आयोग गठित होता है।",
+        "अनुच्छेद 356 की उद्घोषणा को दो महीने में संसद के दोनों सदनों से मंजूरी चाहिए।"
+      ],
+      "a": 0,
+      "e": "Mandamus orders a public authority to perform a legal public duty it has failed or refused to perform. The other three options are the defining statements of Supreme Court writ jurisdiction, State Finance Commission and President's Rule approval, which are separate ideas and must not be interchanged with Mandamus.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_07",
+      "qe": "The statement \"Article 32 guarantees access to the Supreme Court to enforce Fundamental Rights and is itself a Fundamental Right.\" refers to which one of the following?",
+      "qh": "\"अनुच्छेद 32 मौलिक अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाने की गारंटी है और स्वयं भी मौलिक अधिकार है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Article 32 remedy",
+        "Supreme Court appellate role",
+        "Meaning of judicial review",
+        "Subordinate courts"
+      ],
+      "oh": [
+        "अनुच्छेद 32 का उपाय",
+        "सर्वोच्च न्यायालय की अपीलीय भूमिका",
+        "न्यायिक समीक्षा का अर्थ",
+        "अधीनस्थ न्यायालय"
+      ],
+      "a": 0,
+      "e": "This line defines Article 32 remedy. Article 32 guarantees access to the Supreme Court to enforce Fundamental Rights and is itself a Fundamental Right.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_08",
+      "qe": "Consider Five Writs: Which Remedy Fits?. Which statement about Article 226 remedy is correct?",
+      "qh": "पाँच रिट: कौन-सा उपाय किस स्थिति में? पर विचार कीजिए। अनुच्छेद 226 का उपाय के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "A High Court may issue writs under Article 226 for Fundamental Rights and other legal purposes, not only Part III rights.",
+        "District and other subordinate courts are below High Courts and hear most first-instance civil and criminal disputes.",
+        "If the President's office falls vacant or the President cannot act, the Vice-President discharges presidential functions temporarily under the Constitution.",
+        "Both Parliament and State Legislatures may legislate on Concurrent List subjects such as education and forests."
+      ],
+      "oh": [
+        "उच्च न्यायालय अनुच्छेद 226 से मौलिक अधिकारों और अन्य कानूनी उद्देश्यों के लिए रिट दे सकता है, केवल भाग III के लिए नहीं।",
+        "जिला और अन्य अधीनस्थ अदालतें उच्च न्यायालयों के नीचे हैं और अधिकतर शुरुआती दीवानी तथा आपराधिक विवाद सुनती हैं।",
+        "राष्ट्रपति पद रिक्त होने या राष्ट्रपति के काम न कर पाने पर उपराष्ट्रपति संविधान के तहत अस्थायी रूप से राष्ट्रपति के कार्य करते हैं।",
+        "शिक्षा और वन जैसे समवर्ती सूची विषयों पर संसद और राज्य विधानमंडल दोनों कानून बना सकते हैं।"
+      ],
+      "a": 0,
+      "e": "A High Court may issue writs under Article 226 for Fundamental Rights and other legal purposes, not only Part III rights. The other three options are the defining statements of Subordinate courts, When the Vice-President acts as President and Concurrent List, which are separate ideas and must not be interchanged with Article 226 remedy.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_09",
+      "qe": "While separating Prohibition from Writ selection in Five Writs: Which Remedy Fits?, which statement is on the Writ selection side?",
+      "qh": "पाँच रिट: कौन-सा उपाय किस स्थिति में? में प्रतिषेध और रिट का चयन को अलग करते समय, कौन-सा कथन रिट का चयन पक्ष में है?",
+      "oe": [
+        "Article 226 lets a High Court issue writs for Fundamental Rights and for other legal purposes, making its scope wider than Article 32.",
+        "If the Lok Sabha passes a no-confidence motion, the Council of Ministers must resign because it has lost the House's confidence.",
+        "Choose a writ by the legal problem, not by the person's job title: detention points to habeas corpus, while unlawful public-office occupation points to quo warranto.",
+        "The President constitutes a Finance Commission every five years or earlier to recommend financial relations between Union and States."
+      ],
+      "oh": [
+        "अनुच्छेद 226 उच्च न्यायालय को मौलिक अधिकारों और अन्य कानूनी उद्देश्यों हेतु रिट देने देता है; इसका दायरा अनुच्छेद 32 से व्यापक है।",
+        "लोकसभा अविश्वास प्रस्ताव पारित करे तो मंत्रिपरिषद को इस्तीफा देना होता है क्योंकि सदन का विश्वास चला गया।",
+        "रिट व्यक्ति के पदनाम से नहीं, समस्या से चुनें: हिरासत में बंदी प्रत्यक्षीकरण और गलत सार्वजनिक पद पर अधिकार-पृच्छा याद रखें।",
+        "केंद्र-राज्य वित्तीय संबंधों पर सुझाव हेतु राष्ट्रपति हर पाँच वर्ष या पहले वित्त आयोग गठित करते हैं।"
+      ],
+      "a": 2,
+      "e": "Choose a writ by the legal problem, not by the person's job title: detention points to habeas corpus, while unlawful public-office occupation points to quo warranto. This belongs to Writ selection. The contrast is with Prohibition, whose defining fact is: Prohibition is issued by a higher court to stop a lower court or tribunal from continuing a case beyond its jurisdiction. The remaining options describe High Court writ jurisdiction, Finance Commission frequency, No-confidence and ministry.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    },
+    {
+      "p_id": "ttt_pol_6_writs_and_remedies_10",
+      "qe": "Which of the following is the defining feature of Writs and public authorities as used in Five Writs: Which Remedy Fits??",
+      "qh": "पाँच रिट: कौन-सा उपाय किस स्थिति में? के संदर्भ में, निम्नलिखित में से कौन रिट और सार्वजनिक प्राधिकारी की पहचान है?",
+      "oe": [
+        "Writ jurisdiction is mainly a public-law remedy against public authorities or bodies performing public duties, subject to legal conditions.",
+        "Judicial review checks constitutional validity; an appeal asks a higher court to reconsider a lower court's decision under appellate law.",
+        "An ordinance is not a substitute for the constitutional amendment procedure under Article 368.",
+        "Both elected and nominated members of both Houses of Parliament vote for the Vice-President; State Legislatures do not take part."
+      ],
+      "oh": [
+        "रिट अधिकार-क्षेत्र मुख्यतः सार्वजनिक प्राधिकारियों या सार्वजनिक कर्तव्य करने वाले निकायों के विरुद्ध सार्वजनिक-कानून उपाय है, कानूनी शर्तों के अधीन।",
+        "न्यायिक समीक्षा संवैधानिक वैधता जाँचती है; अपील में उच्च अदालत अपीलीय कानून के तहत निचली अदालत का निर्णय देखती है।",
+        "अध्यादेश अनुच्छेद 368 की संवैधानिक संशोधन प्रक्रिया का विकल्प नहीं है।",
+        "उपराष्ट्रपति के चुनाव में संसद के दोनों सदनों के निर्वाचित और मनोनीत सदस्य वोट देते हैं; राज्य विधानसभाएँ भाग नहीं लेतीं।"
+      ],
+      "a": 0,
+      "e": "Writ jurisdiction is mainly a public-law remedy against public authorities or bodies performing public duties, subject to legal conditions. The other three options are the defining statements of Review versus appeal, Ordinance cannot amend Constitution and Vice-President's election, which are separate ideas and must not be interchanged with Writs and public authorities.",
+      "topic_tag": "polity.judiciary.courts_and_judicial_system"
+    }
+  ]
+}

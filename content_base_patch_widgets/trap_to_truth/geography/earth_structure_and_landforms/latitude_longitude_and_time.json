@@ -1,0 +1,293 @@
+{
+  "id": "ttt_geography_earth_structure_and_landforms_latitude_longitude_and_time",
+  "widget_type": "trap_to_truth",
+  "subject": "geography",
+  "chapter_no": 1,
+  "chapter_slug": "earth_structure_and_landforms",
+  "chapter_title_en": "Physical Geography: Earth, Rocks & Landforms",
+  "chapter_title_hi": "भौतिक भूगोल: पृथ्वी, चट्टानें एवं स्थलरूप",
+  "subtopic_no": 3,
+  "slug": "latitude_longitude_and_time",
+  "title_en": "Latitude, Longitude and Indian Standard Time",
+  "title_hi": "अक्षांश, देशांतर एवं भारतीय मानक समय",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "geography.cartography.maps_and_indian_regions",
+  "trap_questions": [
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_01",
+      "qe": "Consider the following statements about Latitude, Longitude and Indian Standard Time:\n1. Longitude: Longitude measures angular distance east or west of the Prime Meridian, up to 180° in either direction.\n2. Parallels of latitude: The focus is where an earthquake starts inside Earth; the epicentre is the surface point directly above the focus.\nWhich of the statements given above is/are correct?",
+      "qh": "अक्षांश, देशांतर एवं भारतीय मानक समय के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. देशांतर: देशांतर प्रधान मध्यान्ह रेखा से पूर्व या पश्चिम कोणीय दूरी मापता है, दोनों ओर 180° तक।\n2. अक्षांश रेखाएँ: भूकंप का केंद्र पृथ्वी के भीतर वह स्थान है जहाँ से भूकंप शुरू होता है; अधिकेंद्र उसके ठीक ऊपर सतह का बिंदु है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Longitude. Statement 2 is wrong: the line quoted there defines Earthquake focus and epicentre, not Parallels of latitude. Parallels of latitude is defined as: Lines of latitude run east–west parallel to the Equator and never meet one another.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_02",
+      "qe": "Consider the following statements about Latitude, Longitude and Indian Standard Time:\n1. Prime Meridian: The Prime Meridian at 0° longitude passes through Greenwich and separates the Eastern and Western Hemispheres by convention.\n2. Equator: The mantle lies beneath the crust and is made mostly of hot solid rock that can flow very slowly over geological time.\nWhich of the statements given above is/are correct?",
+      "qh": "अक्षांश, देशांतर एवं भारतीय मानक समय के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. प्रधान मध्यान्ह रेखा: 0° देशांतर की प्रधान मध्यान्ह रेखा ग्रीनविच से गुजरती है और परंपरा से पूर्वी तथा पश्चिमी गोलार्ध अलग करती है।\n2. भूमध्य रेखा: मैंटल भूपर्पटी के नीचे है और मुख्यतः गर्म ठोस चट्टान से बना है जो भूवैज्ञानिक समय में बहुत धीरे बह सकती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 1,
+      "e": "Statement 1 correctly defines Prime Meridian. Statement 2 is wrong: the line quoted there defines Mantle, not Equator. Equator is defined as: The Equator is 0° latitude and divides Earth into the Northern and Southern Hemispheres.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    }
+  ],
+  "truth_theory": {
+    "hook": "A globe needs a coordinate grid so any place can be located and clocks can agree on time. Latitude measures north–south position from the Equator; longitude measures east–west position from the Prime Meridian. Earth's rotation links longitude to local time.",
+    "why_students_fail": "Students treat \"Latitude\" and \"Longitude\" as one idea because both come up together in this topic. The paper usually tests the \"Measures\" line: North–south from Equator, while East–west from Prime Meridian. Until that line is fixed, Latitude and Prime Meridian look interchangeable and the definition-based questions turn into guesswork.",
+    "core_points": [
+      {
+        "heading": "Latitude — what it actually means",
+        "body": "Latitude measures angular distance north or south of the Equator, from 0° to 90° in either direction. Longitude measures angular distance east or west of the Prime Meridian, up to 180° in either direction. On the \"Measures\" dimension the two are kept apart clearly: North–south from Equator, whereas East–west from Prime Meridian. In the paper this decides which option survives elimination, so fix the location or the process before you compare names."
+      },
+      {
+        "heading": "Equator vs Prime Meridian: where the line is drawn",
+        "body": "The Equator is 0° latitude and divides Earth into the Northern and Southern Hemispheres. The Prime Meridian at 0° longitude passes through Greenwich and separates the Eastern and Western Hemispheres by convention. On the \"Reference line\" dimension the two are kept apart clearly: Equator: 0°, whereas Greenwich Prime Meridian: 0°. Map-based options usually turn on exactly this cause and position, so anchor it to a place before choosing."
+      },
+      {
+        "heading": "Why Parallels of latitude keeps appearing in the paper",
+        "body": "Lines of latitude run east–west parallel to the Equator and never meet one another. Lines of longitude run from pole to pole and converge at both poles. On the \"Shape on globe\" dimension the two are kept apart clearly: Parallels run east–west; do not meet, whereas Meridians run pole-to-pole; converge at poles. Similar landforms and currents get swapped here, so identify the reference point first."
+      },
+      {
+        "heading": "Longitude and time: the detail most students skip",
+        "body": "Earth rotates 360° in roughly 24 hours, so a 15° longitude difference corresponds to about one hour of local solar time. India's Standard Meridian is 82°30′ east longitude, passing near Mirzapur in Uttar Pradesh. On the \"Maximum value\" dimension the two are kept apart clearly: 90° north or south, whereas 180° east or west. In the paper this decides which option survives elimination, so fix the location or the process before you compare names."
+      },
+      {
+        "heading": "Connecting Indian Standard Time offset and International Date Line in one answer",
+        "body": "Indian Standard Time is UTC+5 hours 30 minutes, based on the 82°30′ E Standard Meridian. The International Date Line roughly follows 180° longitude but bends around land and political boundaries; crossing it changes the calendar date. On the \"Time relation\" dimension the two are kept apart clearly: Does not set local time directly, whereas 15° longitude ≈ 1 hour. Map-based options usually turn on exactly this cause and position, so anchor it to a place before choosing."
+      }
+    ],
+    "quick_table": {
+      "headers": [
+        "Dimension",
+        "Latitude",
+        "Longitude"
+      ],
+      "rows": [
+        [
+          "Measures",
+          "North–south from Equator",
+          "East–west from Prime Meridian"
+        ],
+        [
+          "Reference line",
+          "Equator: 0°",
+          "Greenwich Prime Meridian: 0°"
+        ],
+        [
+          "Shape on globe",
+          "Parallels run east–west; do not meet",
+          "Meridians run pole-to-pole; converge at poles"
+        ],
+        [
+          "Maximum value",
+          "90° north or south",
+          "180° east or west"
+        ],
+        [
+          "Time relation",
+          "Does not set local time directly",
+          "15° longitude ≈ 1 hour"
+        ],
+        [
+          "India reference",
+          "Latitude locates north/south position",
+          "82°30′ E; IST = UTC+5:30"
+        ]
+      ]
+    },
+    "golden_rules": [
+      "Ask one question first: which dimension is being tested — \"Measures\" or \"Reference line\"?",
+      "Match by meaning, never by a familiar word; \"Latitude\" and \"Longitude\" share vocabulary but not scope."
+    ]
+  },
+  "rapid_mcqs": [
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_03",
+      "qe": "With reference to Latitude, Longitude and Indian Standard Time, which one of the following is true about Indian Standard Time offset?",
+      "qh": "अक्षांश, देशांतर एवं भारतीय मानक समय के प्रसंग में, भारतीय मानक समय का अंतर के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Earth's core is mainly iron and nickel; the outer core is liquid and helps generate Earth's magnetic field, while the inner core is solid.",
+        "At a divergent boundary, plates move apart; magma may rise and cool to create new crust, especially at mid-ocean ridges.",
+        "Indian Standard Time is UTC+5 hours 30 minutes, based on the 82°30′ E Standard Meridian.",
+        "Natural increase is births minus deaths, excluding migration from the calculation."
+      ],
+      "oh": [
+        "पृथ्वी का क्रोड मुख्यतः लौह और निकेल का है; बाहरी क्रोड द्रव है और चुंबकीय क्षेत्र बनाने में मदद करता है, भीतरी क्रोड ठोस है।",
+        "अपसारी सीमा पर प्लेटें अलग होती हैं; मैग्मा उठकर ठंडा हो नई भूपर्पटी बना सकता है, विशेषकर मध्य-महासागरीय कटक पर।",
+        "भारतीय मानक समय 82°30′ पूर्व मानक मध्यान्ह रेखा पर आधारित UTC से 5 घंटे 30 मिनट आगे है।",
+        "प्राकृतिक वृद्धि में जन्मों से मृत्यु घटाई जाती है; प्रवास इसमें शामिल नहीं होता।"
+      ],
+      "a": 2,
+      "e": "Indian Standard Time is UTC+5 hours 30 minutes, based on the 82°30′ E Standard Meridian. The other three options are the defining statements of Divergent boundary, Core and Natural increase, which are separate ideas and must not be interchanged with Indian Standard Time offset.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_04",
+      "qe": "\"The International Date Line roughly follows 180° longitude but bends around land and political boundaries; crossing it changes the calendar date.\" — this description belongs to which of these?",
+      "qh": "\"अंतरराष्ट्रीय तिथि रेखा लगभग 180° देशांतर पर है पर भूभाग और राजनीतिक सीमाओं से मुड़ती है; इसे पार करने पर कैलेंडर की तारीख बदलती है।\" — यह विवरण इनमें से किसका है?",
+      "oe": [
+        "International Date Line",
+        "Convergent boundary",
+        "Crust",
+        "Divergent boundary"
+      ],
+      "oh": [
+        "अंतरराष्ट्रीय तिथि रेखा",
+        "अभिसारी सीमा",
+        "भूपर्पटी",
+        "अपसारी सीमा"
+      ],
+      "a": 0,
+      "e": "This line defines International Date Line. The International Date Line roughly follows 180° longitude but bends around land and political boundaries; crossing it changes the calendar date.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_05",
+      "qe": "Latitude, Longitude and Indian Standard Time asks you to keep Latitude and Prime Meridian apart. Which statement describes only Prime Meridian?",
+      "qh": "अक्षांश तथा प्रधान मध्यान्ह रेखा में अंतर करते हुए, कौन-सा कथन केवल प्रधान मध्यान्ह रेखा पर लागू होता है?",
+      "oe": [
+        "Fold mountains form when layers of rock are compressed and bent, commonly at convergent plate margins.",
+        "Rice is commonly a Kharif crop because it needs warmth and substantial water, though irrigated and regional calendars vary.",
+        "The Prime Meridian at 0° longitude passes through Greenwich and separates the Eastern and Western Hemispheres by convention.",
+        "Embankments can protect selected settlements but may trap drainage, alter sediment and shift flood risk if not maintained with basin planning."
+      ],
+      "oh": [
+        "चट्टानों की परतें दबकर मुड़ती हैं तो वलित पर्वत बनते हैं, अक्सर अभिसारी प्लेट सीमाओं पर।",
+        "धान सामान्यतः गर्मी और अधिक पानी की जरूरत के कारण खरीफ फसल है, पर सिंचित और क्षेत्रीय कैलेंडर बदल सकते हैं।",
+        "0° देशांतर की प्रधान मध्यान्ह रेखा ग्रीनविच से गुजरती है और परंपरा से पूर्वी तथा पश्चिमी गोलार्ध अलग करती है।",
+        "तटबंध कुछ बस्तियाँ बचा सकते हैं, पर निकास रोक, गाद बदल और समूची घाटी योजना न हो तो जोखिम दूसरी जगह पहुँचा सकते हैं।"
+      ],
+      "a": 2,
+      "e": "The Prime Meridian at 0° longitude passes through Greenwich and separates the Eastern and Western Hemispheres by convention. This belongs to Prime Meridian. The contrast is with Latitude, whose defining fact is: Latitude measures angular distance north or south of the Equator, from 0° to 90° in either direction. The remaining options describe Fold mountains, Embankment trade-off, Rice.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_06",
+      "qe": "In Latitude, Longitude and Indian Standard Time, Longitude is best described by which one of these statements?",
+      "qh": "अक्षांश, देशांतर एवं भारतीय मानक समय में देशांतर को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "Longitude measures angular distance east or west of the Prime Meridian, up to 180° in either direction.",
+        "At a transform boundary, plates slide horizontally past one another; friction and sudden slip can generate earthquakes.",
+        "Because Bihar has no coastline, long-distance sea trade depends on ports outside the State and connected transport routes.",
+        "Early warning, evacuation plans, resilient buildings, floodplain planning and water conservation reduce disaster losses."
+      ],
+      "oh": [
+        "देशांतर प्रधान मध्यान्ह रेखा से पूर्व या पश्चिम कोणीय दूरी मापता है, दोनों ओर 180° तक।",
+        "रूपांतर सीमा पर प्लेटें क्षैतिज रूप से एक-दूसरे के पास से खिसकती हैं; घर्षण और अचानक फिसलन भूकंप ला सकते हैं।",
+        "बिहार का समुद्री तट नहीं; दूरस्थ समुद्री व्यापार बाहरी बंदरगाहों और उनसे जुड़ी परिवहन राहों पर निर्भर है।",
+        "पूर्व चेतावनी, निकासी योजना, मजबूत भवन, बाढ़भूमि नियोजन और जल संरक्षण आपदा क्षति घटाते हैं।"
+      ],
+      "a": 0,
+      "e": "Longitude measures angular distance east or west of the Prime Meridian, up to 180° in either direction. The other three options are the defining statements of Transform boundary, Bihar's landlocked status and Disaster risk reduction, which are separate ideas and must not be interchanged with Longitude.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_07",
+      "qe": "The statement \"Lines of longitude run from pole to pole and converge at both poles.\" refers to which one of the following?",
+      "qh": "\"देशांतर रेखाएँ ध्रुव से ध्रुव तक जाती हैं और दोनों ध्रुवों पर मिलती हैं।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Earthquake focus and epicentre",
+        "Mantle",
+        "Meridians",
+        "Subduction"
+      ],
+      "oh": [
+        "भूकंप केंद्र एवं अधिकेंद्र",
+        "मैंटल",
+        "मध्यान्ह रेखाएँ",
+        "अधोगमन"
+      ],
+      "a": 2,
+      "e": "This line defines Meridians. Lines of longitude run from pole to pole and converge at both poles.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_08",
+      "qe": "Consider Latitude, Longitude and Indian Standard Time. Which statement about Longitude and time is correct?",
+      "qh": "अक्षांश, देशांतर एवं भारतीय मानक समय पर विचार कीजिए। देशांतर और समय के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "A drainage basin is the area drained by a river and its tributaries, bounded from neighbouring basins by a watershed.",
+        "Earth rotates 360° in roughly 24 hours, so a 15° longitude difference corresponds to about one hour of local solar time.",
+        "Earth's axis is tilted about 23.5° from the perpendicular to its orbital plane, causing seasonal differences in sunlight.",
+        "The rock cycle describes how rocks can change among igneous, sedimentary and metamorphic forms through Earth's internal and surface processes."
+      ],
+      "oh": [
+        "अपवाह बेसिन वह क्षेत्र है जिसे नदी और उसकी सहायक नदियाँ जलनिकास देती हैं; पड़ोसी बेसिन से जल-विभाजक अलग करता है।",
+        "पृथ्वी लगभग 24 घंटे में 360° घूमती है, इसलिए 15° देशांतर का अंतर स्थानीय सौर समय में लगभग एक घंटे का होता है।",
+        "पृथ्वी की धुरी कक्षीय तल के लंब से लगभग 23.5° झुकी है, जिससे सूर्यप्रकाश में ऋतुजन्य अंतर आता है।",
+        "शैल चक्र बताता है कि पृथ्वी की आंतरिक और सतही प्रक्रियाओं से चट्टानें आग्नेय, अवसादी और कायांतरित रूपों में बदल सकती हैं।"
+      ],
+      "a": 1,
+      "e": "Earth rotates 360° in roughly 24 hours, so a 15° longitude difference corresponds to about one hour of local solar time. The other three options are the defining statements of Rock cycle, Drainage basin and Axial tilt, which are separate ideas and must not be interchanged with Longitude and time.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_09",
+      "qe": "While separating Equator from International Date Line in Latitude, Longitude and Indian Standard Time, which statement is on the International Date Line side?",
+      "qh": "अक्षांश, देशांतर एवं भारतीय मानक समय में भूमध्य रेखा और अंतरराष्ट्रीय तिथि रेखा को अलग करते समय, कौन-सा कथन अंतरराष्ट्रीय तिथि रेखा पक्ष में है?",
+      "oe": [
+        "The crust is Earth's thin, outermost solid layer; oceanic crust is generally thinner and denser than continental crust.",
+        "The International Date Line roughly follows 180° longitude but bends around land and political boundaries; crossing it changes the calendar date.",
+        "Earth's revolution is its orbit around the Sun and takes about 365¼ days, forming the basis of a year.",
+        "Flood-deposited silt can renew soil fertility, but deep or prolonged floods damage crops, homes, roads and health."
+      ],
+      "oh": [
+        "भूपर्पटी पृथ्वी की पतली बाहरी ठोस परत है; महासागरीय भूपर्पटी सामान्यतः महाद्वीपीय परत से पतली और अधिक घनी होती है।",
+        "अंतरराष्ट्रीय तिथि रेखा लगभग 180° देशांतर पर है पर भूभाग और राजनीतिक सीमाओं से मुड़ती है; इसे पार करने पर कैलेंडर की तारीख बदलती है।",
+        "पृथ्वी की परिक्रमण गति सूर्य के चारों ओर कक्षा है; लगभग 365¼ दिन लेकर वर्ष का आधार बनती है।",
+        "बाढ़ का गाद मिट्टी उपजाऊ कर सकता है, पर गहरी या लंबी बाढ़ फसल, घर, सड़क और स्वास्थ्य को नुकसान देती है।"
+      ],
+      "a": 1,
+      "e": "The International Date Line roughly follows 180° longitude but bends around land and political boundaries; crossing it changes the calendar date. This belongs to International Date Line. The contrast is with Equator, whose defining fact is: The Equator is 0° latitude and divides Earth into the Northern and Southern Hemispheres. The remaining options describe Crust, Revolution, Floodplain fertility.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    },
+    {
+      "p_id": "ttt_geo_1_latitude_longitude_and_time_10",
+      "qe": "Which of the following is the defining feature of India's Standard Meridian as used in Latitude, Longitude and Indian Standard Time?",
+      "qh": "अक्षांश, देशांतर एवं भारतीय मानक समय के संदर्भ में, निम्नलिखित में से कौन भारत की मानक मध्यान्ह रेखा की पहचान है?",
+      "oe": [
+        "India's Standard Meridian is 82°30′ east longitude, passing near Mirzapur in Uttar Pradesh.",
+        "A large-scale map shows a smaller area with greater detail than a small-scale map.",
+        "A fault is a fracture in Earth's crust along which blocks of rock have moved relative to each other.",
+        "Most Peninsular rivers depend mainly on monsoon rainfall over the plateau and show stronger seasonal variation."
+      ],
+      "oh": [
+        "भारत की मानक मध्यान्ह रेखा 82°30′ पूर्व देशांतर है, जो उत्तर प्रदेश के मिर्जापुर के पास से गुजरती है।",
+        "बड़े मापक का मानचित्र छोटे क्षेत्र को छोटे मापक के मानचित्र से अधिक विवरण में दिखाता है।",
+        "भ्रंश पृथ्वी की भूपर्पटी की दरार है जिसके सहारे चट्टानी खंड एक-दूसरे के सापेक्ष खिसके हैं।",
+        "अधिकांश प्रायद्वीपीय नदियाँ पठार पर मानसूनी वर्षा पर निर्भर हैं और उनमें मौसमी बदलाव अधिक है।"
+      ],
+      "a": 0,
+      "e": "India's Standard Meridian is 82°30′ east longitude, passing near Mirzapur in Uttar Pradesh. The other three options are the defining statements of Fault, Large-scale map and Peninsular river source, which are separate ideas and must not be interchanged with India's Standard Meridian.",
+      "topic_tag": "geography.cartography.maps_and_indian_regions"
+    }
+  ]
+}

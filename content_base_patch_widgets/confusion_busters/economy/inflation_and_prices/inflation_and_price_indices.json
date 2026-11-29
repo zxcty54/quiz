@@ -1,0 +1,264 @@
+{
+  "id": "cb_economy_inflation_and_prices_inflation_and_price_indices",
+  "widget_type": "confusion_buster",
+  "subject": "economy",
+  "chapter_no": 2,
+  "chapter_slug": "inflation_and_prices",
+  "chapter_title_en": "Inflation, Prices and Cost of Living",
+  "chapter_title_hi": "मुद्रास्फीति, कीमतें एवं जीवन-यापन लागत",
+  "subtopic_no": 1,
+  "slug": "inflation_and_price_indices",
+  "title_en": "CPI vs WPI vs GDP Deflator",
+  "title_hi": "CPI बनाम WPI बनाम GDP डिफ्लेटर",
+  "pair_a_en": "Consumer Price Index",
+  "pair_a_hi": "उपभोक्ता मूल्य सूचकांक",
+  "pair_b_en": "Wholesale index and GDP deflator",
+  "pair_b_hi": "थोक सूचकांक एवं GDP डिफ्लेटर",
+  "estimated_minutes": 5,
+  "exam_tags": [
+    "SSC",
+    "BPSC",
+    "BSSC"
+  ],
+  "topic_tag": "economy.indian_economy.inflation_and_prices",
+  "quick_anchor": "CPI tracks prices paid by consumers for a defined basket; WPI tracks prices at the wholesale/producer stage and does not represent the full retail cost of living. GDP deflator covers domestically produced final goods and services. Inflation rate is a percentage change in an index, not the index number itself.",
+  "comparison_rows": [
+    {
+      "criteria": "Stage",
+      "a": "CPI: consumer basket",
+      "b": "WPI: wholesale basket"
+    },
+    {
+      "criteria": "Coverage",
+      "a": "Household goods and services",
+      "b": "Wholesale goods categories"
+    },
+    {
+      "criteria": "GDP coverage",
+      "a": "Not limited to domestic output",
+      "b": "Deflator covers domestically produced final output"
+    },
+    {
+      "criteria": "Rate",
+      "a": "Index level is not the inflation rate",
+      "b": "Rate is percentage change in index"
+    },
+    {
+      "criteria": "Price movement",
+      "a": "Deflation: general prices fall",
+      "b": "Disinflation: prices rise more slowly"
+    },
+    {
+      "criteria": "Volatile items",
+      "a": "Headline includes full basket",
+      "b": "Core measure often excludes food/fuel"
+    }
+  ],
+  "exception_alerts": [
+    "On \"Coverage\" the two are not interchangeable: Household goods and services — whereas Wholesale goods categories.",
+    "A familiar label is not proof. Check \"GDP coverage\" and \"Rate\" separately before choosing between \"Consumer Price Index\" and \"Wholesale index and GDP deflator\".",
+    "Base effect is the most-quoted term in this topic, and its definition is what fixes the scope — read it whole: A base effect occurs when the comparison period's unusually high or low index changes the measured current inflation rate."
+  ],
+  "drill_mcqs": [
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_01",
+      "qe": "In the context of CPI vs WPI vs GDP Deflator, which statement correctly defines Inflation?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर के संदर्भ में, मुद्रास्फीति की सही परिभाषा कौन-सा कथन है?",
+      "oe": [
+        "The labour force includes employed people plus people unemployed who are seeking and available for work under the chosen measure.",
+        "Open market operations involve the RBI buying or selling government securities to manage durable liquidity in the system.",
+        "Inflation is a sustained increase in the general price level that reduces the purchasing power of money over time.",
+        "A supply shock such as crop failure or a global fuel disruption can raise prices while reducing output."
+      ],
+      "oh": [
+        "श्रम बल में काम कर रहे लोग और चुने माप अनुसार काम खोजकर उपलब्ध बेरोजगार शामिल हैं।",
+        "खुले बाजार परिचालन में RBI प्रणाली की टिकाऊ नकदी सँभालने हेतु सरकारी प्रतिभूतियाँ खरीदता या बेचता है।",
+        "मुद्रास्फीति सामान्य कीमत स्तर की लगातार वृद्धि है जो समय के साथ पैसे की क्रय शक्ति घटाती है।",
+        "फसल विफलता या वैश्विक ईंधन बाधा जैसा आपूर्ति झटका उत्पादन घटाते हुए कीमतें बढ़ा सकता है।"
+      ],
+      "a": 2,
+      "e": "Inflation is a sustained increase in the general price level that reduces the purchasing power of money over time. The other three options are the defining statements of Supply shock, Open market operations and Labour force, which are separate ideas and must not be interchanged with Inflation.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_02",
+      "qe": "Between Consumer Price Index and Headline inflation in CPI vs WPI vs GDP Deflator, which statement is true only of Headline inflation?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर में उपभोक्ता मूल्य सूचकांक तथा समग्र मुद्रास्फीति में से, कौन-सा कथन केवल समग्र मुद्रास्फीति के लिए सही है?",
+      "oe": [
+        "Formal employment is generally covered by recorded rules, contracts or social-security provisions, though actual protections vary.",
+        "Headline inflation includes the full set of categories in the chosen index, including food and fuel where present.",
+        "Monetary policy affects the economy with a lag because contracts, bank decisions and household spending adjust gradually.",
+        "A central bank balances price stability with sustainable growth and financial stability, while recognizing trade-offs and lags."
+      ],
+      "oh": [
+        "औपचारिक रोजगार सामान्यतः दर्ज नियम, अनुबंध या सामाजिक सुरक्षा से जुड़ा है, पर वास्तविक संरक्षण अलग हो सकता है।",
+        "समग्र मुद्रास्फीति चुने सूचकांक की सभी श्रेणियाँ शामिल करती है, जहाँ लागू हो भोजन और ईंधन भी।",
+        "मौद्रिक नीति देर से असर करती है क्योंकि अनुबंध, बैंक निर्णय और घरेलू खर्च धीरे बदलते हैं।",
+        "केंद्रीय बैंक कीमत स्थिरता को टिकाऊ वृद्धि और वित्तीय स्थिरता के साथ संतुलित करता है; समझौतों और विलंब को मानकर।"
+      ],
+      "a": 1,
+      "e": "Headline inflation includes the full set of categories in the chosen index, including food and fuel where present. This belongs to Headline inflation. The contrast is with Consumer Price Index, whose defining fact is: CPI measures price changes in a specified basket of goods and services purchased by consumers. The remaining options describe Price stability and growth, Policy lag, Formal employment.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_03",
+      "qe": "The statement \"The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.\" refers to which one of the following?",
+      "qh": "\"GDP डिफ्लेटर नाममात्र और वास्तविक GDP की तुलना करता तथा घरेलू अंतिम उत्पादन की कीमतें दर्शाता है।\" — यह कथन निम्नलिखित में से किससे संबंधित है?",
+      "oe": [
+        "Higher policy rate",
+        "Wage-price feedback",
+        "Monetary policy cannot make supply",
+        "GDP deflator"
+      ],
+      "oh": [
+        "ऊँची नीतिगत दर",
+        "मजदूरी-कीमत प्रतिक्रिया",
+        "मौद्रिक नीति आपूर्ति नहीं बना सकती",
+        "GDP डिफ्लेटर"
+      ],
+      "a": 3,
+      "e": "This line defines GDP deflator. The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_04",
+      "qe": "With reference to CPI vs WPI vs GDP Deflator, which one of the following is true about Inflation rate?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर के प्रसंग में, मुद्रास्फीति दर के बारे में निम्नलिखित में से कौन-सा कथन सही है?",
+      "oe": [
+        "Inflation rate is the percentage change in a price index over a stated period, often year over year.",
+        "Factories choose locations based on power, transport, labour skills, land, water, suppliers and market access.",
+        "Primary deficit is fiscal deficit minus interest payments on past government debt.",
+        "The RBI's Monetary Policy Committee determines the policy repo rate under India's inflation-targeting framework."
+      ],
+      "oh": [
+        "मुद्रास्फीति दर तय अवधि में मूल्य सूचकांक का प्रतिशत बदलाव है, अक्सर साल-दर-साल।",
+        "कारखाने बिजली, परिवहन, कौशल, भूमि, जल, आपूर्तिकर्ता और बाजार पहुँच देखकर स्थान चुनते हैं।",
+        "प्राथमिक घाटा राजकोषीय घाटे में से पुराने सरकारी ऋण का ब्याज भुगतान घटाने पर मिलता है।",
+        "भारत के मुद्रास्फीति लक्ष्य ढाँचे में RBI की मौद्रिक नीति समिति नीतिगत रेपो दर तय करती है।"
+      ],
+      "a": 0,
+      "e": "Inflation rate is the percentage change in a price index over a stated period, often year over year. The other three options are the defining statements of Monetary Policy Committee, Industrial location and Primary deficit, which are separate ideas and must not be interchanged with Inflation rate.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_05",
+      "qe": "Consider the following statements about CPI vs WPI vs GDP Deflator:\n1. Headline inflation: Headline inflation includes the full set of categories in the chosen index, including food and fuel where present.\n2. GDP deflator: The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.\nWhich of the statements given above is/are correct?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर के विषय में निम्नलिखित कथनों पर विचार कीजिए:\n1. समग्र मुद्रास्फीति: समग्र मुद्रास्फीति चुने सूचकांक की सभी श्रेणियाँ शामिल करती है, जहाँ लागू हो भोजन और ईंधन भी।\n2. GDP डिफ्लेटर: GDP डिफ्लेटर नाममात्र और वास्तविक GDP की तुलना करता तथा घरेलू अंतिम उत्पादन की कीमतें दर्शाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?",
+      "oe": [
+        "Both 1 and 2",
+        "Only 1",
+        "Only 2",
+        "Neither 1 nor 2"
+      ],
+      "oh": [
+        "1 और 2 दोनों",
+        "केवल 1",
+        "केवल 2",
+        "न तो 1 न ही 2"
+      ],
+      "a": 0,
+      "e": "Statement 1 is the standard definition of Headline inflation, and statement 2 is that of GDP deflator. Both are correct, so the answer is 'Both 1 and 2'. Headline inflation includes the full set of categories in the chosen index, including food and fuel where present. The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_06",
+      "qe": "While separating Base effect from Deflation in CPI vs WPI vs GDP Deflator, which statement is on the Deflation side?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर में आधार प्रभाव और अपस्फीति को अलग करते समय, कौन-सा कथन अपस्फीति पक्ष में है?",
+      "oe": [
+        "States differ in revenue capacity and expenditure needs, so transfers can support more comparable public services.",
+        "A supply shock such as crop failure or a global fuel disruption can raise prices while reducing output.",
+        "Deflation is a sustained fall in the general price level, not merely a slower rate of inflation.",
+        "Interest-rate policy can influence demand and expectations but cannot directly produce a failed crop or repair a blocked port."
+      ],
+      "oh": [
+        "राज्यों की राजस्व क्षमता और खर्च जरूरत अलग हैं; हस्तांतरण तुलनीय सार्वजनिक सेवाओं में मदद कर सकता है।",
+        "फसल विफलता या वैश्विक ईंधन बाधा जैसा आपूर्ति झटका उत्पादन घटाते हुए कीमतें बढ़ा सकता है।",
+        "अपस्फीति सामान्य कीमत स्तर में लगातार गिरावट है, केवल मुद्रास्फीति की धीमी दर नहीं।",
+        "ब्याज-दर नीति माँग और अपेक्षा बदल सकती है, पर फसल उगा या बंदरगाह की बाधा सीधे ठीक नहीं कर सकती।"
+      ],
+      "a": 2,
+      "e": "Deflation is a sustained fall in the general price level, not merely a slower rate of inflation. This belongs to Deflation. The contrast is with Base effect, whose defining fact is: A base effect occurs when the comparison period's unusually high or low index changes the measured current inflation rate. The remaining options describe Monetary policy cannot make supply, Supply shock, Fiscal capacity differences.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_07",
+      "qe": "In CPI vs WPI vs GDP Deflator, Disinflation is best described by which one of these statements?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर में अवस्फीति को कौन-सा कथन सबसे ठीक वर्णित करता है?",
+      "oe": [
+        "A supply shock such as crop failure or a global fuel disruption can raise prices while reducing output.",
+        "Disinflation means inflation is still positive but its rate is slowing down.",
+        "Demand restraint can help demand-driven inflation, while supply bottlenecks may also require logistics, production or targeted fiscal responses.",
+        "Multidimensional poverty considers overlapping deprivations such as health, education and living standards, not income alone."
+      ],
+      "oh": [
+        "फसल विफलता या वैश्विक ईंधन बाधा जैसा आपूर्ति झटका उत्पादन घटाते हुए कीमतें बढ़ा सकता है।",
+        "अवस्फीति में मुद्रास्फीति सकारात्मक रहती है पर उसकी दर धीमी होती है।",
+        "माँग घटाना माँग-जनित महँगाई में मदद कर सकता; आपूर्ति बाधा हेतु लॉजिस्टिक्स, उत्पादन या लक्षित राजकोषीय कदम भी चाहिए।",
+        "बहुआयामी गरीबी केवल आय नहीं, स्वास्थ्य, शिक्षा और जीवन स्तर के जुड़े अभाव भी देखती है।"
+      ],
+      "a": 1,
+      "e": "Disinflation means inflation is still positive but its rate is slowing down. The other three options are the defining statements of Supply shock, Policy response depends on cause and Multidimensional poverty, which are separate ideas and must not be interchanged with Disinflation.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_08",
+      "qe": "Which concept is defined by this line: \"Inflation is a sustained increase in the general price level that reduces the purchasing power of money over time.\"?",
+      "qh": "इस पंक्ति द्वारा किस अवधारणा की परिभाषा दी गई है: \"मुद्रास्फीति सामान्य कीमत स्तर की लगातार वृद्धि है जो समय के साथ पैसे की क्रय शक्ति घटाती है।\"?",
+      "oe": [
+        "Price stability and growth",
+        "Monetary Policy Committee",
+        "Inflation",
+        "Policy response depends on cause"
+      ],
+      "oh": [
+        "मूल्य स्थिरता एवं वृद्धि",
+        "मौद्रिक नीति समिति",
+        "मुद्रास्फीति",
+        "नीति प्रतिक्रिया कारण पर निर्भर"
+      ],
+      "a": 2,
+      "e": "This line defines Inflation. Inflation is a sustained increase in the general price level that reduces the purchasing power of money over time.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_09",
+      "qe": "Consider CPI vs WPI vs GDP Deflator. Which statement about Wholesale Price Index is correct?",
+      "qh": "CPI बनाम WPI बनाम GDP डिफ्लेटर पर विचार कीजिए। थोक मूल्य सूचकांक के बारे में कौन-सा कथन सही है?",
+      "oe": [
+        "Monetary transmission is the pass-through of policy-rate changes to bank lending, deposit rates, spending and inflation.",
+        "Place-of-supply rules determine whether a transaction is inter-State or intra-State and help identify the destination for GST.",
+        "WPI tracks price changes at the wholesale stage for a defined basket and is not the same as a household cost-of-living index.",
+        "A higher policy rate tends to make borrowing costlier and can moderate credit and demand over time."
+      ],
+      "oh": [
+        "मौद्रिक प्रसारण नीतिगत दर बदलाव का बैंक ऋण, जमा दर, खर्च और मुद्रास्फीति तक पहुँचना है।",
+        "आपूर्ति-स्थान नियम तय करते हैं कि लेन-देन अंतरराज्यीय है या राज्य के भीतर और GST गंतव्य बताते हैं।",
+        "WPI निर्धारित टोकरी की थोक स्तर की कीमतें देखता है; यह घरेलू जीवन-यापन सूचकांक जैसा नहीं।",
+        "ऊँची नीतिगत दर उधारी महँगी कर सकती और समय के साथ ऋण तथा माँग धीमी कर सकती है।"
+      ],
+      "a": 2,
+      "e": "WPI tracks price changes at the wholesale stage for a defined basket and is not the same as a household cost-of-living index. The other three options are the defining statements of Higher policy rate, Monetary transmission and Place of supply, which are separate ideas and must not be interchanged with Wholesale Price Index.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    },
+    {
+      "p_id": "cb_eco_2_inflation_and_price_indices_10",
+      "qe": "CPI vs WPI vs GDP Deflator asks you to keep Inflation rate and GDP deflator apart. Which statement describes only GDP deflator?",
+      "qh": "मुद्रास्फीति दर तथा GDP डिफ्लेटर में अंतर करते हुए, कौन-सा कथन केवल GDP डिफ्लेटर पर लागू होता है?",
+      "oe": [
+        "A central bank balances price stability with sustainable growth and financial stability, while recognizing trade-offs and lags.",
+        "The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output.",
+        "Decent work combines productive employment with fair income, rights, safety, social protection and voice.",
+        "Low and predictable inflation can be easier to plan around than volatile inflation, though rapid price rises still burden households."
+      ],
+      "oh": [
+        "केंद्रीय बैंक कीमत स्थिरता को टिकाऊ वृद्धि और वित्तीय स्थिरता के साथ संतुलित करता है; समझौतों और विलंब को मानकर।",
+        "GDP डिफ्लेटर नाममात्र और वास्तविक GDP की तुलना करता तथा घरेलू अंतिम उत्पादन की कीमतें दर्शाता है।",
+        "सम्मानजनक काम उत्पादक रोजगार के साथ उचित आय, अधिकार, सुरक्षा, सामाजिक संरक्षण और आवाज जोड़ता है।",
+        "कम और अनुमानित मुद्रास्फीति अस्थिर महँगाई से सँभालना आसान है, फिर भी तेज वृद्धि परिवारों पर भार डालती है।"
+      ],
+      "a": 1,
+      "e": "The GDP deflator compares nominal GDP with real GDP and reflects prices of domestically produced final output. This belongs to GDP deflator. The contrast is with Inflation rate, whose defining fact is: Inflation rate is the percentage change in a price index over a stated period, often year over year. The remaining options describe Price stability and growth, Moderate predictable inflation, Decent work.",
+      "topic_tag": "economy.indian_economy.inflation_and_prices"
+    }
+  ]
+}
