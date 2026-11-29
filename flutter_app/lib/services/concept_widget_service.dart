@@ -37,6 +37,21 @@ class ConceptWidgetService {
   /// How long a downloaded subtopic is trusted before it is fetched again.
   static const int cacheDays = 7;
 
+  /// The day the student first opened either concept widget. Shared by both so
+  /// the two pace together, exactly the way RealityTruthService anchors its
+  /// own journey. Written once, on first read.
+  static const String journeyStartKey = 'concept_widget_journey_start';
+
+  /// How each widget walks the index: Trap to Truth takes every topic in order,
+  /// Confusion Buster strides by five so the two cards never tease the same
+  /// subtopic on the same day. Both strides are coprime with 206, so each walk
+  /// visits every topic once before anything repeats.
+  static int stepFor(ConceptWidgetKind kind) =>
+      kind == ConceptWidgetKind.trapToTruth ? 1 : 5;
+
+  static int offsetFor(ConceptWidgetKind kind) =>
+      kind == ConceptWidgetKind.trapToTruth ? 0 : 3;
+
   /// Remembered language for both widgets, so the toggle set on one screen is
   /// still there on the next.
   static const String languageKey = 'concept_widget_language';
@@ -290,5 +305,52 @@ class ConceptWidgetService {
     } catch (error) {
       debugPrint('Concept widgets: could not clear seen ids ($error)');
     }
+  }
+
+  // ------------------------------------------------------------------
+  // day pacing
+  // ------------------------------------------------------------------
+
+  static Future<DateTime> _journeyStart() async {
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final stored = prefs.getInt(journeyStartKey);
+      if (stored != null) {
+        final stamp = DateTime.fromMillisecondsSinceEpoch(stored);
+        return DateTime(stamp.year, stamp.month, stamp.day);
+      }
+      await prefs.setInt(journeyStartKey, today.millisecondsSinceEpoch);
+    } catch (error) {
+      debugPrint('Concept widgets: journey start unavailable ($error)');
+    }
+    return today;
+  }
+
+  /// 1-based day of the student's concept journey. Day 1 is the day they first
+  /// opened either widget, so every install gets its own full run through the
+  /// pool instead of joining a global calendar mid-way.
+  static Future<int> journeyDay() async {
+    final start = await _journeyStart();
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    final day = today.difference(start).inDays + 1;
+    return day < 1 ? 1 : day;
+  }
+
+  /// The day-pacing for one widget over the given index: what is open today,
+  /// how much is unlocked, and which day each subtopic waits for.
+  static Future<ConceptJourney> journey(
+    ConceptWidgetKind kind,
+    ConceptIndex index,
+  ) async {
+    final day = await journeyDay();
+    return ConceptJourney(
+      index: index,
+      dayNumber: day,
+      step: stepFor(kind),
+      offset: offsetFor(kind),
+    );
   }
 }

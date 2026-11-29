@@ -11,9 +11,12 @@ import 'trap_to_truth_topic_screen.dart';
 ///
 /// One class serves both widgets because the index shape is identical — only
 /// the kind, the accent and the copy differ, and those come from [accentFor]
-/// and [taglineFor]. Nothing here is scored: the "4 / 26" counters come from a
-/// seen-marker, so a returning student sees what is left instead of an
-/// anonymous list of 206 topics.
+/// and [taglineFor].
+///
+/// Nothing here is a menu of everything. Topics unlock one a day from the
+/// student's first open, so this list shows the walk so far — unlocked rows
+/// open, later rows locked with the day they arrive — plus the seen-markers,
+/// which are the only thing these widgets remember about reading.
 class ConceptHubScreen extends StatefulWidget {
   const ConceptHubScreen({super.key, required this.kind});
 
@@ -70,6 +73,7 @@ class ConceptHubScreen extends StatefulWidget {
 
 class _ConceptHubScreenState extends State<ConceptHubScreen> {
   ConceptIndex _index = ConceptIndex.empty(ConceptWidgetKind.confusionBuster);
+  ConceptJourney? _journey;
   ConceptLanguage _language = ConceptLanguage.en;
   Set<String> _seen = <String>{};
   String? _subjectSlug;
@@ -87,11 +91,13 @@ class _ConceptHubScreenState extends State<ConceptHubScreen> {
   Future<void> _load() async {
     setState(() => _loading = true);
     final index = await ConceptWidgetService.loadIndex(widget.kind);
+    final journey = await ConceptWidgetService.journey(widget.kind, index);
     final language = await ConceptWidgetService.language();
     final seen = await ConceptWidgetService.seenIds(widget.kind);
     if (!mounted) return;
     setState(() {
       _index = index;
+      _journey = journey;
       _language = language;
       _seen = seen;
       _subjectSlug ??=
@@ -153,6 +159,13 @@ class _ConceptHubScreenState extends State<ConceptHubScreen> {
   @override
   Widget build(BuildContext context) {
     final subject = _subject;
+    final journey = _journey ??
+        ConceptJourney(
+          index: _index,
+          dayNumber: 0,
+          step: ConceptWidgetService.stepFor(widget.kind),
+          offset: ConceptWidgetService.offsetFor(widget.kind),
+        );
     return Scaffold(
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
       appBar: AppBar(
@@ -204,7 +217,7 @@ class _ConceptHubScreenState extends State<ConceptHubScreen> {
                           widget.kind,
                           _language,
                         ),
-                        total: _index.subtopicCount,
+                        journey: journey,
                         chapters: _index.chapterCount,
                         seen: _seen.length,
                       ),
@@ -240,6 +253,7 @@ class _ConceptHubScreenState extends State<ConceptHubScreen> {
                             chapter: chapter,
                             language: _language,
                             accent: _accent,
+                            journey: journey,
                             expanded: _expanded.contains(chapter.slug),
                             seenCount: _seenIn(chapter.subtopics),
                             seenIds: _seen,
@@ -275,7 +289,7 @@ class _SummaryCard extends StatelessWidget {
     required this.accent,
     required this.language,
     required this.tagline,
-    required this.total,
+    required this.journey,
     required this.chapters,
     required this.seen,
   });
@@ -283,14 +297,14 @@ class _SummaryCard extends StatelessWidget {
   final Color accent;
   final ConceptLanguage language;
   final String tagline;
-  final int total;
+  final ConceptJourney journey;
   final int chapters;
   final int seen;
 
   @override
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
-    final progress = total == 0 ? 0.0 : seen / total;
+    final progress = journey.progress;
     final isHi = language == ConceptLanguage.hi;
     return Container(
       padding: const EdgeInsets.all(16),
@@ -327,8 +341,14 @@ class _SummaryCard extends StatelessWidget {
           const SizedBox(height: 14),
           Row(
             children: <Widget>[
-              _Stat(value: '$total', label: isHi ? 'टॉपिक' : 'topics'),
-              _Stat(value: '$chapters', label: isHi ? 'अध्याय' : 'chapters'),
+              _Stat(
+                value: '${journey.dayNumber}',
+                label: isHi ? 'दिन' : 'day',
+              ),
+              _Stat(
+                value: '${journey.unlockedCount} / ${journey.totalDays}',
+                label: isHi ? 'खुले' : 'unlocked',
+              ),
               _Stat(value: '$seen', label: isHi ? 'देखे' : 'seen'),
             ],
           ),
@@ -468,6 +488,7 @@ class _ChapterCard extends StatelessWidget {
     required this.chapter,
     required this.language,
     required this.accent,
+    required this.journey,
     required this.expanded,
     required this.seenCount,
     required this.seenIds,
@@ -478,6 +499,7 @@ class _ChapterCard extends StatelessWidget {
   final ConceptChapter chapter;
   final ConceptLanguage language;
   final Color accent;
+  final ConceptJourney journey;
   final bool expanded;
   final int seenCount;
   final Set<String> seenIds;
@@ -488,6 +510,8 @@ class _ChapterCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final done = seenCount == chapter.count && chapter.count > 0;
+    final unlocked =
+        chapter.subtopics.where(journey.isUnlocked).length;
     return Container(
       margin: const EdgeInsets.only(bottom: 9),
       decoration: BoxDecoration(
@@ -541,8 +565,8 @@ class _ChapterCard extends StatelessWidget {
                         const SizedBox(height: 3),
                         Text(
                           language == ConceptLanguage.hi
-                              ? '${chapter.count} टॉपिक · $seenCount देखे'
-                              : '${chapter.count} topics · $seenCount seen',
+                              ? '$unlocked / ${chapter.count} खुले · $seenCount देखे'
+                              : '$unlocked / ${chapter.count} open · $seenCount seen',
                           style: TextStyle(
                             fontSize: 11.5,
                             fontWeight: FontWeight.w600,
@@ -577,6 +601,8 @@ class _ChapterCard extends StatelessWidget {
                       language: language,
                       accent: accent,
                       seen: seenIds.contains(subtopic.id),
+                      locked: !journey.isUnlocked(subtopic),
+                      unlockDay: journey.dayOf(subtopic),
                       onTap: () => onOpen(subtopic),
                     ),
                 ],
@@ -594,6 +620,8 @@ class _SubtopicRow extends StatelessWidget {
     required this.language,
     required this.accent,
     required this.seen,
+    required this.locked,
+    required this.unlockDay,
     required this.onTap,
   });
 
@@ -601,34 +629,45 @@ class _SubtopicRow extends StatelessWidget {
   final ConceptLanguage language;
   final Color accent;
   final bool seen;
+
+  /// Days are earned, not browsed: a topic that has not reached its day shows a
+  /// lock and its date instead of being tappable.
+  final bool locked;
+  final int unlockDay;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
+    final onSurface = Theme.of(context).colorScheme.onSurface;
     return InkWell(
       borderRadius: BorderRadius.circular(11),
-      onTap: onTap,
+      onTap: locked ? null : onTap,
       child: Container(
         margin: const EdgeInsets.only(top: 6),
         padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 10),
         decoration: BoxDecoration(
           color: isDark
-              ? Colors.white.withValues(alpha: 0.04)
-              : const Color(0xFFF8F6FD),
+              ? Colors.white.withValues(alpha: locked ? 0.02 : 0.04)
+              : locked
+                  ? const Color(0xFFFAFAFC)
+                  : const Color(0xFFF8F6FD),
           borderRadius: BorderRadius.circular(11),
         ),
         child: Row(
           children: <Widget>[
             Icon(
-              seen ? Icons.check_circle_rounded : Icons.radio_button_unchecked,
+              locked
+                  ? Icons.lock_rounded
+                  : seen
+                      ? Icons.check_circle_rounded
+                      : Icons.radio_button_unchecked,
               size: 16,
-              color: seen
-                  ? const Color(0xFF16A34A)
-                  : Theme.of(context)
-                      .colorScheme
-                      .onSurface
-                      .withValues(alpha: 0.28),
+              color: locked
+                  ? onSurface.withValues(alpha: 0.22)
+                  : seen
+                      ? const Color(0xFF16A34A)
+                      : onSurface.withValues(alpha: 0.28),
             ),
             const SizedBox(width: 10),
             Expanded(
@@ -640,13 +679,15 @@ class _SubtopicRow extends StatelessWidget {
                   fontSize: 13.2,
                   height: 1.32,
                   fontWeight: FontWeight.w600,
-                  color: Theme.of(context).colorScheme.onSurface,
+                  color: locked
+                      ? onSurface.withValues(alpha: 0.42)
+                      : onSurface,
                 ),
               ),
             ),
             const SizedBox(width: 8),
             Text(
-              '5 min',
+              locked ? 'Din $unlockDay' : '5 min',
               style: TextStyle(
                 fontSize: 10.5,
                 fontWeight: FontWeight.w700,

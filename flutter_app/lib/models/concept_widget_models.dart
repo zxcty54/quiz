@@ -663,3 +663,71 @@ class ConceptIndex {
     return null;
   }
 }
+
+/// Day-paced unlocking for one concept widget: exactly one topic a day, in the
+/// order this widget walks the index, so nobody ever faces a wall of 206 open
+/// topics.
+///
+/// Anchored on the day the student first opened either widget — the service
+/// stores that — the way RealityJourney anchors its own walk. When the pool
+/// runs out the cycle simply starts again: the day counter keeps growing and
+/// the unlock list stays complete.
+class ConceptJourney {
+  ConceptJourney({
+    required this.index,
+    required this.dayNumber,
+    required this.step,
+    required this.offset,
+  });
+
+  final ConceptIndex index;
+
+  /// 1-based: 1 on the first day, 2 the next, and so on without an upper cap.
+  final int dayNumber;
+
+  /// The stride this widget walks the index with, so the two widgets unlock
+  /// different topics on the same day.
+  final int step;
+  final int offset;
+
+  late final List<ConceptSubtopic> _order = List<ConceptSubtopic>.generate(
+    totalDays,
+    (day) => index.allSubtopics[_mod(day * step + offset, totalDays)],
+    growable: false,
+  );
+
+  late final Map<String, int> _dayById = <String, int>{
+    for (int day = 0; day < _order.length; day++) _order[day].id: day + 1,
+  };
+
+  /// How many days this widget's pool lasts. 206 today; if the corpus grows to
+  /// a topic a day for a year, this becomes 365 and nothing else changes.
+  int get totalDays => index.subtopicCount;
+
+  /// Topics open right now. Never exceeds [totalDays].
+  int get unlockedCount =>
+      dayNumber >= totalDays ? totalDays : (dayNumber < 1 ? 0 : dayNumber);
+
+  /// The topic this day's card teases and opens. Cycles once the pool ends.
+  ConceptSubtopic? get todaysPick =>
+      totalDays == 0 ? null : _order[_mod(dayNumber - 1, totalDays)];
+
+  /// Which day a subtopic unlocks, 1-based, or -1 when it is not in the index.
+  int dayOf(ConceptSubtopic subtopic) => _dayById[subtopic.id] ?? -1;
+
+  bool isUnlocked(ConceptSubtopic subtopic) {
+    final day = dayOf(subtopic);
+    return day > 0 && day <= dayNumber;
+  }
+
+  bool get isComplete => unlockedCount >= totalDays && totalDays > 0;
+
+  double get progress =>
+      totalDays == 0 ? 0 : unlockedCount / totalDays;
+
+  /// Which pass through the pool the student is on: 1 until the pool ends.
+  int get cycleNumber =>
+      totalDays == 0 ? 1 : ((dayNumber - 1) ~/ totalDays) + 1;
+}
+
+int _mod(int value, int span) => ((value % span) + span) % span;

@@ -20,8 +20,10 @@ import '../services/concept_widget_service.dart';
 /// the fetched file, and a failed fetch leaves the title, the counters and both
 /// buttons working.
 ///
-/// Neither card scores anything. The "N / 206 dekhe" bar is a seen-marker, and
-/// an answer tapped on the card is forgotten the moment the card scrolls away.
+/// Neither card scores anything, and neither hands out the whole library: the
+/// day counter and the bar come from the journey — one topic unlocks per day,
+/// from the student's first open — so the card teases today's topic only. An
+/// answer tapped on the card is forgotten the moment it scrolls away.
 class TrapToTruthTeaserCard extends StatefulWidget {
   const TrapToTruthTeaserCard({super.key, required this.isDarkMode});
 
@@ -33,14 +35,10 @@ class TrapToTruthTeaserCard extends StatefulWidget {
 
 class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
   _TeaserData? _data;
+  ConceptJourney? _journey;
   TrapToTruth? _payload;
   bool _loading = true;
   bool _fetchFailed = false;
-
-  /// The two widgets walk the same 206 topics on different strides, so they
-  /// never tease the same subtopic on the same day.
-  static const int _step = 1;
-  static const int _offset = 0;
 
   @override
   void initState() {
@@ -49,14 +47,17 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
   }
 
   Future<void> _boot() async {
-    final data = await _loadTeaserData(ConceptWidgetKind.trapToTruth);
+    final kind = ConceptWidgetKind.trapToTruth;
+    final data = await _loadTeaserData(kind);
+    final journey = await ConceptWidgetService.journey(kind, data.index);
     if (!mounted) return;
     setState(() {
       _data = data;
+      _journey = journey;
       _loading = false;
     });
 
-    final pick = _todaysPick(data.index, _step, _offset);
+    final pick = journey.todaysPick;
     if (pick == null) return;
     final payload = await ConceptWidgetService.fetchTrapToTruth(pick);
     if (!mounted) return;
@@ -93,8 +94,11 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
   @override
   Widget build(BuildContext context) {
     final data = _data;
-    if (_loading || data == null) return const SizedBox.shrink();
-    final pick = _todaysPick(data.index, _step, _offset);
+    final journey = _journey;
+    if (_loading || data == null || journey == null) {
+      return const SizedBox.shrink();
+    }
+    final pick = journey.todaysPick;
     if (pick == null) return const SizedBox.shrink();
 
     final payload = _payload;
@@ -126,8 +130,8 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
       title: pick.title(data.language),
       structureLine: '2 trap  •  topic clear  •  8 rapid  •  5 min',
       middle: middle,
+      journey: journey,
       seenCount: data.seen.length,
-      total: data.index.subtopicCount,
       seenToday: data.seen.contains(pick.id),
       primaryLabel: 'Topic clear karein',
       onPrimary: () async {
@@ -159,15 +163,13 @@ class ConfusionBusterTeaserCard extends StatefulWidget {
 
 class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
   _TeaserData? _data;
+  ConceptJourney? _journey;
   bool _loading = true;
 
   bool _revealed = false;
   bool _fetching = false;
   bool _fetchFailed = false;
   String? _revealLine;
-
-  static const int _step = 5;
-  static const int _offset = 3;
 
   @override
   void initState() {
@@ -176,10 +178,13 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
   }
 
   Future<void> _boot() async {
-    final data = await _loadTeaserData(ConceptWidgetKind.confusionBuster);
+    final kind = ConceptWidgetKind.confusionBuster;
+    final data = await _loadTeaserData(kind);
+    final journey = await ConceptWidgetService.journey(kind, data.index);
     if (!mounted) return;
     setState(() {
       _data = data;
+      _journey = journey;
       _loading = false;
     });
   }
@@ -216,8 +221,11 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
   @override
   Widget build(BuildContext context) {
     final data = _data;
-    if (_loading || data == null) return const SizedBox.shrink();
-    final pick = _todaysPick(data.index, _step, _offset);
+    final journey = _journey;
+    if (_loading || data == null || journey == null) {
+      return const SizedBox.shrink();
+    }
+    final pick = journey.todaysPick;
     if (pick == null) return const SizedBox.shrink();
 
     return _TeaserChrome(
@@ -242,8 +250,8 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
               busy: _fetching,
               onTap: () => _reveal(pick),
             ),
+      journey: journey,
       seenCount: data.seen.length,
-      total: data.index.subtopicCount,
       seenToday: data.seen.contains(pick.id),
       primaryLabel: 'Farak padhein',
       onPrimary: () async {
@@ -284,19 +292,6 @@ Future<_TeaserData> _loadTeaserData(ConceptWidgetKind kind) async {
   final seen = await ConceptWidgetService.seenIds(kind);
   return _TeaserData(index: index, language: language, seen: seen);
 }
-
-/// Stable for the whole day, different tomorrow.
-ConceptSubtopic? _todaysPick(ConceptIndex index, int step, int offset) {
-  final all = index.allSubtopics;
-  if (all.isEmpty) return null;
-  final now = DateTime.now();
-  final epochDay = DateTime.utc(now.year, now.month, now.day)
-      .difference(DateTime.utc(2024))
-      .inDays;
-  return all[_mod(epochDay * step + offset, all.length)];
-}
-
-int _mod(int value, int span) => ((value % span) + span) % span;
 
 String _subjectOf(ConceptIndex index, ConceptSubtopic pick) {
   final location = index.locationOf(pick.id);
@@ -386,8 +381,8 @@ class _TeaserChrome extends StatelessWidget {
     required this.title,
     required this.structureLine,
     required this.middle,
+    required this.journey,
     required this.seenCount,
-    required this.total,
     required this.seenToday,
     required this.primaryLabel,
     required this.onPrimary,
@@ -401,8 +396,8 @@ class _TeaserChrome extends StatelessWidget {
   final String title;
   final String structureLine;
   final Widget middle;
+  final ConceptJourney journey;
   final int seenCount;
-  final int total;
   final bool seenToday;
   final String primaryLabel;
   final Future<void> Function() onPrimary;
@@ -499,7 +494,7 @@ class _TeaserChrome extends StatelessWidget {
                 alignment: Alignment.topCenter,
                 child: middle,
               ),
-              _progressRow(seenCount, total, seenToday),
+              _progressRow(journey, seenCount, seenToday),
               const SizedBox(height: 11),
               Row(
                 children: <Widget>[
@@ -507,7 +502,7 @@ class _TeaserChrome extends StatelessWidget {
                     child: _primaryButton(primaryLabel, onPrimary),
                   ),
                   const SizedBox(width: 8),
-                  _ghostButton('Sab $total topics', onBrowse),
+                  _ghostButton('Journey', onBrowse),
                 ],
               ),
             ],
@@ -518,8 +513,10 @@ class _TeaserChrome extends StatelessWidget {
   }
 }
 
-Widget _progressRow(int seenCount, int total, bool seenToday) {
-  final progress = total == 0 ? 0.0 : seenCount / total;
+/// The journey read-out: which day of the walk the student is on, how many
+/// topics that has unlocked, and how far through the pool that is.
+Widget _progressRow(ConceptJourney journey, int seenCount, bool seenToday) {
+  final total = journey.totalDays;
   return Padding(
     padding: const EdgeInsets.only(top: 12),
     child: Column(
@@ -528,7 +525,9 @@ Widget _progressRow(int seenCount, int total, bool seenToday) {
         Row(
           children: <Widget>[
             Text(
-              '$seenCount / $total dekhe',
+              journey.isComplete
+                  ? 'DIN ${journey.dayNumber} · cycle ${journey.cycleNumber}'
+                  : 'DIN ${journey.dayNumber} / $total',
               style: TextStyle(
                 fontSize: 9.5,
                 fontWeight: FontWeight.w900,
@@ -537,22 +536,21 @@ Widget _progressRow(int seenCount, int total, bool seenToday) {
               ),
             ),
             const Spacer(),
-            if (seenToday)
-              Text(
-                'Yeh padh chuke ✓',
-                style: TextStyle(
-                  fontSize: 9.5,
-                  fontWeight: FontWeight.w800,
-                  color: Colors.white.withValues(alpha: 0.9),
-                ),
+            Text(
+              seenToday ? 'Yeh padh chuke ✓' : '$seenCount dekhe',
+              style: TextStyle(
+                fontSize: 9.5,
+                fontWeight: FontWeight.w800,
+                color: Colors.white.withValues(alpha: 0.9),
               ),
+            ),
           ],
         ),
         const SizedBox(height: 5),
         ClipRRect(
           borderRadius: BorderRadius.circular(4),
           child: LinearProgressIndicator(
-            value: progress,
+            value: journey.progress,
             minHeight: 4,
             backgroundColor: Colors.white.withValues(alpha: 0.22),
             valueColor: AlwaysStoppedAnimation<Color>(
