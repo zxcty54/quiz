@@ -156,7 +156,13 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
     return _TeaserChrome(
       accent: _accentFor(ConceptWidgetKind.trapToTruth),
       isDarkMode: widget.isDarkMode,
-      eyebrow: '🪤  TRAP TO TRUTH',
+      icon: '🪤',
+      widgetName: 'Trap to Truth',
+      widgetBlurb: data.language == ConceptLanguage.hi
+          ? 'परीक्षा के ट्रैप: पहले वही गलतफ़हमी, फिर उसका सच'
+          : 'Exam ke traps: pehle wahi galat fehmi, phir uska sach',
+      topicLabel:
+          data.language == ConceptLanguage.hi ? 'आज का टॉपिक' : 'AAJ KA TOPIC',
       chip: _subjectOf(data.index, pick),
       title: pick.title(data.language),
       structureLine: '2 trap  •  topic clear  •  8 rapid  •  5 min',
@@ -261,7 +267,13 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
     return _TeaserChrome(
       accent: _accentFor(ConceptWidgetKind.confusionBuster),
       isDarkMode: widget.isDarkMode,
-      eyebrow: '⚖️  CONFUSION BUSTER',
+      icon: '⚖️',
+      widgetName: 'Confusion Buster',
+      widgetBlurb: data.language == ConceptLanguage.hi
+          ? 'मिलते-जुलते कॉन्सेप्ट का साइड-बाय-साइड फ़र्क़, एक नज़र में'
+          : 'Milte-julte concepts ka side-by-side farq, ek nazar me',
+      topicLabel:
+          data.language == ConceptLanguage.hi ? 'आज का टॉपिक' : 'AAJ KA TOPIC',
       chip: _subjectOf(data.index, pick),
       title: pick.title(data.language),
       structureLine: 'X vs Y  •  table  •  exceptions  •  10 drill  •  5 min',
@@ -407,14 +419,19 @@ String _payoffLine(String text) {
   return _cap(parts.take(2).join(' '), 230);
 }
 
-/// The card shell both teasers share: gradient, eyebrow, today's title, the
-/// structure line, whatever the widget puts in the middle, the seen counter and
-/// the two buttons.
+/// The card shell both teasers share: gradient, a Know-Your-Bihar style
+/// heading (icon tile + the widget's own name + one line saying what the
+/// widget IS, so the first glance answers "ye kis bare me hai"), then today's
+/// topic under an AAJ KA TOPIC label, the structure line, whatever the widget
+/// puts in the middle, the seen counter and the primary button.
 class _TeaserChrome extends StatelessWidget {
   const _TeaserChrome({
     required this.accent,
     required this.isDarkMode,
-    required this.eyebrow,
+    required this.icon,
+    required this.widgetName,
+    required this.widgetBlurb,
+    required this.topicLabel,
     required this.chip,
     required this.title,
     required this.structureLine,
@@ -428,7 +445,10 @@ class _TeaserChrome extends StatelessWidget {
 
   final Color accent;
   final bool isDarkMode;
-  final String eyebrow;
+  final String icon;
+  final String widgetName;
+  final String widgetBlurb;
+  final String topicLabel;
   final String chip;
   final String title;
   final String structureLine;
@@ -468,17 +488,49 @@ class _TeaserChrome extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
               Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
-                  Text(
-                    eyebrow,
-                    style: TextStyle(
-                      fontSize: 9.5,
-                      fontWeight: FontWeight.w900,
-                      letterSpacing: 0.9,
-                      color: Colors.white.withValues(alpha: 0.92),
+                  Container(
+                    width: 40,
+                    height: 40,
+                    decoration: BoxDecoration(
+                      color: Colors.white.withValues(alpha: 0.18),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: Center(
+                      child: Text(
+                        icon,
+                        style: const TextStyle(fontSize: 20),
+                      ),
                     ),
                   ),
-                  const Spacer(),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: <Widget>[
+                        Text(
+                          widgetName,
+                          style: const TextStyle(
+                            fontSize: 19,
+                            fontWeight: FontWeight.w900,
+                            letterSpacing: -0.3,
+                            color: Colors.white,
+                          ),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          widgetBlurb,
+                          style: TextStyle(
+                            fontSize: 11,
+                            fontWeight: FontWeight.w700,
+                            height: 1.3,
+                            color: Colors.white.withValues(alpha: 0.9),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
                   if (chip.isNotEmpty)
                     Container(
                       padding: const EdgeInsets.symmetric(
@@ -500,13 +552,23 @@ class _TeaserChrome extends StatelessWidget {
                     ),
                 ],
               ),
-              const SizedBox(height: 9),
+              const SizedBox(height: 10),
+              Text(
+                topicLabel,
+                style: TextStyle(
+                  fontSize: 9.5,
+                  fontWeight: FontWeight.w900,
+                  letterSpacing: 0.9,
+                  color: Colors.white.withValues(alpha: 0.82),
+                ),
+              ),
+              const SizedBox(height: 3),
               Text(
                 title,
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(
-                  fontSize: 16,
+                  fontSize: 15,
                   fontWeight: FontWeight.w900,
                   height: 1.28,
                   letterSpacing: -0.3,
