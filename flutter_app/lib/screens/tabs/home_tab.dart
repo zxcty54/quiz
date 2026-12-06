@@ -10,7 +10,6 @@ import '../../widgets/know_your_bihar_widget.dart';
 import '../../widgets/district_top_leaderboard_widget.dart';
 import '../../widgets/challenge_card_widget.dart';
 import '../../widgets/due_revision_card.dart';
-import '../../widgets/reality_truth_teaser_card.dart';
 import '../../widgets/concept_teaser_card.dart';
 import '../../widgets/home_greeting_header.dart';
 import '../../widgets/promo_banner_carousel.dart';
@@ -110,10 +109,16 @@ class _HomeTabState extends State<HomeTab> {
             _buildLearnPreviewCard(context),
             const SizedBox(height: 18),
 
-            // 2C. AAJ KA REALITY CHECK ("Reality Truth" - 800 topics ka index
-            // bundled hai, poori jaanch content_base se aati hai)
-            RealityTruthTeaserCard(isDarkMode: widget.isDarkMode),
-            const SizedBox(height: 18),
+            // 2C. AAJ KA REALITY CHECK — retired (user, 12 Oct 2026): pehle
+            // home slot gaya, phir poora widget code (teaser card, hub +
+            // topic screens, model, service) aur bundled artwork bhi. Sirf
+            // content JSON bacha hai, APK se bahar rakha gaya (science
+            // stories wale pattern par): content/reality_truth/
+            // reality_truth_cards.json
+            // Wapas launch karna ho to code commit 5968c7f me milega, e.g.
+            //   git show 5968c7f:flutter_app/lib/widgets/reality_truth_teaser_card.dart
+            // artwork content_base se dobara bundle hoga; phir import + line:
+            //   RealityTruthTeaserCard(isDarkMode: widget.isDarkMode),
 
             // 2D. TRAP TO TRUTH (fast-track concept widget #1: pehle 2 trap
             // question, phir topic clear, phir 8 rapid fire). Index bundled hai,
