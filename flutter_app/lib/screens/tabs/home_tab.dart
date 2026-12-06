@@ -10,7 +10,6 @@ import '../../widgets/know_your_bihar_widget.dart';
 import '../../widgets/district_top_leaderboard_widget.dart';
 import '../../widgets/challenge_card_widget.dart';
 import '../../widgets/due_revision_card.dart';
-import '../../widgets/reality_truth_teaser_card.dart';
 import '../../widgets/concept_teaser_card.dart';
 import '../../widgets/home_greeting_header.dart';
 import '../../widgets/promo_banner_carousel.dart';
@@ -110,10 +109,12 @@ class _HomeTabState extends State<HomeTab> {
             _buildLearnPreviewCard(context),
             const SizedBox(height: 18),
 
-            // 2C. AAJ KA REALITY CHECK ("Reality Truth" - 800 topics ka index
-            // bundled hai, poori jaanch content_base se aati hai)
-            RealityTruthTeaserCard(isDarkMode: widget.isDarkMode),
-            const SizedBox(height: 18),
+            // 2C. AAJ KA REALITY CHECK — home feed se jaan-boojh kar hataya
+            // (user, 12 Oct 2026): widget future me wapas lagane ke liye
+            // poora zinda hai (model, service, hub + topic screens, teaser
+            // card, bundled index aur 31 artwork files). Sirf home slot gaya.
+            // Wapas lane ke liye import lauta kar ye line yahan jod dena:
+            //   RealityTruthTeaserCard(isDarkMode: widget.isDarkMode),
 
             // 2D. TRAP TO TRUTH (fast-track concept widget #1: pehle 2 trap
             // question, phir topic clear, phir 8 rapid fire). Index bundled hai,
