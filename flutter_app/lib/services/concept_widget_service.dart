@@ -10,7 +10,8 @@ import '../models/concept_widget_models.dart';
 /// The bundled subject index plus the full subtopic files behind it, for both
 /// concept widgets.
 ///
-/// Same split and same delivery path as RealityTruthService: the index
+/// Same split and same delivery path the retired reality-check widget used:
+/// the index
 /// (`subjects.json`, ~135 KB each) ships inside the APK so the home teaser and
 /// the hub render on a first launch with no network at all, while the opened
 /// subtopic (~17 KB) is fetched from the public `zxcty54/content_base`
@@ -38,8 +39,8 @@ class ConceptWidgetService {
   static const int cacheDays = 7;
 
   /// The day the student first opened either concept widget. Shared by both so
-  /// the two pace together, exactly the way RealityTruthService anchors its
-  /// own journey. Written once, on first read.
+  /// the two pace together, the way the retired reality-check widget anchored
+  /// its own journey. Written once, on first read.
   static const String journeyStartKey = 'concept_widget_journey_start';
 
   /// How each widget walks the index: Trap to Truth takes every topic in order,
