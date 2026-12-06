@@ -415,7 +415,8 @@ write in this service should be checked twice.
 - **Reality Check retired** (content safe): pehle home slot gaya, phir user ke
   kahne par poora widget code delete — teaser card, hub + topic screens, model,
   service — aur bundled 31 artwork webp + pubspec ki asset line bhi. Sirf
-  content JSON bacha: `assets/data/reality_truth_cards.json` (700,745 B).
+  content JSON bacha, APK se bahar: `flutter_app/content/reality_truth/
+  reality_truth_cards.json` (700,745 B).
   Poora code commit `5968c7f` me wapas mil sakta hai; revive steps home_tab ke
   comment me likhe hain.
 - **KYB-jaisa heading dono concept cards par:** pehle card ka hero text *aaj ka

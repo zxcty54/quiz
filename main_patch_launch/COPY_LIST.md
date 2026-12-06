@@ -139,8 +139,10 @@ workflow ise gracefully handle karta hai: secret `GOOGLE_SERVICES_JSON_BASE64`
 Is branch par reality widget ka poora code hataya gaya hai: teaser card, hub +
 topic screens, model, service — aur bundled 31 artwork `.webp` + pubspec ki
 asset line bhi. Jo bacha hai wo sirf content hai:
-`flutter_app/assets/data/reality_truth_cards.json` (700,745 B), future use ke
-liye dono branches par.
+`flutter_app/content/reality_truth/reality_truth_cards.json` (700,745 B) —
+science-stories wale pattern par APK se bahar, git me safe. Main par JSON
+abhi `assets/data/` me bundled hai; wahan bhi isi jagah move kar sakte ho
+(APK se 700 KB kam) ya wahin chhod sakte ho, dono me code ko farq nahi padta.
 
 Main par abhi bhi wo 5 dart files + 31 webp + pubspec line maujood hain. Jab
 aap section 1B wala naya `home_tab.dart` main par lagayenge, wo code dead ho

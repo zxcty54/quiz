@@ -112,7 +112,9 @@ class _HomeTabState extends State<HomeTab> {
             // 2C. AAJ KA REALITY CHECK — retired (user, 12 Oct 2026): pehle
             // home slot gaya, phir poora widget code (teaser card, hub +
             // topic screens, model, service) aur bundled artwork bhi. Sirf
-            // content JSON bacha hai: assets/data/reality_truth_cards.json
+            // content JSON bacha hai, APK se bahar rakha gaya (science
+            // stories wale pattern par): content/reality_truth/
+            // reality_truth_cards.json
             // Wapas launch karna ho to code commit 5968c7f me milega, e.g.
             //   git show 5968c7f:flutter_app/lib/widgets/reality_truth_teaser_card.dart
             // artwork content_base se dobara bundle hoga; phir import + line:
