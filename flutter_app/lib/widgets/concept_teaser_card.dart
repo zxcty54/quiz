@@ -25,7 +25,7 @@ import '../services/concept_widget_service.dart';
 /// day counter and the bar come from the journey — one topic unlocks per day,
 /// from the student's first open — so the card teases today's topic only. An
 /// answer tapped on the card is forgotten the moment it scrolls away.
-/// Confusion Buster reads as indigo, Trap to Truth as burnt orange; the topic
+/// Confusion Buster reads as violet, Trap to Truth as teal; the topic
 /// screens own those colours, so the cards ask them rather than keeping a copy.
 Color _accentFor(ConceptWidgetKind kind) =>
     kind == ConceptWidgetKind.trapToTruth
@@ -161,11 +161,11 @@ class _TrapToTruthTeaserCardState extends State<TrapToTruthTeaserCard> {
       widgetBlurb: data.language == ConceptLanguage.hi
           ? 'परीक्षा के ट्रैप: पहले वही गलतफ़हमी, फिर उसका सच'
           : 'Exam ke traps: pehle wahi galat fehmi, phir uska sach',
-      topicLabel:
-          data.language == ConceptLanguage.hi ? 'आज का टॉपिक' : 'AAJ KA TOPIC',
+      topicLabel: '',
       chip: _subjectOf(data.index, pick),
-      title: pick.title(data.language),
-      structureLine: '2 trap  •  topic clear  •  8 rapid  •  5 min',
+      title: '',
+      structureLine: '',
+      showJourneyRow: false,
       middle: middle,
       journey: journey,
       rightLabel: _rightLabel(data, pick),
@@ -269,14 +269,13 @@ class _ConfusionBusterTeaserCardState extends State<ConfusionBusterTeaserCard> {
       isDarkMode: widget.isDarkMode,
       icon: '⚖️',
       widgetName: 'Confusion Buster',
-      widgetBlurb: data.language == ConceptLanguage.hi
-          ? 'मिलते-जुलते कॉन्सेप्ट का साइड-बाय-साइड फ़र्क़, एक नज़र में'
-          : 'Milte-julte concepts ka side-by-side farq, ek nazar me',
+      widgetBlurb: '',
       topicLabel:
           data.language == ConceptLanguage.hi ? 'आज का टॉपिक' : 'AAJ KA TOPIC',
       chip: _subjectOf(data.index, pick),
       title: pick.title(data.language),
       structureLine: 'X vs Y  •  table  •  exceptions  •  10 drill  •  5 min',
+      showJourneyRow: true,
       middle: _revealed
           ? _LineBlock(
               tag: _fetchFailed ? 'ABHI NAHI MILA' : 'EK LINE MEIN FARAK',
@@ -439,6 +438,7 @@ class _TeaserChrome extends StatelessWidget {
     required this.journey,
     required this.rightLabel,
     required this.streakDays,
+    required this.showJourneyRow,
     required this.primaryLabel,
     required this.onPrimary,
   });
@@ -456,6 +456,10 @@ class _TeaserChrome extends StatelessWidget {
   final ConceptJourney journey;
   final String rightLabel;
   final int streakDays;
+
+  /// The DIN n / 206 + streak + seen/mastered row. Trap to Truth hides it:
+  /// that card wants the question to be the whole card, not a dashboard.
+  final bool showJourneyRow;
   final String primaryLabel;
   final Future<void> Function() onPrimary;
 
@@ -518,8 +522,9 @@ class _TeaserChrome extends StatelessWidget {
                             color: Colors.white,
                           ),
                         ),
-                        const SizedBox(height: 2),
-                        Text(
+                        if (widgetBlurb.isNotEmpty) ...<Widget>[
+                          const SizedBox(height: 2),
+                          Text(
                           widgetBlurb,
                           style: TextStyle(
                             fontSize: 11,
@@ -527,7 +532,8 @@ class _TeaserChrome extends StatelessWidget {
                             height: 1.3,
                             color: Colors.white.withValues(alpha: 0.9),
                           ),
-                        ),
+                          ),
+                        ],
                       ],
                     ),
                   ),
@@ -552,7 +558,8 @@ class _TeaserChrome extends StatelessWidget {
                     ),
                 ],
               ),
-              const SizedBox(height: 10),
+              const SizedBox(height: 11),
+              if (title.isNotEmpty) ...<Widget>[
               Text(
                 topicLabel,
                 style: TextStyle(
@@ -576,23 +583,26 @@ class _TeaserChrome extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 6),
-              Text(
-                structureLine,
-                style: TextStyle(
-                  fontSize: 10,
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: 0.2,
-                  color: Colors.white.withValues(alpha: 0.84),
+              ],
+              if (structureLine.isNotEmpty) ...<Widget>[
+                Text(
+                  structureLine,
+                  style: TextStyle(
+                    fontSize: 10,
+                    fontWeight: FontWeight.w700,
+                    letterSpacing: 0.2,
+                    color: Colors.white.withValues(alpha: 0.84),
+                  ),
                 ),
-              ),
-              const SizedBox(height: 11),
+                const SizedBox(height: 9),
+              ],
               AnimatedSize(
                 duration: const Duration(milliseconds: 240),
                 curve: Curves.easeOutCubic,
                 alignment: Alignment.topCenter,
                 child: middle,
               ),
-              _progressRow(journey, rightLabel, streakDays),
+              if (showJourneyRow) _progressRow(journey, rightLabel, streakDays),
               const SizedBox(height: 11),
               SizedBox(
                 width: double.infinity,
@@ -969,10 +979,10 @@ class _TrapQuestionBlockState extends State<_TrapQuestionBlock> {
           Text(
             stem,
             style: TextStyle(
-              fontSize: 11.8,
-              fontWeight: FontWeight.w700,
-              height: 1.5,
-              color: Colors.white.withValues(alpha: 0.98),
+              fontSize: 13.4,
+              fontWeight: FontWeight.w800,
+              height: 1.45,
+              color: Colors.white,
             ),
           ),
           const SizedBox(height: 9),
@@ -1000,7 +1010,7 @@ class _TrapQuestionBlockState extends State<_TrapQuestionBlock> {
     if (_answered) {
       if (isAnswer) {
         background = Colors.white;
-        text = const Color(0xFF7C2D12);
+        text = const Color(0xFF115E59);
         mark = Icons.check_circle_rounded;
       } else if (isPicked) {
         background = Colors.white.withValues(alpha: 0.32);
