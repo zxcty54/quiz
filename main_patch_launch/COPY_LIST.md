@@ -39,6 +39,25 @@ GitHub web se karna ho to ye 2 raw URLs download karke
 - `https://raw.githubusercontent.com/zxcty54/quiz/arena/203fc61a-quiz/flutter_app/assets/data/confusion_buster_index.json`
 - `https://raw.githubusercontent.com/zxcty54/quiz/arena/203fc61a-quiz/flutter_app/assets/data/trap_to_truth_index.json`
 
+## 1B. ZAROORI agar home feed mere branch jaisa chahiye — 2 files
+
+| file | kya badla |
+| --- | --- |
+| `flutter_app/lib/screens/tabs/home_tab.dart` | Reality Check card home se hata (content repo me zinda hai; wapas lane ki line comment me likhi hai) |
+| `flutter_app/lib/widgets/concept_teaser_card.dart` | dono concept cards ka naya KYB-style heading (icon tile + widget ka naam + ek line jo batati hai widget kya hai; topic `AAJ KA TOPIC` label ke neeche) |
+
+Main par abhi purana home_tab hai, yaani Reality Check card wahan dikhta rahega
+aur headings purani rahengi. Dono files byte-for-byte replace karo:
+
+```bash
+git archive origin/arena/203fc61a-quiz \
+  flutter_app/lib/screens/tabs/home_tab.dart \
+  flutter_app/lib/widgets/concept_teaser_card.dart | tar -x
+```
+
+GitHub web se: har file ko branch `arena/203fc61a-quiz` par kholo → **Copy raw
+file** → main par usi path wali file me paste → Commit to main.
+
 ## 2. ZAROORI — splash par MT logo (koi ek rasta)
 
 **Rasta A (recommended, koi copy nahi):**
