@@ -431,3 +431,14 @@ write in this service should be checked twice.
     me" / HI: "मिलते-जुलते कॉन्सेप्ट का साइड-बाय-साइड फ़र्क़, एक नज़र में"
   Widget names brand ki tarah English me hi rehte hain dono languages me
   (jaise "Know Your Bihar"), matlab description line me nikalta hai.
+
+- **Card cleanup round 2 (user, 12 Oct 2026 raat):** Trap to Truth card se
+  `AAJ KA TOPIC` label, aaj ka topic title, structure line aur DIN n / 206
+  progress row sab hataye — card ab heading ke seedhe baad trap sawaal
+  dikhata hai (stem 13.4px w800, pehle 11.8px w700), user seedha sawaal padhe.
+  Confusion Buster me sirf "milte-julte" wali blurb line hati; uska topic
+  title + progress row barkarar (reveal block me naam chhupe hote hain, title
+  batata hai kaunsa pair hai). Naye rang: TTT teal `0xFF0D9488`, CB violet
+  `0xFF7C3AED` (pehle burnt orange / indigo); answer-chip ka text dark teal.
+  Seen/mastered marker aur streak ab sirf CB card + mastery card par dikhte
+  hain, TTT card par nahi.

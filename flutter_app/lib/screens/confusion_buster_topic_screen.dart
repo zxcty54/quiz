@@ -21,7 +21,7 @@ class ConfusionBusterTopicScreen extends StatefulWidget {
 
   /// Confusion Buster reads as indigo; Trap to Truth as burnt orange, so the
   /// two widgets never look like the same screen in a different colour.
-  static const Color accent = Color(0xFF4F46E5);
+  static const Color accent = Color(0xFF7C3AED);
 
   @override
   State<ConfusionBusterTopicScreen> createState() =>
