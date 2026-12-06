@@ -1,0 +1,373 @@
+[
+  {
+    "day": 46,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Physics",
+    "card": {
+      "title": "Light ke liye bhi medium chahiye tha — to Earth ki harkat kyun nahi dikhi?",
+      "hook": "1887 mein Michelson aur Morley ne light do raaston pe bheji aur setup ghumaaya. Jo shift milni chahiye thi, wo nahi mili — Earth ki movement ka koi asar nahi dikha.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Sound ko chalne ke liye hawa chahiye. 19th century mein light bhi ek wave maani jaati thi — to sawaal bana: vacuum mein light kis cheez mein chalti hai? Jawab mein ek invisible medium imagine kiya gaya, luminiferous ether.",
+      "central_question": "Kya light ko chalne ke liye koi invisible medium chahiye — aur agar hai, to Earth ki movement dikhegi?",
+      "explanation": [
+        {
+          "heading": "Problem: wave bina medium ke kaise chalegi",
+          "text": "Sound jaisi waves ko chalne ke liye kisi medium ki zaroorat hoti hai — hawa, paani ya koi solid. 19th century mein light ko bhi wave samjha jaata tha, aur waves ka ye behaviour ek obvious sawaal khada karta tha: vacuum mein light kis cheez ke through chalti hai? Isi ka jawab dene ke liye kai scientists ne luminiferous ether naam ka ek invisible medium imagine kiya jo poore space mein bhara ho."
+        },
+        {
+          "heading": "Agar ether hai, to uski hawa chalni chahiye",
+          "text": "Earth space mein move karti hai. Agar ether jagah-jagah bhara hua hai aur Earth uske through guzar rahi hai, to Earth par baithe observer ko ek tarah ki 'ether wind' mehsoos honi chahiye — jaise chalti gaadi mein hawa ka pressure alag directions mein alag lagta hai. Iska matlab: alag directions mein light ko travel karne mein thoda farq aana chahiye. Ye farq chhota hota, par naapa ja sakta tha."
+        },
+        {
+          "heading": "1887 ka test: interferometer",
+          "text": "Albert Michelson aur Edward Morley ne ek light beam ko do paths mein split kiya aur wapas combine kiya. Combine hone par waves interference pattern banati hain — light waves ek doosre ko strengthen ya weaken kar sakti hain, aur ye pattern bahut chhote travel-time differences ko bhi dikha deta hai. Setup ko rotate karke unhone wahi directional shift dhoondhi jo ether wind se aani chahiye thi."
+        },
+        {
+          "heading": "Jo mila: expected shift nahi",
+          "text": "Experiment mein simple ether-wind model ka predicted effect convincing tarah detect nahi hua. Ise 'null result' kehte hain. Iska matlab ye nahi ki instrument ne kuch bhi measure nahi kiya — matlab ye hai ki jo specific shift predict ki gayi thi, wo nahi mili. Ek bahut sensitive measurement ne ek prediction ko fail hote dikhaya, aur wo failure khud ek result thi."
+        },
+        {
+          "heading": "Ek experiment ne sab khatm nahi kiya",
+          "text": "Null result ne simple stationary ether picture ko challenge kiya, aur light aur motion ki theories ko dobara sochne par majboor kiya. Par ek experiment logically har imaginable ether model ko eliminate nahi karta — kuch logon ne model ko bachane ke liye use adjust karne ki koshish ki. Aage chalkar doosre evidence aur relativity ne bhi important role play kiya. Isi wajah se is kahani ko 'ek experiment ne ether ko maar diya' kehna oversimplify karna hai."
+        },
+        {
+          "heading": "Sabak: fail hui prediction bhi data hai",
+          "text": "Michelson-Morley experiment ka lesson ye hai ki sensitive measurement se prediction ka fail hona scientific progress ka hissa hai. Physics mein kai bade raaste tab khule jab koi expected signal nahi mila. Aaj bhi experiments design karte waqt ye socha jaata hai ki 'agar kuch na mile to wo kya batayega' — kyunki absence of signal ko bhi interpret kiya ja sakta hai, basharte instrument ki sensitivity known ho."
+        }
+      ],
+      "real_world_connection": "Modern communication, optics aur fibre networks electromagnetic waves ki physics par tike hain — wahi physics jiska raasta is null result se saaf hua. Aur 'kuch na milna bhi ek result hai' wahi logic hai jisse aaj dark matter searches interpret ki jaati hain.",
+      "reality_check": {
+        "established": "Michelson-Morley ka null result documented hai aur usne stationary ether picture ko challenge kiya.",
+        "misconception": "Ek experiment ne ether ke har imaginable version ko independently rule out nahi kiya; baaki evidence bhi chahiye tha."
+      },
+      "status": "Proven: the null result is documented; it did not kill every ether model",
+      "sources": [
+        {
+          "title": "APS — November 1887: Michelson and the luminiferous ether",
+          "url": "https://www.aps.org/apsnews/2007/11/november-1887-michelson-uminiferous-ether"
+        }
+      ]
+    }
+  },
+  {
+    "day": 47,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Biology",
+    "card": {
+      "title": "Jab atmosphere mein pehli baar oxygen badhi, to wo kis ke liye zeher thi?",
+      "hook": "2.4 billion saal pehle atmosphere mein oxygen ki badi rise hui. Aaj hum usi pe zinda hain. Jo organisms use bardasht nahi kar sakte the, unke liye ye disaster tha.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Aaj oxygen ke bina hum kuch minute mein mar jaayenge. Par early Earth ki atmosphere mein free oxygen bahut kam thi, aur life phir bhi thi. Ek substance jo ek organism ki zaroorat hai, doosre ke liye harmful ho sakta hai.",
+      "central_question": "Earth ke atmosphere mein oxygen kab aur kaise badhi, aur us badlaav ka kya nuksaan hua?",
+      "explanation": [
+        {
+          "heading": "Problem: bina oxygen ke life thi, phir oxygen aa gayi",
+          "text": "Aaj hum oxygen breathe karte hain, lekin early Earth ki atmosphere mein free oxygen bahut kam thi. Phir bhi us waqt life maujood thi. To do sawaal bante hain: oxygen kahan se aayi, aur jab aayi to us waqt rehne wale organisms ka kya hua? Jawab dono ek hi cheez se jude hain — kuch microbes ne light energy use karna shuru kiya."
+        },
+        {
+          "heading": "Microbes jo oxygen banate the",
+          "text": "Photosynthesis ek process hai jisme kuch organisms light energy use karke food banate hain, aur kuch types ismein oxygen release karti hain. Ancient microbes sunlight se energy lene lage aur oxygen nikalne lagi. Ye oxygen us waqt ki atmosphere aur paani mein maujood cheezon ke saath react karne lagi — aur yahin se Earth ka chemistry badalna shuru hua."
+        },
+        {
+          "heading": "Oxygen turant kyun nahi jami",
+          "text": "Bahut lambe time tak nikli hui oxygen rocks aur dissolved substances se react karti rahi, isliye atmosphere mein jama nahi ho payi. Jaise ek bartan mein pehle sponge bharo, phir hi paani upar aata hai — yahan oxygen pehle minerals ke saath bind ho rahi thi. Isliye oxygen-producing microbes ke aane aur atmosphere ke oxygen level badhne mein kaafi waqt ka farq hai."
+        },
+        {
+          "heading": "Great Oxidation Event",
+          "text": "Geological records indicate karte hain ki roughly 2.4 billion years pehle atmospheric oxygen mein ek major rise hui. Researchers rocks ke chemical signatures aur doosre evidence se us waqt ke environment ko reconstruct karte hain. Is transition ko Great Oxidation Event kehte hain. Ek single sample poori planet ki atmosphere ka exact snapshot nahi hota, isliye multiple records compare kiye jaate hain, aur exact timings research se refine hote rehte hain."
+        },
+        {
+          "heading": "Kuch ke liye opportunity, kuch ke liye zeher",
+          "text": "Oxygen-based chemistry baad mein complex life ke liye useful energy pathways support kar sakti thi. Lekin jo organisms oxygen-rich environment tolerate nahi kar paate the, unke liye ye badlaav harmful tha. Aaj bhi anaerobic organisms aise environments mein rehte hain jahan oxygen nahi hoti. Isi wajah se 'oxygen achhi hai' ya 'oxygen sab life ke liye zaroori hai' — context ke bina ye oversimplification hai."
+        },
+        {
+          "heading": "Kya claim nahi kar sakte",
+          "text": "Ye kehna supported nahi hai ki har early organism turant mar gaya, ya ki exact timeline poori tarah settled hai. Rocks ki chemistry se past oxygen conditions indirectly infer ki jaati hain, aur inference mein model assumptions aati hain. Jo strong hai wo ye: ek major atmospheric oxygenation event hua, aur uska evidence geological record mein milta hai."
+        }
+      ],
+      "real_world_connection": "Earth ki purani rocks se hi scientists planet aur life ki evolution history infer karte hain. Aur wahi lesson aaj exoplanets par laagu hota hai: kisi planet ki atmosphere mein oxygen milna wahan life ka direct proof nahi, balki ek clue hai jise context ke saath padhna padta hai.",
+      "reality_check": {
+        "established": "Major atmospheric oxygenation event ka evidence strong hai; rocks ke chemical signatures se reconstruct kiya jaata hai.",
+        "misconception": "Ye claim supported nahi ki har early organism turant mar gaya, ya ki exact timeline poori tarah settled hai."
+      },
+      "status": "Proven: a major oxygenation event happened; its exact timeline is refined",
+      "sources": [
+        {
+          "title": "Science — early oxygen evidence",
+          "url": "https://doi.org/10.1126/science.1140325"
+        }
+      ]
+    }
+  },
+  {
+    "day": 48,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Maths",
+    "card": {
+      "title": "Agar teer har pal ek jagah gher raha hai, to wo move kaise karta hai?",
+      "hook": "Zeno ka sawaal: ek exact instant par teer ek position gher raha hai. Har instant par yahi ho, to motion kahan se aayi? Jawab centuries baad calculus ne diya.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Video pause karein: ek chalti hui ball bhi ek still frame mein ek jagah dikhti hai. Par uska matlab ye nahi ki us frame par uski speed zero thi. Zeno ka paradox bilkul isi confusion par tika hai.",
+      "central_question": "Har instant par ek defined position hone ke bawajood motion kaise possible hai?",
+      "explanation": [
+        {
+          "heading": "Problem: Zeno ka teer",
+          "text": "Ancient Greek thinker Zeno ne motion par ek paradox raise kiya. Unhone imagine kiya ki udte hue teer ko ek exact instant par dekha jaaye. Us instant teer ek specific position occupy karta hai. Agar har instant par yahi sach hai, to teer hamesha kahin na kahin tikka hua hai — phir motion kaise possible hai? Ye argument everyday intuition ko challenge karta hai, aur teer ka literal observation motion deny nahi karta."
+        },
+        {
+          "heading": "Pause kiya hua frame kya batata hai",
+          "text": "Ek paused video frame mein moving ball ek jagah dikhti hai. Us frame ko dekh kar ye conclude karna galat hoga ki us moment ball ki speed zero thi. Frame sirf position record karta hai. Isi tarah ek photo car ki location dikha sakti hai, par akeli photo se uski current speed calculate nahi hoti. Position aur speed do alag cheezein hain, aur ek instant par position hona us instant rest hone ke barabar nahi."
+        },
+        {
+          "heading": "Position aur velocity ka farq",
+          "text": "Position batati hai object kahan hai. Velocity batati hai position time ke saath kis rate aur kis direction mein change hoti hai. Ek stationary object ki position bhi hoti hai aur ek moving object ki bhi — farq akele instant mein nahi, balki nearby times par positions ke relationship mein hai. Zeno ka argument isi farq ko collapse kar deta hai, isliye wo paradox jaisa lagta hai."
+        },
+        {
+          "heading": "Calculus ka jawab: limit",
+          "text": "Nearby times par positions compare karke average velocity milti hai. Calculus ki limit se time interval ko increasingly small soch kar instantaneous velocity ko mathematically define kiya jaata hai. Yaani 'ek instant par velocity' ek well-defined quantity hai, aur wo zero hona zaroori nahi. Standard calculus position aur instantaneous velocity ko consistent tareeke se define karta hai — isi wajah se motion ka description atakta nahi."
+        },
+        {
+          "heading": "Ye model hai, magic nahi",
+          "text": "Limit definition ek mathematical model hai, slow-motion video ka magic nahi. Zeno ke paradoxes ki historical interpretations bhi alag-alag hain — kuch unhe motion par genuine philosophical challenge maante hain, kuch unhe language aur time ki confusion. Mathematics aur philosophical interpretation ko alag rakhna important hai: calculus sawaal ka technical jawab deta hai, par Zeno kya poochh rahe the, iski ek se zyada readings hain."
+        },
+        {
+          "heading": "Aaj ye concept kahan kaam aata hai",
+          "text": "Speedometer aur motion models isi idea par tike hain: time ke saath position ka change. Engineering, physics aur everyday measurements mein instantaneous rate of change ka concept roz use hota hai. Ek ancient paradox ne isliye kaam kiya ki usne ek aisi cheez pakad li jo baad mein formal definition maangti thi — position aur rate ko alag karna."
+        }
+      ],
+      "real_world_connection": "Speedometer, motion sensors aur physics ke motion models sab time ke saath position ke change par based concepts use karte hain. Zeno ka paradox isi wajah se aaj bhi padhaya jaata hai — wo batata hai ki 'speed' jaisi aam cheez ko bina definition ke use karna atak jaata hai.",
+      "reality_check": {
+        "established": "Standard calculus position aur instantaneous velocity ko consistent tareeke se define karta hai.",
+        "misconception": "Paused video frame dekh kar ye conclude nahi hota ki real moving object ki us moment speed zero thi."
+      },
+      "status": "Proven: calculus defines instantaneous velocity; Zeno's intent is disputed",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — Zeno's paradoxes",
+          "url": "https://plato.stanford.edu/entries/paradox-zeno/"
+        }
+      ]
+    }
+  },
+  {
+    "day": 49,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Medicine",
+    "card": {
+      "title": "Ek hi hospital ke do wards, do alag death rates — farq kahan tha?",
+      "hook": "1840s Vienna mein ek hospital ke do maternity wards the. Ek mein deaths zyada thin. Farq ilaaj mein nahi tha — un logon mein tha jo us ward mein aate-jaate the.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Khana khane se pehle haath dhona aaj aam advice hai. 1840s ke Vienna mein hospital ke doctors autopsy karke seedha mothers ko examine karne chale jaate the — aur haath dhone ka koi routine nahi tha.",
+      "central_question": "Childbirth ke baad infections kam karne mein handwashing ne kya role kiya, aur use resistance kyun mili?",
+      "explanation": [
+        {
+          "heading": "Problem: childbirth ke baad bukhaar jaan le raha tha",
+          "text": "1840s ke Vienna mein childbirth ke baad fever aur death ek serious problem thi. Aaj humein pata hai ki infection ka transmission isme central role rakhta hai, par us waqt germs ka accepted mechanism maujood nahi tha. Doctors ke paas ye batane ka koi tareeqa nahi tha ki bimari ek insaan se doosre tak kaise pahunchti hai — isliye pattern hi ek lauta clue tha."
+        },
+        {
+          "heading": "Do wards ka farq",
+          "text": "Vienna General Hospital mein do maternity clinics thin. Ignaz Semmelweis ne dono ki mortality rates compare ki: doctors aur medical students wali clinic mein deaths zyada thin, midwives wali clinic ke mukable. Ye farq itna consistent tha ki use ignore karna mushkil tha. Sirf observation se cause prove nahi hota, lekin is difference ne investigation ko ek clear direction di."
+        },
+        {
+          "heading": "Clue: autopsy ke baad wahi haath",
+          "text": "Doctors aur students kabhi autopsies ke baad seedha mothers ko examine karte the, jabki midwives wali clinic mein ye routine nahi tha. Ek colleague ki infection se death ke baad Semmelweis ne suspect kiya ki harmful material haathon se patients tak transfer ho raha hai. Ye ek hypothesis thi jo dono wards ke farq ko explain kar sakti thi — aur ise test kiya ja sakta tha."
+        },
+        {
+          "heading": "1847: chlorinated lime aur girti hui deaths",
+          "text": "1847 mein Semmelweis ne autopsy ke baad patients examine karne wale doctors ke liye chlorinated-lime handwashing introduce ki. Iske baad mortality sharply giri. Ye intervention ke support mein important historical evidence tha. Important baat ye hai ki us waqt unke paas iska mechanism accepted form mein nahi tha — wo ye nahi bata sakte the ki haath par exactly kya transfer ho raha hai."
+        },
+        {
+          "heading": "Advice ko resistance kyun mila",
+          "text": "Agar mechanism khud established nahi hai, to ek intervention ko convince karna mushkil hota hai. Semmelweis ke case mein bhi yahi hua: bahut se doctors ke paas ye maanne ka koi theoretical reason nahi tha ki unke haath bimari phaila rahe hain, kyunki wo nange aankhon se saaf dikhte the. Baad ki germ theory aur infection-control research ne transmission ko better explain kiya, aur tab jaakar mechanism aur intervention dono ek saath samajh mein aaye."
+        },
+        {
+          "heading": "Aaj ka impact",
+          "text": "Healthcare settings mein correct hand hygiene patient safety ka basic tool hai, halanki infections ke aur bhi routes hote hain — har infection sirf gande haathon se nahi hota. Historical intervention aur aaj ke specific clinical protocols ek jaise nahi hote: aaj hand hygiene ek wider infection-prevention system ka hissa hai. Semmelweis ka case isliye reference hota hai kyunki usmein data pehle aaya tha, explanation baad mein."
+        }
+      ],
+      "real_world_connection": "Healthcare workers ka handwashing aaj patient safety ka basic part hai, aur hospital infection-control protocols isi history par bane hain. Ye case ye bhi sikhata hai ki ek intervention kaam kar sakti hai bhale hi uska mechanism baad mein samjha jaaye.",
+      "reality_check": {
+        "established": "Semmelweis ki intervention aur baad ka infection-control evidence, dono documented hain.",
+        "misconception": "Har infection sirf dirty hands se hota hai, aisa nahi — transmission ke aur routes bhi hote hain."
+      },
+      "status": "Proven: handwashing cut deaths; the germ explanation came decades later",
+      "sources": [
+        {
+          "title": "CDC — Ignaz Semmelweis and hand hygiene",
+          "url": "https://wwwnc.cdc.gov/eid/article/7/2/ac-0702_article"
+        }
+      ]
+    }
+  },
+  {
+    "day": 50,
+    "month": 2,
+    "expectedKind": "divided",
+    "category": "Physics",
+    "card": {
+      "title": "Agar ek atom aur ek billi ko ek box mein bandh diya jaaye, to kya hoga?",
+      "hook": "1935 mein Schrödinger ne ek imaginary box banaya jisme quantum event ek billi ke fate se juda tha. Real experiment nahi tha; interpretation ki problem dikhani thi.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Band box mein kya hai, ye dekhne se pehle aap sure nahi hote. Quantum physics mein issue sirf ordinary ignorance se deeper hai — maths measurement se pehle ek se zyada possibilities rakhti hai.",
+      "central_question": "Measurement se pehle quantum state ka matlab kya hai, aur ek definite result kyun milta hai?",
+      "explanation": [
+        {
+          "heading": "Problem: maths kaam karti hai, matlab clear nahi",
+          "text": "Quantum theory atoms aur tiny particles ke behaviour ki bahut successful mathematical description deti hai — predictions experiments se match karti hain. Par do sawaal khade rehte hain: measurement se pehle quantum state ko kaise interpret karein, aur measurement par ek definite outcome kyun milta hai. 1935 mein Erwin Schrödinger ne ek thought experiment se isi problem ko dramatic bana diya."
+        },
+        {
+          "heading": "Box ke andar kya imagine kiya gaya",
+          "text": "Imaginary sealed box mein ek cat aur aisa device imagine kiya gaya jo ek quantum event se trigger ho sakta hai. Wo event ek mechanism ke through cat ke fate se linked hai. Agar microscopic event ka mathematical description ek se zyada possibilities include karta hai, to poore setup ko — device aur cat samet — kaise describe kiya jaaye? Sawaal yahi hai, aur yahi interpretation ki problem ko expose karta hai."
+        },
+        {
+          "heading": "'Dead aur alive dono' ka matlab wo nahi",
+          "text": "Is example ko aksar 'billi ek saath dead aur alive hai' keh kar bataya jaata hai, par ye shortcut misleading hai. Quantum superposition ko simple everyday picture — 'cat secretly half dead' — se equate karna galat hai. Box kholne par observer ko ek outcome milta hai. Disagreement is baat par hai ki mathematical state aur measurement ke relation ko fundamentally kaise samjha jaaye, na ki ordinary billi ki biology par."
+        },
+        {
+          "heading": "Koi real billi nahi",
+          "text": "Original example ek thought experiment tha. Schrödinger ne kisi real cat par test karne ka claim nahi kiya, aur na hi ye ek practical proposal tha. Unka maqsad ye dikhana tha ki agar microscopic rules ko bina soche bade objects par apply kiya jaaye, to kitna ajeeb conclusion nikalta hai. Isliye is kahani ko 'scientists ne billi ko box mein band kiya' keh kar batana galat hai."
+        },
+        {
+          "heading": "Alag interpretations, same predictions",
+          "text": "Quantum mechanics ki kai interpretations hain, aur wo measurement aur outcomes ko alag tarah explain karti hain — aksar same experimental predictions ke saath. Isi wajah se ye problem 'unsolved' se zyada 'divided' hai: experiments se decide karna mushkil hai jab predictions match karte hon. Science aur philosophical interpretation ko alag rakhna important hai, aur isi line par experts aaj bhi alag raay rakhte hain."
+        },
+        {
+          "heading": "Jo claim isse nahi banta",
+          "text": "Is story se ye prove nahi hota ki human consciousness akeli reality banati hai — ye ek popular leap hai jo thought experiment support nahi karta. Quantum theory electronics aur modern physics mein extremely successful predictions deti hai, aur uski predictive success interpretation ki bahas se alag cheez hai. Dono ko mila dene se sawaal ulajhta hai, saaf nahi hota."
+        }
+      ],
+      "real_world_connection": "Quantum theory aaj electronics, lasers aur quantum computing ki buniyaad hai — aur wo sab is par tika hai ki maths predictions sahi deti hai. Interpretation ki bahas isliye zinda hai kyunki ek hi maths ko samajhne ke kayi tareeqe hain jo experiments se alag nahi hote.",
+      "reality_check": {
+        "established": "Thought experiment quantum measurement problem ko illustrate karta hai; koi real cat experiment nahi kiya gaya.",
+        "misconception": "Is story se ye prove nahi hota ki human consciousness akeli reality banati hai."
+      },
+      "status": "Divided: the math works; what measurement means does not",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy — the quantum measurement problem",
+          "url": "https://plato.stanford.edu/entries/qt-measurement/"
+        }
+      ]
+    }
+  },
+  {
+    "day": 51,
+    "month": 2,
+    "expectedKind": "disproven",
+    "category": "Science",
+    "card": {
+      "title": "Ek video ne kaha: room temperature pe superconductor. Labs ne kya paya?",
+      "hook": "2023 mein South Korea ki ek team ne LK-99 ko room-temperature superconductor bataya aur videos viral hue. Labs ne samples banakar test kiye; jawab nahi mein aaya.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Magnet kuch materials ko attract ya repel kar sakta hai, aur kuch cheezein hawa mein tiki dikhti hain. Ek video dekh kar exact cause batana mushkil hota hai — levitation jaisa dikhna aur superconductivity hona ek cheez nahi.",
+      "central_question": "Kya LK-99 normal room conditions mein electricity bina resistance ke le jaata hai?",
+      "explanation": [
+        {
+          "heading": "Problem: cooling ke bina superconductor kyun chahiye",
+          "text": "Superconductivity mein material suitable conditions par zero electrical resistance aur characteristic magnetic behaviour show karta hai. Aaj many superconductors ko cooling ki zaroorat hoti hai, jo expensive aur technically demanding hai. Agar ambient conditions par ek reliable material mil jaata, to cooling costs aur kuch engineering hurdles reduce ho sakte the. Par usable power grids ya devices ke liye material strength, manufacturing aur current capacity bhi matter karte hain."
+        },
+        {
+          "heading": "2023 ka claim",
+          "text": "2023 mein South Korean researchers ne LK-99 naam ke material ko room-temperature superconductor claim kiya. Ye claim internet par tezi se phail gayi, kyunki agar wo sahi hoti to energy transmission, magnets aur electronics sab badal jaate. Daawa bada tha, aur uske saath jo visuals share hue wo dramatic the — isi wajah se duniya bhar ki labs ne turant use test karna shuru kiya."
+        },
+        {
+          "heading": "Levitation jaisa dikhna proof nahi",
+          "text": "Magnet ke upar uthna ya levitation jaisa dikhna akela complete test nahi hai. Material impurities aur measurement setup bhi signals produce kar sakte hain, aur magnet kuch materials ko simply repel bhi kar sakta hai. Superconductivity ka faisla karne ke liye independent samples, full resistance measurements aur magnetic properties — teeno chahiye. Ek viral clip in mein se koi bhi cheez replace nahi karta."
+        },
+        {
+          "heading": "Independent testing ka nateeja",
+          "text": "Other teams ne samples banakar electrical aur magnetic properties check ki. Independent studies aur Korean verification effort ko convincing superconductivity nahi mili. Kuch apparent effects ko material impurities ya magnetic behaviour se explain kiya ja sakta tha. Yani jo visuals excitement ka reason bane the, unka dusra, aam explanation maujood tha — aur wo explanation measurements se match karta tha."
+        },
+        {
+          "heading": "Verdict kya hai, aur kya nahi",
+          "text": "Is specific claim ko accepted discovery na samjhein — verification mein uska support nahi hua. Par ye verdict ye nahi kehta ki room-temperature superconductivity ki research impossible hai, ya ki superconductors exist nahi karte. Superconductivity ek established phenomenon hai. Jo disprove hua wo ek particular material ka particular claim tha, aur future claims ko bhi reproducible tests chahiye honge."
+        },
+        {
+          "heading": "Sabak: popularity peer review nahi hai",
+          "text": "LK-99 ka case ek clear example hai ki internet popularity peer review aur reproducibility ka substitute nahi hai. Ek claim ko evaluate karne ka tareeqa wahi rehta hai: independent samples, complete measurements, aur doosri teams ka verification. Jab ye teen cheezein nahi miltin, to exciting visuals sirf sawaal khada karte hain, jawab nahi dete."
+        }
+      ],
+      "real_world_connection": "Independent testing technology claims aur scientific evidence mein farq karne mein help karti hai — chahe wo battery ki range ho, koi supplement ho, ya ek naya material. LK-99 ne dikhaya ki viral claim ko check karne ka infrastructure aaj kitni tezi se kaam kar sakta hai.",
+      "reality_check": {
+        "established": "LK-99 ka initial room-temperature superconductivity claim verification mein support nahi hua.",
+        "misconception": "Iska matlab ye nahi ki superconductors exist nahi karte — superconductivity ek established phenomenon hai."
+      },
+      "status": "Disproven: independent tests found no convincing superconductivity",
+      "sources": [
+        {
+          "title": "Nature news — the LK-99 investigation",
+          "url": "https://www.nature.com/articles/d41586-023-02585-7"
+        }
+      ]
+    }
+  },
+  {
+    "day": 52,
+    "month": 2,
+    "expectedKind": "unsolved",
+    "category": "Cosmology",
+    "card": {
+      "title": "Big Bang ki prediction aur purane stars ka hisaab lithium pe kyun nahi milta?",
+      "hook": "Early universe ke models helium ke saath thodi lithium predict karte hain. Purane stars mein wo teen guna kam nikli. 2025 mein ek model aaya — sawaal khula hai.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Recipe ke hisaab se ek ingredient daalna tha, par final dish mein wo kam lag raha hai. Aise mein aap recipe bhi check karte hain aur cooking process bhi — yahi scientists early universe ke saath kar rahe hain.",
+      "central_question": "Early universe ki lithium prediction aur purane stars ki measurements alag kyun hain?",
+      "explanation": [
+        {
+          "heading": "Problem: ek ingredient ka hisaab nahi mil raha",
+          "text": "Scientists early-universe conditions se light elements ki expected amounts calculate karte hain. Hydrogen aur helium ke numbers broadly match karte hain. Par lithium ka case atak jaata hai: old, metal-poor stars ke observations mein inferred amount prediction se substantially kam nikalti hai. Ye discrepancy early-universe physics ka ek direct test hai, isliye ise ignore nahi kiya ja sakta."
+        },
+        {
+          "heading": "Prediction kahan se aati hai",
+          "text": "Big Bang ke baad early hot universe cool hua. Physical models predict karte hain ki pehle kuch minutes mein hydrogen, helium aur ek small amount lithium jaise light elements bane. Ye prediction us waqt ke temperature, density aur nuclear reaction rates par tikki hai. Researchers in predicted quantities ko ancient stars aur doosre astronomical observations ke saath compare karte hain."
+        },
+        {
+          "heading": "Stars mein amount kaise naapi jaati hai",
+          "text": "Chemical elements star ki light mein identifiable features chhodte hain, aur un signatures se abundance infer ki jaati hai. Purane, metal-poor stars isliye chune jaate hain kyunki wo early universe ki chemistry ke zyada kareeb maane jaate hain. Par ye ek indirect measurement hai: observation model aur star atmosphere, dono assumptions introduce karte hain. Isliye inferred number ek direct count nahi hota."
+        },
+        {
+          "heading": "Mismatch kitna bada hai",
+          "text": "Old metal-poor stars ki surfaces se lithium-7 ka estimate model prediction se substantially lower milta hai — roughly teen guna ya usse bhi kam ho sakta hai. Lithium-7 us element ka ek specific isotope hai: same element ke isotopes mein protons equal hote hain, neutrons different. Important caveat ye hai ki measured surface abundance ka birth-time abundance ke exactly barabar hona guaranteed nahi hai."
+        },
+        {
+          "heading": "Sambhavit explanations",
+          "text": "Star ke andar mixing ya lithium ka destruction surface abundance change kar sakta hai — yaani surface par jo dikhta hai wo star ke original stock ko represent nahi karta. Nuclear reaction rates aur doosre model assumptions bhi examine kiye gaye hain. 2025 mein Astronomy & Astrophysics mein ek model ne astrophysical explanation propose ki, par wo ek possible approach hai — complete consensus nahi."
+        },
+        {
+          "heading": "Kya isse Big Bang galat ho gaya",
+          "text": "Nahi. Lithium discrepancy ka matlab ye nahi ki Big Bang theory poori tarah disproven hai — helium aur doosre evidence bhi assess hote hain, aur wo broadly consistent hain. Jo khula hai wo ek specific mismatch hai, aur uske do sambhavit raaste hain: ya to stars ki taraf humari samajh adhoori hai, ya early-universe physics mein kuch missing hai. Dono possibilities aaj research ke daayre mein hain."
+        }
+      ],
+      "real_world_connection": "Stars aur light-element abundances early universe ko test karne ke independent ways hain — bilkul waise hi jaise CMB ek doosra independent test hai. Jab do tareeqe alag jawab dein, to wahi se nayi physics ka raasta khulta hai.",
+      "reality_check": {
+        "established": "Prediction aur stellar inference ke beech discrepancy documented hai; 2025 mein ek astrophysical model propose hua.",
+        "misconception": "Ek proposed model ko universal accepted solution kehna jaldi hoga; consensus nahi bana hai."
+      },
+      "status": "Still unsolved: the lithium gap is documented; no accepted fix yet",
+      "sources": [
+        {
+          "title": "Astronomy & Astrophysics — the cosmological lithium problem",
+          "url": "https://www.aanda.org/articles/aa/full_html/2025/09/aa54482-25/aa54482-25.html"
+        }
+      ]
+    }
+  }
+]

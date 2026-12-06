@@ -1,0 +1,112 @@
+[
+  {
+    "day": 78,
+    "month": 3,
+    "expectedKind": "proven",
+    "category": "Biology",
+    "card": {
+      "title": "Jenner ki report Royal Society ne reject ki, phir law ne vaccine compulsory kiya",
+      "hook": "14 May 1796 ko Jenner ne 8 saal ke James Phipps ko cowpox diya. Report Royal Society ne reject ki; 1853 ke law ne vaccination compulsory kar di.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Aaj vaccine ek routine step lagta hai. 1840 mein England ne purani variolation practice ko illegal kar diya, aur 1853 ke Act ne har newborn ki vaccination compulsory kar di; mana karne par parents par fine lagta tha.",
+      "central_question": "Variolation se vaccination tak kya badla, aur compulsion ne opposition kyun badhaya?",
+      "explanation": [
+        {
+          "heading": "Variolation kaam karti thi, par risky thi",
+          "text": "Variolation mein jaan-boojh kar smallpox ka material healthy insaan ko diya jaata tha. Isse infection se hone wali deaths dramatic tarike se girtin, par risks significant the, jismein naye smallpox outbreaks trigger hone ka khatra bhi shaamil tha. Yeh practice ek continuous supply par depend karti thi, kyunki inoculation material ke liye smallpox-infected log chahiye hote the. 18th century mein variolation widely practise hone lagi, aur usi dauraan ek simple observation par zyada dhyan gaya."
+        },
+        {
+          "heading": "1774: Jesty, phir 14 May 1796: Jenner",
+          "text": "Dairy workers aksar serious smallpox se bache rehte the, kyunki cows se milne wali cowpox unmein mild hoti thi. Protection ki reports 1760s mein circulate kar rahi thin; cowpox virus Orthopoxvirus genus ka member hai, jismein variola bhi aata hai. 1774 mein farmer Benjamin Jesty ne apni wife aur do beto ko cowpox material se inoculate kiya; woh baad ke epidemics mein healthy rahe, par unhone publish nahi kiya. 14 May 1796 ko Jenner ne 8 saal ke James Phipps ko milkmaid Sarah Nelms ka cowpox lesion material diya; Phipps halka bimaar hua aur theek ho gaya. July 1796 mein use smallpox material se variolate kiya gaya: disease nahi hui."
+        },
+        {
+          "heading": "Royal Society ne reject kiya; 1798 monograph",
+          "text": "Jenner ki initial report Royal Society ne reject kar di; 1798 mein unhone khud ek monograph chhaapi jismein Phipps aur 22 additional cases documented the. Isi approach ko “vaccination” kaha gaya, Latin ke vacca yaani cow ke naam par. 1800 tak vaccination Europe aur United States tak phail chuki thi. 1800s mein cowpox aur horsepox dono use hue, aur Jenner ke original vaccine mein exactly kaun sa virus tha, yeh aaj bhi unknown hai. Modern smallpox vaccine mein vaccinia virus hota hai, jo cowpox se related par genetically distinct hai. Calf lymph ka serial passage 1860 ke baad dominant bana."
+        },
+        {
+          "heading": "1840: variolation illegal; 1853: compulsion",
+          "text": "Vaccination Act 1840 ne variolation ko formally outlaw kar diya. 1853 ke Act ne England mein paida hue sabhi bachchon ke liye smallpox vaccination compulsory kar di, aur mana karne wale parents par fines lagte the. Isi se first anti-vaccination movement bani, jo itni significant hui ki 1896 mein ek commission appoint kiya gaya. Commission ne conclude kiya ki vaccination disease se protective hai, lekin usne financial penalties ke against recommend kiya. 1898 ke Act ne parents ko certificate of conscientious objection lene ki ijazat di."
+        },
+        {
+          "heading": "Immunity kitni der chalti, kya open hai",
+          "text": "Vaccine protect kyun karti hai, yeh 20th century tak clear nahi tha. 1970s ke studies ne suggest kiya ki pre-existing neutralizing titres protection ko predict karte hain, yaani antibodies ka role key hai. 2003 mein un logon ka analysis hua jo 25 se 75 saal pehle vaccinate hue the: 90 % mein antibody titres highly stable the aur vaccinia-specific T cells mile; kareeb 50 % mein antibody levels protection ke liye sufficient maane gaye. WHO ne 1980 mein smallpox ko eradicated declare kiya. Limits: iska matlab yeh nahi ki koi bhi vaccine har person mein 100 % protection degi; effectiveness product aur disease se vary karti hai."
+        }
+      ],
+      "real_world_connection": "Compulsion ka sawaal aaj bhi repeat hota hai: 1853 ke fines se first anti-vaccination movement bani, 1896 ki commission ne protection maani par penalties ke against recommend kiya, aur 1898 ke Act ne conscientious objection ka certificate allowed kiya.",
+      "reality_check": {
+        "established": "Cowpox-based vaccination smallpox se protect karti thi; WHO ne 1980 mein smallpox eradicated declare kiya.",
+        "misconception": "Jenner ka idea turant accept nahi hua, aur unke original vaccine ka exact virus aaj bhi unknown hai."
+      },
+      "status": "Proven: vaccination protect karti thi; compulsory law ne opposition badhaya",
+      "sources": [
+        {
+          "title": "Nature Reviews Immunology (2020): Putting smallpox out to pasture",
+          "url": "https://www.nature.com/articles/d42859-020-00007-6"
+        },
+        {
+          "title": "WHO: how vaccines work",
+          "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work"
+        }
+      ]
+    }
+  },
+  {
+    "day": 83,
+    "month": 3,
+    "expectedKind": "proven",
+    "category": "Space",
+    "card": {
+      "title": "Jo blink taaron ko jhilmilata hai, wahi 8 m telescope ko 20 cm bana deti hai",
+      "hook": "Earth ki atmosphere 8 m telescope ki resolution 20 cm jaisi kar deti hai. Iska solution ek classified military program tha, jo May 1991 mein declassify hua.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Garam road ke upar door ki cheez hilti dikhti hai — wahi effect aasmaan mein hota hai. 1953 mein Horace Babcock ne isi turbulence ko correct karne ka idea diya, par kaam ka system classified defense research se aaya.",
+      "central_question": "Atmospheric turbulence star light ko kaise distort karti hai, aur telescopes use kaise correct karte hain?",
+      "explanation": [
+        {
+          "heading": "Seeing 1 arcsecond, ideal limit 0.012",
+          "text": "Telescope bante hi pata chal gaya ki observations ki quality atmospheric turbulence se limited hai, jo short exposures ko distort karti hai aur long exposures ko blur. Newton ne kaha tha ki clearer observations ke liye sabse oonche pahaadon par jaana padega. Woh sahi the, par Maunakea ya Chile ke pahaadon par bhi turbulence visible light mein kisi bhi arbitrarily bade telescope ki resolution ko ek 20-cm telescope tak gher deti hai. Perfect telescope ki resolution wavelength ko diameter se bant kar nikalti hai: 500 nm par 8 m telescope ke liye 0.012 arcsecond. Typical seeing kareeb 1 arcsecond hoti hai, yaani lagbhag do orders of magnitude worse."
+        },
+        {
+          "heading": "Point source blink karta, disk nahi",
+          "text": "Atmosphere mein different temperature aur density wali air layers move karti hain, aur light ki direction thodi-thodi badalti rehti hai. Door ke taare almost point source dikhte hain, isliye unki brightness aur position rapidly fluctuate karti lag sakti hai. Planets comparatively larger apparent disks dikhate hain, aur disk ke alag points se aane wali light fluctuations ko average kar deti hai, isliye planets generally kam twinkle karte hain. Rule absolute nahi: low altitude aur kharab conditions mein planets bhi twinkle kar sakte hain. Star ki actual power har fraction second mein usi tarah nahi badal rahi hoti."
+        },
+        {
+          "heading": "1953 ka idea, 1973 ka pehla demo",
+          "text": "1953 mein Horace Babcock ne adaptive optics ka concept diya: turbulence ke wavefront aberrations ko ek wavefront sensor se measure karo aur ek corrector se compensate karo. Babcock ko limitation bhi pata thi: technique sirf bright guide stars ke aas-paas kaam karegi, yaani sky ka bahut chhota hissa. DARPA ki funding aur push se defense-oriented research early 1970s mein shuru hui. 1973 mein laboratory mein pehla successful demonstration hua: Real-Time Atmospheric Compensator, ya RTAC. Uske baad field tests aaye aur CIS jaise second-generation systems Air Force Maui Optical Station par install hue."
+        },
+        {
+          "heading": "1989: COME-ON ne starlight dekhi",
+          "text": "Mid-1980s tak detectors, deformable mirrors aur analog reconstructors jaise components available the, par restricted use ke saath. Europe mein Léna, Fontanella, Merkle aur Gaffard ne COME-ON shuru kiya: ek low-order system jismein 19-actuator deformable mirror, 20-subaperture Shack-Hartmann wavefront sensor aur 32 × 32 pixel near-infrared imager tha. November 1989 mein France ke Observatoire de Haute-Provence par iski first light hui aur usne 1.5-m telescope ki near-infrared diffraction limit achieve ki. Baad mein ise ESO ke La Silla 3.6-m telescope par 1992 tak use kiya gaya."
+        },
+        {
+          "heading": "May 1991: classified kaam khula",
+          "text": "May 1991 mein US Department of Defence ke adaptive optics kaam ka bada hissa declassify hua aur baad mein literature mein publish hua. Yeh research 1970s se DARPA aur baad mein Strategic Defense Initiative ke under chal rahi thi, aur declassified hisse mein laser beams se aasmaan mein artificial guide star banane ka kaam bhi tha. Laser guide star AO ke demonstrations 1995 mein Multi-Mirror Telescope aur 1996 mein Lick Observatory ke 3-m Shane telescope par hue. Keck ne 2003 mein LGS mode mein loop close kiya, aur 2004 se 2012 ke beech saare LGS-based astronomy papers ka 72 % usi system se aaya. Limits: AO ko ek reference chahiye aur correction ek limited field tak hoti hai."
+        }
+      ],
+      "real_world_connection": "Adaptive optics ne ground telescopes ko space bhejne ki zaroorat kam ki. Rigaut ke mutabik AO ab major observatories mein kareeb 25 % allocated observing time leta hai, aur yehi technique solar imaging aur retina jaisi medical imaging mein bhi use hoti hai.",
+      "reality_check": {
+        "established": "Atmospheric turbulence star twinkling ka main reason hai, aur adaptive optics isi distortion ko deformable mirror se correct karti hai.",
+        "misconception": "Star har blink mein on-off nahi hota; telescope ka blur lens ki quality nahi, beech ki hawa ka effect hai."
+      },
+      "status": "Proven: turbulence blink aur blur karti; fix 1991 mein declassify hua",
+      "sources": [
+        {
+          "title": "Rigaut 2015, PASP 127:1197 — Astronomical Adaptive Optics",
+          "url": "https://iopscience.iop.org/article/10.1086/684512"
+        },
+        {
+          "title": "Physics Today (Feb 1992): DOD adaptive optics work declassified",
+          "url": "https://physicstoday.aip.org/news/making-stars-to-see-stars-dod-adaptive-optics-work-is-declassified"
+        },
+        {
+          "title": "NASA: stars twinkle",
+          "url": "https://spaceplace.nasa.gov/stars/en/"
+        }
+      ]
+    }
+  }
+]

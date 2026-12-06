@@ -1,0 +1,59 @@
+[
+  {
+    "day": 259,
+    "month": 9,
+    "expectedKind": "proven",
+    "category": "Everyday science aur health",
+    "card": {
+      "title": "Body ki cooling limit 35 °C nahi, usse neeche nikli?",
+      "hook": "Barson tak 35 °C wet-bulb insaan ki limit maani gayi. Penn State ke lab experiments mein young adults ki critical limit 30 se 31 °C nikli.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Monsoon mein paseena skin par chipka reh jaata hai. Penn State ke PSU H.E.A.T. project ke 2022 experiments mein 24 young participants ne telemetry capsule nigla, aur critical limit theorized 35 °C se neeche nikli.",
+      "central_question": "Heat aur humidity ka combination kis point par body ko cool karna mushkil bana deta hai?",
+      "explanation": [
+        {
+          "heading": "Wet-bulb temperature kya hoti hai",
+          "text": "Wet-bulb temperature ek aise thermometer se padhi jaati hai jiske bulb par geela wick laga hota hai, aur yeh humidity aur air movement dono se affect hoti hai. Jab hawa saturated hoti hai, sweat us skin temperature par evaporate nahi ho paata. Barson tak widely believe kiya gaya ki 35 °C wet-bulb, yaani 100% humidity par 95 °F, insaan ki upper limit hai. Lekin woh number theory aur modeling par based tha, real-world human data par nahi."
+        },
+        {
+          "heading": "PSU H.E.A.T. project ka lab experiment",
+          "text": "Penn State ke PSU H.E.A.T., yaani Human Environmental Age Thresholds, project mein researchers ne 18 se 34 saal ke 24 young participants liye. Har participant ne core temperature measure karne wala chhota radio telemetry capsule nigla, phir Noll Laboratory ke environmental chamber mein light cycling ya dheere treadmill walking ki. Chamber ka temperature ya humidity dheere-dheere badhaya gaya, jab tak body core temperature maintain na kar payi."
+        },
+        {
+          "heading": "Critical limit 30 se 31 °C wet-bulb nikli",
+          "text": "Jis temperature aur humidity combination par core temperature lagataar badhne lage, use critical environmental limit kaha gaya. Warm-humid conditions mein yeh limit 30 se 31 °C wet-bulb nikli, aur hot-dry environments mein 25 se 28 °C. Yaani theorized 35 °C se kaafi neeche. Results 2022 mein Journal of Applied Physiology mein publish hue, aur is research ko National Institute on Aging ne support kiya."
+        },
+        {
+          "heading": "Humid aur dry heat mein risk alag hai",
+          "text": "W. Larry Kenney ke mutabik humid parts of the world mein 31 °C wet-bulb se upar young aur healthy logon ke liye bhi concern shuru ho jaata hai. Dry heat mein sweat lagbhag poora evaporate ho jaata hai, isliye wahan limit wet-bulb number se define nahi hoti; air temperature aur sweat karne ki capacity zyada matter karti hain. NWS ka heat index chart bhi temperature aur humidity combine karta hai, par critical limit usse alag cheez hai."
+        },
+        {
+          "heading": "Older adults ka number abhi open hai",
+          "text": "Yeh experiments young, fit logon par hue the, jo heat better tolerate karte hain, isliye yeh best-case baseline hai. Focus ab older men aur women par hai, kyunki healthy aging se bhi heat tolerance kam hoti hai aur medicines ya heart aur respiratory problems risk badhate hain. Prolonged exposure par heat stroke life-threatening ho sakta hai: rapid cooling aur medical treatment zaroori hai. Confusion, collapse ya bahut high body temperature par emergency help bulaayein."
+        }
+      ],
+      "real_world_connection": "Heat-wave planning mein sirf thermometer ka number kaafi nahi: humidity, activity level aur age sab matter karte hain. High heat mein paani peete rahein, cool jagah dhoondhein, aur confusion ya collapse jaise signs par emergency help lein.",
+      "reality_check": {
+        "established": "High humidity sweat evaporation slow karti hai; lab mein young adults ki critical wet-bulb limit 35 °C se neeche nikli.",
+        "misconception": "35 °C wet-bulb ko pakka safe ceiling samajhna sahi nahi; dry heat mein risk ka tareeka alag hota hai."
+      },
+      "status": "Proven: young adults ki limit 35 °C se neeche; older adults ka number open",
+      "sources": [
+        {
+          "title": "US National Weather Service: heat index",
+          "url": "https://www.weather.gov/ama/heatindex"
+        },
+        {
+          "title": "Penn State News (1 March 2022): Humans can’t endure temperatures and humidities as high as previously thought",
+          "url": "https://www.psu.edu/news/research/story/humans-cant-endure-temperatures-and-humidities-high-previously-thought"
+        },
+        {
+          "title": "The Conversation / New Hampshire Bulletin (2022): How hot is too hot for the human body?",
+          "url": "https://newhampshirebulletin.com/2022-07-15/how-hot-is-too-hot-for-the-human-body/"
+        }
+      ]
+    }
+  }
+]

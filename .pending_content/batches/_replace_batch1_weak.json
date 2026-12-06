@@ -1,0 +1,218 @@
+[
+  {
+    "day": 145,
+    "month": 5,
+    "expectedKind": "divided",
+    "category": "Science aur society",
+    "card": {
+      "title": "Radium girls ki saans ne radiation ka standard banaya",
+      "hook": "1941 tak 27 dial painters ke body burden naape gaye: 20 beemar, 7 bilkul theek. Isi data se radium ki tolerance 0.1 microcurie set hui, jo aaj tak chalti hai.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Ek aurat tube mein saans chhodti hai aur machine us saans ke radon ko ginti hai. 1934 ke baad MIT ki lab mein yeh roz ka kaam tha, kyunki haddi ka radium alpha particles bahar nahi bhejta.",
+      "central_question": "Body ke andar baithe radium ko bina kaate kaise naapa jaaye?",
+      "explanation": [
+        {
+          "heading": "Undark: paint jo harmless bataya gaya",
+          "text": "Radium 1898 mein Curies ne khoja; kai ton ore se chaar saal mein sirf 100 mg nikla, aur 1921 tak ek gram ki keemat 100,000 dollar thi. New Jersey ke Orange, Illinois ke Ottawa aur Connecticut ke Waterbury mein factories thin. USRC ka paint Undark zinc sulfide, gum arabic, paani aur powdered radium se banta tha, aur supervisors brush hothon se point karate — lip, dip, paint."
+        },
+        {
+          "heading": "Chemists khud bachte the, workers nahi",
+          "text": "USRC ne kareeb 70 women ko radium handle karne par rakha, jabki plant ke chemists lead screens, tongs aur masks lagate the. Company ne doctors ko injurious effects ka literature baanta tha, phir bhi paint harmless kaha gaya. 1925 tak milti-julti deaths huin, jinme chief chemist Dr. Edwin E. Leman bhi the; Newark ke county physician Dr. Harrison Martland ne jaanch shuru ki, aur 1927 tak 50 se zyada women radium poisoning se mar chuki thin."
+        },
+        {
+          "heading": "Paanch se pandrah saal ka chhupa interval",
+          "text": "Chronic cases exposure ke baad 5 se 15 saal tak theek dikhte the, jabki andar slow bone necrosis chalti thi — rarefaction aur holes. Phir daant dheele hote, jaw infect hoti, halki chot par bhi fracture hote jo dheere judte, aur 12 se 23 saal baad bone cancers aate. In cases ka residual burden 0.7 se 23 microgram tha, acute cases se kafi kam. Late 1920s mein Martland saans ke radon ya thoron se diagnosis karte the — sirf haan ya na, quantity nahi."
+        },
+        {
+          "heading": "Evans ka do-naap wala tareeka, 1934",
+          "text": "Alpha particles body se bahar nahi nikalte, isliye direct naap namumkin tha. Evans 1932 mein Caltech mein Robert Millikan ke graduate student the; Byers ki maut ke scandal ke baad LA County Health Department ki inquiry un tak pahunchi. 1934 mein MIT mein tareeka bana: saans ke radon ki rate ionisation chamber mein (ek gram radium har second 2.1×10-6 curie radon banata hai), phir lead-214 aur bismuth-214 ke gamma rays ek copper-screen-cathode Geiger-Müller counter se."
+        },
+        {
+          "heading": "27 logon ka data bana tolerance level",
+          "text": "1940 ke aakhir mein US Navy ne standards maange aur National Bureau of Standards ki nau-sadasya committee bani, Martland samet. February 1941 tak 27 logon ke residual burden ka accurate data tha: 1.2 se 23 microcurie wale 20 logon mein injury thi, 0.5 se kam wale 7 theek. Evans ne level aisa maanga jahan hum apni wife ya daughter ko subject banate hue comfortable feel karein. Committee ne effect level se 10 guna neeche, 0.1 microcurie, set kiya; 2 May 1941 ko standard NBS Handbook mein adopt hua."
+        },
+        {
+          "heading": "Threshold par debate aaj bhi zinda hai",
+          "text": "Standard mein extra safety factor bhi tha: ye burdens intake ke 15 se 20 saal baad ke residual the, jabki shuruaati burden 10 se 100 guna zyada tha. 1981 mein Evans ne bataya: kareeb 2000 radium patients mein koi exception nahi. Par dose-response khula hai: Evans ke 1974 plot mein MIT ke 600 se zyada cases mein 1000 rad dose se neeche koi bone cancer nahi, jabki 4000 logon ke cohort mein 1000 rad se neeche do aaye. Practical threshold ka idea aaj bhi vivaad mein hai."
+        }
+      ],
+      "real_world_connection": "1944 mein plutonium ka pehla standard isi radium data ko scale karke 5 microgram rakha gaya, July 1945 mein 1 microgram, aur Chalk River conferences (1949 se 1953) ke baad 0.65 microgram. Nuclear workers ke internal-dose limits ki jad in auraton ki haddiyon mein hai.",
+      "reality_check": {
+        "established": "Dial painters mein bone necrosis, jaw infection aur bone cancer documented hain; body burden naapne ka tareeka 1934 mein bana.",
+        "misconception": "Sab workers ek hi speed se beemar hue, ya har internal exposure par cancer hota hai — dono galat; dose aur latency ka farq bada tha."
+      },
+      "status": "Divided: radium ne bimaari ki; safe dose par threshold debate zinda hai",
+      "sources": [
+        {
+          "title": "Radium — the Benchmark for Alpha Emitters (LANL, via FAS)",
+          "url": "https://sgp.fas.org/othergov/doe/lanl/pubs/00326629.pdf"
+        },
+        {
+          "title": "Radium Girls (dial painters): factories, lawsuits, Martland",
+          "url": "https://en.wikipedia.org/wiki/Radium_Girls"
+        }
+      ]
+    }
+  },
+  {
+    "day": 258,
+    "month": 9,
+    "expectedKind": "proven",
+    "category": "Food aur health",
+    "card": {
+      "title": "Iodised salt ka pehla bada test: Michigan, May 1924",
+      "hook": "Akron ke schools mein 2190 bachchiyon ko iodine diya gaya, sirf 5 ko goiter hua; bina iodine wali 2305 mein 495. Iske baad Michigan ne namak chuna.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "1924 mein Michigan State Health Department ne chaar counties ka goiter survey kiya, Lake Superior ke Houghton se Macomb tak ek diagonal line mein. Har county ke paani ka iodine bhi naapa gaya. Jawab ek seedhi line nikla.",
+      "central_question": "Iodine ki kami ka sabse sasta ilaaj namak kyun bana?",
+      "explanation": [
+        {
+          "heading": "Iodine-thyroid link maanne mein sadiya lagin",
+          "text": "1820 mein Dr. Coindet ne goiter par tincture of iodine lagaya aur rishta establish ho gaya. 1850 mein Paris ke Professor Chatin ne kaha goiter hawa, paani aur khaane mein iodine ki kami se hota hai, par kami dikhaa na sake, isliye theory maani nahi gayi; Saint-Lager ki 1867-68 ki kitabein uske khilaf weight rakhti thin. 1895 mein Freiburg ke Baumann ne chemical analysis se dikhaya ki thyroid mein iodine hota hai, aur 1902 mein Baumann aur Roos ne bataya ki woh globulin se judkar thyroglobulin banata hai."
+        },
+        {
+          "heading": "Akron 1916: pehla systematic prevention trial",
+          "text": "Fall 1916 mein Marine aur Kimball ne Akron ke schools mein class 5 se 12 tak ki ladkiyon par kaam shuru kiya. Survey mein 56 % ladkiyon ka thyroid visibly bada tha. Plan tha gland ko saal mein do baar saturate karna: har November aur April 10 din tak roz 3 gr sodium iodide paani mein, chaar saal tak, sirf volunteer aur parent-permit wali ladkiyon ko. Iodine lene wali 2190 mein se sirf 5 ka thyroid bada hua, jabki na lene wali 2305 mein se 495 ka. Pehle se bade thyroid wali 1282 mein 773 ke glands chhote hue; na lene wali 1048 mein sirf 145 ke."
+        },
+        {
+          "heading": "Michigan survey: paani ka iodine ulta chalta hai",
+          "text": "Michigan ne 1924 mein chaar counties ka survey kiya. Houghton mein 13725 bachche dekhe gaye, 58.1 % ladke aur 70.5 % ladkiyan goitrous thin, aur paani ka iodine sirf trace tha. Wexford mein 47.6 % aur 63.4 %, paani ka iodine 50 parts per 100 billion. Midland mein 24.4 % aur 41.1 %, iodine 730 parts. Macomb mein 20.1 % aur 32 %, iodine 880 parts per 100 billion. Yaani goiter paani ke iodine ke ulta anupaat mein tha. Lake Superior ka paani kareeb 1 part per 100 billion, lower Mississippi ka 10000 se 15000 parts."
+        },
+        {
+          "heading": "Namak carrier kyun bana: Swiss saboot",
+          "text": "Swiss Goiter Commission ne decide kiya ki kami ko food problem ki tarah hal karna chahiye, aur Standard Salt February 1922 mein Appenzell canton mein shuru hua; ek saal baad Zurich, Luzern aur doosre cantons tak phaila. Herisau mein Dr. Eggenberger ne 2700 iodine determinations ki: pehle wahan 50 % se zyada bachche palpable thyroid enlargement ke saath paida hote the, aur Standard Salt ke baad teen saal mein 260 cases follow karne par ek bhi congenital goiter nahi mila. 6 saal ke bachchon ka average thyroid surface 1922 ke 26 cm square se 1926 mein 7 cm square par aa gaya."
+        },
+        {
+          "heading": "Dose par debate: 10 mg ya 2 mg har hafte",
+          "text": "Akron ki dose Marine ke estimate se aayi thi ki normal adult saal mein 200 se 300 mg iodine use karta hai, isliye 40 hafte ke school year mein 10 mg har hafte. Vienna ke Breitner ne kaha 2 mg har hafte, yaani 100 mg saalana, kaafi hai. McClendon ne 1922 mein behad kam iodine naapne ka tareeka behtar kiya aur US ka paani map kiya. Von Fellenberg ne khud par experiment kiya: kam-iodine diet mein 0.0143 mg roz intake aur utna hi excrete, aur iodine add karne par excretion intake se kam badhi, matlab positive balance. Kami ka hisaab alag hai, excess ka alag."
+        }
+      ],
+      "real_world_connection": "Michigan mein May 1924 ke baad 1 part sodium ya potassium iodide ko 5000 parts table salt ke saath becha gaya, aur kuch counties mein 95 % namak isi tarah ka use hua. Wexford County ke October 1925 resurvey mein 18 mahine mein goiter 25 % gira, jabki rokne ka ek hi tareeka iodised salt tha.",
+      "reality_check": {
+        "established": "Thyroid ko iodine chahiye; normal adult thyroid mein kareeb 40 mg iodine hota hai aur 1 mg/g se neeche girne par gland badalne lagta hai.",
+        "misconception": "Zyada namak khaakar iodine badhana behtar nahi; refined salt se iodine hatne ki wajah se bhi goiter badha, sirf kami se nahi."
+      },
+      "status": "Proven: iodised salt se goiter giri; sahi weekly dose par debate chali",
+      "sources": [
+        {
+          "title": "Kimball, O. P. (1928): Endemic Goiter and Public Health, AJPH 18(5)",
+          "url": "https://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.18.5.587"
+        },
+        {
+          "title": "WHO eLENA: salt iodization for preventing iodine deficiency disorders",
+          "url": "https://www.who.int/tools/elena/review-summaries/salt-iodization--iodized-salt-for-the-prevention-of-iodine-deficiency-disorders"
+        }
+      ]
+    }
+  },
+  {
+    "day": 276,
+    "month": 10,
+    "expectedKind": "proven",
+    "category": "Earth aur geology",
+    "card": {
+      "title": "Dead Sea sikhud rahi hai, kinare par 2500 sinkhole ban gaye",
+      "hook": "Dead Sea ka level kareeb 1 m saalana gir raha hai. 1980s se west coast par 2500 se zyada sinkhole bane; 2003 ke baad northern basin mein har saal 200 se 380.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "1980 mein Dead Sea ka level kareeb 400 m neeche tha. Us saal ke aas-paas kinare par pehle collapse sinkhole dikhe, aur phir naye sites khulte gaye — ek aisi jagah jahan neeche namak ki layer dafan thi.",
+      "central_question": "Zameen ke neeche namak ki layer ghulne se hole kaise banta hai?",
+      "explanation": [
+        {
+          "heading": "Level gira, interface badla",
+          "text": "Dead Sea ka level kareeb 1 m saalana gir raha hai, aur 1930s ke shuru se yeh giraavat 30 m se zyada ho chuki hai. Wajah insaani hai: Jordan River se freshwater supply rokna aur Israel-Jordan ke mineral industries ke bade evaporation ponds. Jaise-jaise level gira, brine aur groundwater ke beech ka interface eastward khiska. Kinare par collapse sinkhole 1980s ke shuru mein dikhna shuru hue aur 2000 ke baad tezi se badhe, kyunki ab namak tak pahunchne wala paani halite se undersaturated tha."
+        },
+        {
+          "heading": "Neeche 10,000 saal purani namak ki layer",
+          "text": "Geophysical Institute of Israel ke seismic refraction profiles aur saat sites ke paas 20 boreholes ne dikhaya ki sediment ke upari hisse mein kai metre moti salt layer dafan hai. Refraction profile mein teen layers dikhti hain, P-wave velocities 600 se 800, 2000 se 2300 aur 2900 se 3600 m/s; upar ki do uncemented sediment hain, neeche wali salt. Hever-south ke borehole Hever-2 ne 24 m par 11 m moti salt layer cut ki, waise hi jaise profile ne predict kiya tha. Layer ki umar kareeb 10,000 saal hai."
+        },
+        {
+          "heading": "Borehole ke andar cavity dikhi",
+          "text": "Saat mein se do sites par cavity mili. Shalem (Mineral Beach) par salt layer 19 m par thi aur uske base par 28 se 31 m ke beech cavity; borehole se daali waterproof camera ne dikhaya ki deewar coarse-crystal salt ki hai, aur cavity ka diameter caliper arms ke 1.5 m maximum spread se bada tha. Hever-south par Hever-1 ne 11 m moti salt layer cut ki aur 40 m door Hever-3 ko usi level par 23 se 29 m par cavity mili. Chemistry ne ghulna confirm kiya: cavity ke paani ka Na/Cl 0.6 tha, brine ka 0.25; En Gedi ke neeche wale sub-aquifer mein Cl 15 se 78 g/l, brine ke 210 g/l ke mukable."
+        },
+        {
+          "heading": "Faults ne paani ko raasta diya",
+          "text": "Salt layer ke upar aur neeche kai metre moti clay-silt aquiclude layers hain, jo undersaturated paani ko rok sakti thin. Raasta buried faults ne diya. Sinkhole clusters lagbhag hamesha linear dikhte hain aur unke lineaments ki direction exposed faults aur rift wall ke zigzag segments se strikingly milti hai — dono NE aur NW, aur lineaments 2 km tak trace ho sakte hain. Shorelines ya alluvial fans se koi spatial rishta nahi mila. Chhe sites par 10 seismic reflection profiles mein sinkhole lines ke neeche discontinuities dikhi, jo hazaaron saal purane sediments ko offset karti hain."
+        },
+        {
+          "heading": "Raftaar, scale aur self-acceleration",
+          "text": "West coast par 2500 se zyada sinkhole ban chuke hain, kareeb 50 sites mein, ek 60 km lambi aur 20 se 1000 m chaudí patti mein. 80 % se zyada 2000 ke baad bane, aur 2003 se northern basin mein raftaar 200 se 380 saalana hai. Southern basin mein sirf 3 saalana, kyunki pond level 1970s ke shuru se gira nahi. Avni et al. (2016) ne Ze'elim Fan par dikhaya ki 2010 ke baad flash floods naye sinkholes mein drain hone lage: ghanton se dino mein sinkhole bane, groundwater velocity 2 orders of magnitude badhi, aur process self-accelerating ho gaya."
+        }
+      ],
+      "real_world_connection": "GSI ne aerial photos, boreholes, groundwater geochemistry, seismic refraction aur reflection, aur satellite radar interferometry se potential maps banaye, pehli baar 2004 mein. Practical rule: naye cracks ya lineament wale ilaqe se door rahein, kyunki collapse sinkhole sabse khatarnak type hai — achanak aur bina warning.",
+      "reality_check": {
+        "established": "Kinare ke neeche 20 se 50 m gehra halite layer hai; halite se undersaturated groundwater use gholta hai aur cavity banata hai.",
+        "misconception": "Har ground hole limestone karst nahi hota; Dead Sea ke sinkhole namak ki layer aur buried faults se jude hain, khaai se nahi."
+      },
+      "status": "Proven: salt layer ghulne se collapse; exact jagah predict karna adhoora",
+      "sources": [
+        {
+          "title": "GSI/27/2009 (Abelson, Gabay, Shalev, Yechieli): Sinkholes hazard, Dead Sea",
+          "url": "https://www.gov.il/BlobFolder/reports/abelson-et-al-report-2009-27/he/report_2009_GSI-27-2009.pdf"
+        },
+        {
+          "title": "Avni et al. 2016, JGR Earth Surface 121(1):17-38 — self-accelerated salt karst",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015JF003738"
+        }
+      ]
+    }
+  },
+  {
+    "day": 365,
+    "month": 12,
+    "expectedKind": "disproven",
+    "category": "Human health",
+    "card": {
+      "title": "Calcium rokne ki salaah trial mein haari; 5 saal baad ulta nikla",
+      "hook": "2002 ke RCT mein 1200 mg calcium wale group ko 5 saal mein 50 % se zyada kam recurrence hui, 400 mg wale group ke mukable. Supplements par sawaal khula hai.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "1993 tak recurrent stone wale patients ko calcium kam karne ki salaah di jaati thi. Phir 45,000 se zyada mardon ka follow-up data aaya aur rishta ulta dikha — jo cheez rokni thi, wahi risk badha rahi thi.",
+      "central_question": "Calcium kam karna stone rokta hai ya badhata hai?",
+      "explanation": [
+        {
+          "heading": "Stone kaise banta hai: yeh hissa settled hai",
+          "text": "Kidney stones mein 80 se 90 % calcium oxalate ya calcium phosphate ke hote hain, isliye urine ka calcium rokne ka main focus raha. Hypercalciuria calcium stone formers mein sabse common abnormality hai, 35 se 65 % logon mein. Khane ka calcium 30 se 40 % absorb hota hai, par yeh fraction 10 se 70 % tak badal sakta hai: intake kam ho to duodenum mein active transport badh jaata hai, jise calcitriol regulate karta hai. 5400 se zyada women ke radioactive calcium assay wale study mein stone history wali women har intake level par zyada absorption dikhati thin."
+        },
+        {
+          "heading": "Pak ka 1974 classification kaam nahi aaya",
+          "text": "1974 mein Pak aur colleagues ne hypercalciuria ko teen tarah mein baanta: intestinal absorptive, renal leak, ya parathyroid resorptive; jo fit na ho use idiopathic kaha, jo kam se kam 50 % stone formers hain. Par apne hi data isse kamzor karte hain: primary hyperparathyroidism mein urine calcium badhna chahiye, phir bhi sirf 20 % patients ko stone bante hain, aur stone banane wale HPT patients mein 35 % tak hypercalciuric nahi hote. Isliye yeh scheme clinical practice mein sifarish ke laayak nahi maani jaati."
+        },
+        {
+          "heading": "1993: observational data ne ulta ishaara kiya",
+          "text": "Curhan aur colleagues ne 1993 mein Health Professionals Follow-up Study ke 45,000 se zyada mardon ke data mein dikhaya ki kam dietary calcium intake wale logon mein stone ka risk sabse zyada intake wale group se 51 % se zyada tha, confounders adjust karne ke baad. Wahi rishta Nurses Health Study I aur II mein bhi mila. Mechanism seedha hai: calcium aur oxalate ek hi meal mein khaye jaayein to gut mein calcium-oxalate complex ban jaata hai; calcium rokiye to free oxalate absorb hokar urine ka oxalate badha deta hai."
+        },
+        {
+          "heading": "2002 ka RCT: intuition haara",
+          "text": "Borghi aur colleagues ne hypercalciuria aur recurrent stones wale mardon ko randomise kiya: ek group ko low-calcium diet (400 mg roz), doosre ko normal calcium (1200 mg roz) ke saath kam namak aur kam animal protein. Paanch saal baad normal-calcium group mein recurrence ka risk 50 % se zyada kam tha. Dono groups ka urinary calcium gira, par urinary oxalate low-calcium group mein badha aur normal-calcium group mein gira. Trial mein kai dietary changes ek saath hue, isliye calcium ka independent asar alag se naapa nahi gaya."
+        },
+        {
+          "heading": "Supplements: sawaal abhi khula hai",
+          "text": "Supplement ka jawab ek jaisa nahi. Women's Health Initiative ke calcium-vitamin D trial mein 36,000 se zyada postmenopausal women ko placebo ya 500 mg calcium carbonate plus 200 IU vitamin D3 din mein do baar diya gaya; saat saal baad stone ka risk 17 % zyada tha, 95 % CI 1.02 se 1.34. Sirf 80 % se zyada compliant women dekhein to magnitude wahi, par significance chali gayi. Nurses Health Study I mein 20 % zyada risk mila, aur un 67 % women ne supplement ko meal se alag ya low-oxalate meal ke saath liya tha. Ulta, NHS II aur HPFS mein risk badha nahi."
+        }
+      ],
+      "real_world_connection": "Aaj recurrent stone formers ko 800 se 1200 mg daily dietary calcium aur kam sodium/animal protein ki salaah di jaati hai, kyunki calcium restriction se bone demineralisation aur vertebral fracture ka risk (kareeb 4 guna) badhta hai. Severe pain, fever, vomiting ya blockage par urgent evaluation lein.",
+      "reality_check": {
+        "established": "80 se 90 % stones calcium oxalate ya calcium phosphate ke hote hain; urine mein supersaturation se crystals judkar stone bante hain.",
+        "misconception": "Stone se bachne ke liye doodh band karna sahi nahi; ek saath khaya calcium oxalate ko gut mein bandh kar urine tak jaane se rokta hai."
+      },
+      "status": "Disproven: calcium rokne ki salaah RCT mein haari; supplements contested",
+      "sources": [
+        {
+          "title": "Sorensen M. D. (2014): Calcium intake and urinary stone disease, Transl Androl Urol 3(3):235-240",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4708574/"
+        },
+        {
+          "title": "Borghi et al. (2002): NEJM 346(2):77-84 — two diets for recurrent stones",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11784873/"
+        }
+      ]
+    }
+  }
+]

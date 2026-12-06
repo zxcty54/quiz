@@ -109,11 +109,13 @@ class _HomeTabState extends State<HomeTab> {
             _buildLearnPreviewCard(context),
             const SizedBox(height: 18),
 
-            // 2C. AAJ KA REALITY CHECK — home feed se jaan-boojh kar hataya
-            // (user, 12 Oct 2026): widget future me wapas lagane ke liye
-            // poora zinda hai (model, service, hub + topic screens, teaser
-            // card, bundled index aur 31 artwork files). Sirf home slot gaya.
-            // Wapas lane ke liye import lauta kar ye line yahan jod dena:
+            // 2C. AAJ KA REALITY CHECK — retired (user, 12 Oct 2026): pehle
+            // home slot gaya, phir poora widget code (teaser card, hub +
+            // topic screens, model, service) aur bundled artwork bhi. Sirf
+            // content JSON bacha hai: assets/data/reality_truth_cards.json
+            // Wapas launch karna ho to code commit 5968c7f me milega, e.g.
+            //   git show 5968c7f:flutter_app/lib/widgets/reality_truth_teaser_card.dart
+            // artwork content_base se dobara bundle hoga; phir import + line:
             //   RealityTruthTeaserCard(isDarkMode: widget.isDarkMode),
 
             // 2D. TRAP TO TRUTH (fast-track concept widget #1: pehle 2 trap

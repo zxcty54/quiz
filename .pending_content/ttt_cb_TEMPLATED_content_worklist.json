@@ -1,0 +1,1070 @@
+{
+ "generated": "2026-10-12",
+ "source": "content_base arena/519611be-content-base @ 06201fd530",
+ "summary": {
+  "affected_subtopics": 66,
+  "of_total": 206,
+  "by_subject": {
+   "economy": 30,
+   "geography": 24,
+   "polity": 12
+  },
+  "affected_mcqs": "economy 600 + geography 480 + polity ~121 = ~1201 of 4120 (29%)",
+  "clean": "biology 0/34, chemistry 0/30, history 0/34, physics 0/28 => 140 subtopics theek",
+  "symptoms": [
+   "stem: \"In <title>, which statement correctly describes <X>?\" — answer = X ki definition",
+   "40 option slots me ~10 distinct options (har option 4x) — pool permuted",
+   "core_point heading placeholder \"<term> and the connected idea\" (270/856)",
+   "core_point body tail identical boilerplate (x150 economy, x120 geography)",
+   "exception_alerts last line subject-level copy-paste (all 30 economy / all 24 geography files)",
+   "CB quick_anchor == CB exception_alerts[0] == TTT why_students_fail in same 66 files",
+   "ROOT CAUSE: yeh wahi subjects jinke 673 duplicate MCQ the — regenerate template path se hua"
+  ]
+ },
+ "items": [
+  {
+   "rel_path": "economy/agriculture_and_land_reforms/agricultural_markets_and_support.json",
+   "subject": "economy",
+   "chapter": "Indian Agriculture, Land and Rural Economy",
+   "title_en": "MSP vs Procurement vs PDS",
+   "topic_tag": "economy.indian_economy.agriculture_and_land_reforms",
+   "cb_id": "cb_economy_agriculture_and_land_reforms_agricultural_markets_and_support",
+   "ttt_id": "ttt_economy_agriculture_and_land_reforms_agricultural_markets_and_support",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/agriculture_and_land_reforms/cropping_irrigation_and_inputs.json",
+   "subject": "economy",
+   "chapter": "Indian Agriculture, Land and Rural Economy",
+   "title_en": "Food Crops vs Cash Crops; Irrigation Choices",
+   "topic_tag": "economy.indian_economy.agriculture_and_land_reforms",
+   "cb_id": "cb_economy_agriculture_and_land_reforms_cropping_irrigation_and_inputs",
+   "ttt_id": "ttt_economy_agriculture_and_land_reforms_cropping_irrigation_and_inputs",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/agriculture_and_land_reforms/land_reforms_and_tenancy.json",
+   "subject": "economy",
+   "chapter": "Indian Agriculture, Land and Rural Economy",
+   "title_en": "Land Ceiling vs Tenancy Reform vs Consolidation",
+   "topic_tag": "economy.indian_economy.agriculture_and_land_reforms",
+   "cb_id": "cb_economy_agriculture_and_land_reforms_land_reforms_and_tenancy",
+   "ttt_id": "ttt_economy_agriculture_and_land_reforms_land_reforms_and_tenancy",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/banking_credit_and_monetary_policy/commercial_banks_and_credit.json",
+   "subject": "economy",
+   "chapter": "Banking, Credit and Monetary Policy",
+   "title_en": "RBI vs Commercial Banks vs NBFCs",
+   "topic_tag": "economy.financial_system.banking_and_credit",
+   "cb_id": "cb_economy_banking_credit_and_monetary_policy_commercial_banks_and_credit",
+   "ttt_id": "ttt_economy_banking_credit_and_monetary_policy_commercial_banks_and_credit",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/banking_credit_and_monetary_policy/monetary_policy_and_credit.json",
+   "subject": "economy",
+   "chapter": "Banking, Credit and Monetary Policy",
+   "title_en": "Repo vs CRR vs Open Market Operations",
+   "topic_tag": "economy.financial_system.money_market_and_monetary_policy",
+   "cb_id": "cb_economy_banking_credit_and_monetary_policy_monetary_policy_and_credit",
+   "ttt_id": "ttt_economy_banking_credit_and_monetary_policy_monetary_policy_and_credit",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/banking_credit_and_monetary_policy/money_market_and_monetary_instruments.json",
+   "subject": "economy",
+   "chapter": "Banking, Credit and Monetary Policy",
+   "title_en": "Call Money vs Treasury Bills vs Bonds",
+   "topic_tag": "economy.financial_system.money_market_and_monetary_policy",
+   "cb_id": "cb_economy_banking_credit_and_monetary_policy_money_market_and_monetary_instruments",
+   "ttt_id": "ttt_economy_banking_credit_and_monetary_policy_money_market_and_monetary_instruments",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/bihar_economy_and_regional_development/bihar_agriculture_and_rural_economy.json",
+   "subject": "economy",
+   "chapter": "Bihar Economy: Agriculture, Industry and Connectivity",
+   "title_en": "Bihar's Agriculture, Flood Risk and Rural Livelihoods",
+   "topic_tag": "economy.bihar_economy.industry_and_transport",
+   "cb_id": "cb_economy_bihar_economy_and_regional_development_bihar_agriculture_and_rural_economy",
+   "ttt_id": "ttt_economy_bihar_economy_and_regional_development_bihar_agriculture_and_rural_economy",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/bihar_economy_and_regional_development/bihar_economic_history_and_state_formation.json",
+   "subject": "economy",
+   "chapter": "Bihar Economy: Agriculture, Industry and Connectivity",
+   "title_en": "Undivided Bihar vs Bihar after Jharkhand Formation",
+   "topic_tag": "economy.bihar_economy.regional_economic_history",
+   "cb_id": "cb_economy_bihar_economy_and_regional_development_bihar_economic_history_and_state_formation",
+   "ttt_id": "ttt_economy_bihar_economy_and_regional_development_bihar_economic_history_and_state_formation",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/bihar_economy_and_regional_development/bihar_industry_transport_and_connectivity.json",
+   "subject": "economy",
+   "chapter": "Bihar Economy: Agriculture, Industry and Connectivity",
+   "title_en": "Bihar's Industry vs Transport and Market Connectivity",
+   "topic_tag": "economy.bihar_economy.industry_and_transport",
+   "cb_id": "cb_economy_bihar_economy_and_regional_development_bihar_industry_transport_and_connectivity",
+   "ttt_id": "ttt_economy_bihar_economy_and_regional_development_bihar_industry_transport_and_connectivity",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/industry_and_development/industrial_policy_and_regional_development.json",
+   "subject": "economy",
+   "chapter": "Industry, Infrastructure and Development",
+   "title_en": "Balanced Regional Growth and Industrial Policy",
+   "topic_tag": "economy.indian_economy.industry_and_development",
+   "cb_id": "cb_economy_industry_and_development_industrial_policy_and_regional_development",
+   "ttt_id": "ttt_economy_industry_and_development_industrial_policy_and_regional_development",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/industry_and_development/industrial_sectors_and_msmes.json",
+   "subject": "economy",
+   "chapter": "Industry, Infrastructure and Development",
+   "title_en": "Manufacturing vs Services; MSME Role",
+   "topic_tag": "economy.indian_economy.industry_and_development",
+   "cb_id": "cb_economy_industry_and_development_industrial_sectors_and_msmes",
+   "ttt_id": "ttt_economy_industry_and_development_industrial_sectors_and_msmes",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/industry_and_development/infrastructure_and_public_private_partnership.json",
+   "subject": "economy",
+   "chapter": "Industry, Infrastructure and Development",
+   "title_en": "Public Infrastructure vs PPP vs Privatization",
+   "topic_tag": "economy.indian_economy.industry_and_development",
+   "cb_id": "cb_economy_industry_and_development_infrastructure_and_public_private_partnership",
+   "ttt_id": "ttt_economy_industry_and_development_infrastructure_and_public_private_partnership",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/inflation_and_prices/causes_and_effects_of_inflation.json",
+   "subject": "economy",
+   "chapter": "Inflation, Prices and Cost of Living",
+   "title_en": "Demand-Pull vs Cost-Push Inflation",
+   "topic_tag": "economy.indian_economy.inflation_and_prices",
+   "cb_id": "cb_economy_inflation_and_prices_causes_and_effects_of_inflation",
+   "ttt_id": "ttt_economy_inflation_and_prices_causes_and_effects_of_inflation",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/inflation_and_prices/inflation_and_price_indices.json",
+   "subject": "economy",
+   "chapter": "Inflation, Prices and Cost of Living",
+   "title_en": "CPI vs WPI vs GDP Deflator",
+   "topic_tag": "economy.indian_economy.inflation_and_prices",
+   "cb_id": "cb_economy_inflation_and_prices_inflation_and_price_indices",
+   "ttt_id": "ttt_economy_inflation_and_prices_inflation_and_price_indices",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/inflation_and_prices/inflation_control_and_monetary_policy.json",
+   "subject": "economy",
+   "chapter": "Inflation, Prices and Cost of Living",
+   "title_en": "Inflation Targeting, Repo Rate and Purchasing Power",
+   "topic_tag": "economy.financial_system.money_market_and_monetary_policy",
+   "cb_id": "cb_economy_inflation_and_prices_inflation_control_and_monetary_policy",
+   "ttt_id": "ttt_economy_inflation_and_prices_inflation_control_and_monetary_policy",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/national_income_and_sectors/economic_sectors_and_employment.json",
+   "subject": "economy",
+   "chapter": "Indian Economy: National Income and Sectors",
+   "title_en": "Primary vs Secondary vs Tertiary Sectors",
+   "topic_tag": "economy.indian_economy.sectors_and_national_income",
+   "cb_id": "cb_economy_national_income_and_sectors_economic_sectors_and_employment",
+   "ttt_id": "ttt_economy_national_income_and_sectors_economic_sectors_and_employment",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/national_income_and_sectors/growth_development_and_planning.json",
+   "subject": "economy",
+   "chapter": "Indian Economy: National Income and Sectors",
+   "title_en": "Economic Growth vs Development; Planning Institutions",
+   "topic_tag": "economy.indian_economy.planning_and_development",
+   "cb_id": "cb_economy_national_income_and_sectors_growth_development_and_planning",
+   "ttt_id": "ttt_economy_national_income_and_sectors_growth_development_and_planning",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/national_income_and_sectors/national_income_aggregates.json",
+   "subject": "economy",
+   "chapter": "Indian Economy: National Income and Sectors",
+   "title_en": "GDP vs GVA vs GNP vs National Income",
+   "topic_tag": "economy.indian_economy.sectors_and_national_income",
+   "cb_id": "cb_economy_national_income_and_sectors_national_income_aggregates",
+   "ttt_id": "ttt_economy_national_income_and_sectors_national_income_aggregates",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/planning_and_development/employment_labour_and_demographic_dividend.json",
+   "subject": "economy",
+   "chapter": "Economic Planning, Poverty and Employment",
+   "title_en": "Labour Force vs Workforce vs Unemployment Rate",
+   "topic_tag": "economy.indian_economy.economic_concepts",
+   "cb_id": "cb_economy_planning_and_development_employment_labour_and_demographic_dividend",
+   "ttt_id": "ttt_economy_planning_and_development_employment_labour_and_demographic_dividend",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/planning_and_development/planning_institutions_and_models.json",
+   "subject": "economy",
+   "chapter": "Economic Planning, Poverty and Employment",
+   "title_en": "Planning Commission vs NITI Aayog",
+   "topic_tag": "economy.indian_economy.planning_and_development",
+   "cb_id": "cb_economy_planning_and_development_planning_institutions_and_models",
+   "ttt_id": "ttt_economy_planning_and_development_planning_institutions_and_models",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/planning_and_development/poverty_inequality_and_human_development.json",
+   "subject": "economy",
+   "chapter": "Economic Planning, Poverty and Employment",
+   "title_en": "GDP vs HDI vs Poverty and Inequality",
+   "topic_tag": "economy.indian_economy.economic_concepts",
+   "cb_id": "cb_economy_planning_and_development_poverty_inequality_and_human_development",
+   "ttt_id": "ttt_economy_planning_and_development_poverty_inequality_and_human_development",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/poverty_employment_and_schemes/government_schemes_and_delivery.json",
+   "subject": "economy",
+   "chapter": "Poverty, Employment and Public Programmes",
+   "title_en": "Cash Transfer vs In-kind Benefit vs Public Works",
+   "topic_tag": "economy.indian_economy.government_schemes",
+   "cb_id": "cb_economy_poverty_employment_and_schemes_government_schemes_and_delivery",
+   "ttt_id": "ttt_economy_poverty_employment_and_schemes_government_schemes_and_delivery",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/poverty_employment_and_schemes/poverty_unemployment_and_livelihoods.json",
+   "subject": "economy",
+   "chapter": "Poverty, Employment and Public Programmes",
+   "title_en": "Open vs Disguised vs Seasonal Unemployment",
+   "topic_tag": "economy.indian_economy.economic_concepts",
+   "cb_id": "cb_economy_poverty_employment_and_schemes_poverty_unemployment_and_livelihoods",
+   "ttt_id": "ttt_economy_poverty_employment_and_schemes_poverty_unemployment_and_livelihoods",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/poverty_employment_and_schemes/social_protection_and_financial_inclusion.json",
+   "subject": "economy",
+   "chapter": "Poverty, Employment and Public Programmes",
+   "title_en": "Insurance vs Pension vs Credit Support",
+   "topic_tag": "economy.indian_economy.government_schemes",
+   "cb_id": "cb_economy_poverty_employment_and_schemes_social_protection_and_financial_inclusion",
+   "ttt_id": "ttt_economy_poverty_employment_and_schemes_social_protection_and_financial_inclusion",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/public_finance_and_budget/budget_receipts_and_expenditure.json",
+   "subject": "economy",
+   "chapter": "Public Finance, Budget and Fiscal Policy",
+   "title_en": "Revenue vs Capital Receipts and Expenditure",
+   "topic_tag": "economy.public_finance.budget_and_fiscal_policy",
+   "cb_id": "cb_economy_public_finance_and_budget_budget_receipts_and_expenditure",
+   "ttt_id": "ttt_economy_public_finance_and_budget_budget_receipts_and_expenditure",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/public_finance_and_budget/deficits_and_fiscal_rules.json",
+   "subject": "economy",
+   "chapter": "Public Finance, Budget and Fiscal Policy",
+   "title_en": "Fiscal Deficit vs Revenue Deficit vs Primary Deficit",
+   "topic_tag": "economy.public_finance.budget_and_fiscal_policy",
+   "cb_id": "cb_economy_public_finance_and_budget_deficits_and_fiscal_rules",
+   "ttt_id": "ttt_economy_public_finance_and_budget_deficits_and_fiscal_rules",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/public_finance_and_budget/fiscal_federalism_and_finance_commission.json",
+   "subject": "economy",
+   "chapter": "Public Finance, Budget and Fiscal Policy",
+   "title_en": "Union Budget vs State Budget; Finance Commission",
+   "topic_tag": "economy.public_finance.budget_and_fiscal_policy",
+   "cb_id": "cb_economy_public_finance_and_budget_fiscal_federalism_and_finance_commission",
+   "ttt_id": "ttt_economy_public_finance_and_budget_fiscal_federalism_and_finance_commission",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/taxation_trade_and_global_economy/direct_vs_indirect_taxes.json",
+   "subject": "economy",
+   "chapter": "Taxation, Trade and the Global Economy",
+   "title_en": "Direct Tax vs Indirect Tax",
+   "topic_tag": "economy.public_finance.taxation",
+   "cb_id": "cb_economy_taxation_trade_and_global_economy_direct_vs_indirect_taxes",
+   "ttt_id": "ttt_economy_taxation_trade_and_global_economy_direct_vs_indirect_taxes",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/taxation_trade_and_global_economy/gst_and_tax_federalism.json",
+   "subject": "economy",
+   "chapter": "Taxation, Trade and the Global Economy",
+   "title_en": "CGST vs SGST vs IGST",
+   "topic_tag": "economy.public_finance.taxation",
+   "cb_id": "cb_economy_taxation_trade_and_global_economy_gst_and_tax_federalism",
+   "ttt_id": "ttt_economy_taxation_trade_and_global_economy_gst_and_tax_federalism",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "economy/taxation_trade_and_global_economy/international_trade_and_balance_of_payments.json",
+   "subject": "economy",
+   "chapter": "Taxation, Trade and the Global Economy",
+   "title_en": "Trade, Balance of Payments and Global Institutions",
+   "topic_tag": "economy.international_economy.international_organizations",
+   "cb_id": "cb_economy_taxation_trade_and_global_economy_international_trade_and_balance_of_payments",
+   "ttt_id": "ttt_economy_taxation_trade_and_global_economy_international_trade_and_balance_of_payments",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/bihar_geography/bihar_location_and_physical_regions.json",
+   "subject": "geography",
+   "chapter": "Bihar Geography: Land, Rivers, Resources and People",
+   "title_en": "Bihar's Location, Plains and Physical Regions",
+   "topic_tag": "geography.bihar_geography.physical_features",
+   "cb_id": "cb_geography_bihar_geography_bihar_location_and_physical_regions",
+   "ttt_id": "ttt_geography_bihar_geography_bihar_location_and_physical_regions",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/bihar_geography/bihar_resources_and_land_use.json",
+   "subject": "geography",
+   "chapter": "Bihar Geography: Land, Rivers, Resources and People",
+   "title_en": "Bihar's Resources, Land Use and Transport Links",
+   "topic_tag": "geography.bihar_geography.resources_and_surveys",
+   "cb_id": "cb_geography_bihar_geography_bihar_resources_and_land_use",
+   "ttt_id": "ttt_geography_bihar_geography_bihar_resources_and_land_use",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/bihar_geography/bihar_rivers_floods_and_agriculture.json",
+   "subject": "geography",
+   "chapter": "Bihar Geography: Land, Rivers, Resources and People",
+   "title_en": "Kosi vs Gandak vs Ganga in Bihar",
+   "topic_tag": "geography.bihar_geography.resources_and_surveys",
+   "cb_id": "cb_geography_bihar_geography_bihar_rivers_floods_and_agriculture",
+   "ttt_id": "ttt_geography_bihar_geography_bihar_rivers_floods_and_agriculture",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/earth_structure_and_landforms/earth_layers_and_rocks.json",
+   "subject": "geography",
+   "chapter": "Physical Geography: Earth, Rocks & Landforms",
+   "title_en": "Earth's Layers, Minerals and Rock Cycle",
+   "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+   "cb_id": "cb_geography_earth_structure_and_landforms_earth_layers_and_rocks",
+   "ttt_id": "ttt_geography_earth_structure_and_landforms_earth_layers_and_rocks",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/earth_structure_and_landforms/latitude_longitude_and_time.json",
+   "subject": "geography",
+   "chapter": "Physical Geography: Earth, Rocks & Landforms",
+   "title_en": "Latitude, Longitude and Indian Standard Time",
+   "topic_tag": "geography.cartography.maps_and_indian_regions",
+   "cb_id": "cb_geography_earth_structure_and_landforms_latitude_longitude_and_time",
+   "ttt_id": "ttt_geography_earth_structure_and_landforms_latitude_longitude_and_time",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/earth_structure_and_landforms/plate_tectonics_and_landforms.json",
+   "subject": "geography",
+   "chapter": "Physical Geography: Earth, Rocks & Landforms",
+   "title_en": "Plate Boundaries, Earthquakes and Mountains",
+   "topic_tag": "geography.physical_geography.earth_structure_and_landforms",
+   "cb_id": "cb_geography_earth_structure_and_landforms_plate_tectonics_and_landforms",
+   "ttt_id": "ttt_geography_earth_structure_and_landforms_plate_tectonics_and_landforms",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_climate_and_weather/atmosphere_and_seasons.json",
+   "subject": "geography",
+   "chapter": "India's Climate, Monsoon and Hazards",
+   "title_en": "Rotation vs Revolution; Atmosphere and Seasons",
+   "topic_tag": "geography.astronomy.earth_and_universe",
+   "cb_id": "cb_geography_indian_climate_and_weather_atmosphere_and_seasons",
+   "ttt_id": "ttt_geography_indian_climate_and_weather_atmosphere_and_seasons",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_climate_and_weather/monsoon_mechanism_and_seasons.json",
+   "subject": "geography",
+   "chapter": "India's Climate, Monsoon and Hazards",
+   "title_en": "Monsoon Mechanism and India's Seasons",
+   "topic_tag": "geography.physical_geography.climate_and_atmosphere",
+   "cb_id": "cb_geography_indian_climate_and_weather_monsoon_mechanism_and_seasons",
+   "ttt_id": "ttt_geography_indian_climate_and_weather_monsoon_mechanism_and_seasons",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_climate_and_weather/rainfall_cyclones_and_disasters.json",
+   "subject": "geography",
+   "chapter": "India's Climate, Monsoon and Hazards",
+   "title_en": "Flood vs Drought vs Cyclone",
+   "topic_tag": "geography.physical_geography.rivers_climate_and_disasters",
+   "cb_id": "cb_geography_indian_climate_and_weather_rainfall_cyclones_and_disasters",
+   "ttt_id": "ttt_geography_indian_climate_and_weather_rainfall_cyclones_and_disasters",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_minerals_energy_industry/conventional_and_renewable_energy.json",
+   "subject": "geography",
+   "chapter": "India's Minerals, Energy and Industries",
+   "title_en": "Coal vs Hydropower vs Solar and Wind",
+   "topic_tag": "geography.economic_geography.minerals_and_resources",
+   "cb_id": "cb_geography_indian_minerals_energy_industry_conventional_and_renewable_energy",
+   "ttt_id": "ttt_geography_indian_minerals_energy_industry_conventional_and_renewable_energy",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_minerals_energy_industry/industry_location_and_transport.json",
+   "subject": "geography",
+   "chapter": "India's Minerals, Energy and Industries",
+   "title_en": "Why Industries Locate Where They Do",
+   "topic_tag": "geography.economic_geography.minerals_and_resources",
+   "cb_id": "cb_geography_indian_minerals_energy_industry_industry_location_and_transport",
+   "ttt_id": "ttt_geography_indian_minerals_energy_industry_industry_location_and_transport",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_minerals_energy_industry/mineral_resources_and_distribution.json",
+   "subject": "geography",
+   "chapter": "India's Minerals, Energy and Industries",
+   "title_en": "Iron Ore vs Coal vs Petroleum Resources",
+   "topic_tag": "geography.economic_geography.minerals_and_resources",
+   "cb_id": "cb_geography_indian_minerals_energy_industry_mineral_resources_and_distribution",
+   "ttt_id": "ttt_geography_indian_minerals_energy_industry_mineral_resources_and_distribution",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_physiography/coastal_plains_and_islands.json",
+   "subject": "geography",
+   "chapter": "India's Physical Regions and Coasts",
+   "title_en": "Western Coast vs Eastern Coast and Islands",
+   "topic_tag": "geography.indian_geography.regions_and_features",
+   "cb_id": "cb_geography_indian_physiography_coastal_plains_and_islands",
+   "ttt_id": "ttt_geography_indian_physiography_coastal_plains_and_islands",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_physiography/himalayas_and_northern_plains.json",
+   "subject": "geography",
+   "chapter": "India's Physical Regions and Coasts",
+   "title_en": "Himalayas vs Northern Plains",
+   "topic_tag": "geography.indian_geography.regions_and_features",
+   "cb_id": "cb_geography_indian_physiography_himalayas_and_northern_plains",
+   "ttt_id": "ttt_geography_indian_physiography_himalayas_and_northern_plains",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_physiography/peninsular_plateau_and_desert.json",
+   "subject": "geography",
+   "chapter": "India's Physical Regions and Coasts",
+   "title_en": "Peninsular Plateau vs Indian Desert",
+   "topic_tag": "geography.indian_geography.regions_and_features",
+   "cb_id": "cb_geography_indian_physiography_peninsular_plateau_and_desert",
+   "ttt_id": "ttt_geography_indian_physiography_peninsular_plateau_and_desert",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_rivers_and_drainage/himalayan_vs_peninsular_rivers.json",
+   "subject": "geography",
+   "chapter": "India's Rivers, Drainage and Water Systems",
+   "title_en": "Himalayan Rivers vs Peninsular Rivers",
+   "topic_tag": "geography.physical_geography.rivers_and_drainage",
+   "cb_id": "cb_geography_indian_rivers_and_drainage_himalayan_vs_peninsular_rivers",
+   "ttt_id": "ttt_geography_indian_rivers_and_drainage_himalayan_vs_peninsular_rivers",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_rivers_and_drainage/indus_ganga_brahmaputra_systems.json",
+   "subject": "geography",
+   "chapter": "India's Rivers, Drainage and Water Systems",
+   "title_en": "Indus vs Ganga vs Brahmaputra Systems",
+   "topic_tag": "geography.physical_geography.rivers_and_drainage",
+   "cb_id": "cb_geography_indian_rivers_and_drainage_indus_ganga_brahmaputra_systems",
+   "ttt_id": "ttt_geography_indian_rivers_and_drainage_indus_ganga_brahmaputra_systems",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_rivers_and_drainage/rivers_lakes_dams_and_water.json",
+   "subject": "geography",
+   "chapter": "India's Rivers, Drainage and Water Systems",
+   "title_en": "Deltas vs Estuaries; Lakes and Water Management",
+   "topic_tag": "geography.physical_geography.rivers_climate_and_disasters",
+   "cb_id": "cb_geography_indian_rivers_and_drainage_rivers_lakes_dams_and_water",
+   "ttt_id": "ttt_geography_indian_rivers_and_drainage_rivers_lakes_dams_and_water",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_soils_forests_agriculture/indian_crops_and_seasons.json",
+   "subject": "geography",
+   "chapter": "India's Soils, Forests and Agriculture",
+   "title_en": "Kharif vs Rabi vs Zaid Crops",
+   "topic_tag": "geography.environment.soils_forests_and_land_use",
+   "cb_id": "cb_geography_indian_soils_forests_agriculture_indian_crops_and_seasons",
+   "ttt_id": "ttt_geography_indian_soils_forests_agriculture_indian_crops_and_seasons",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_soils_forests_agriculture/indian_soil_types.json",
+   "subject": "geography",
+   "chapter": "India's Soils, Forests and Agriculture",
+   "title_en": "Alluvial vs Black vs Red and Laterite Soils",
+   "topic_tag": "geography.environment.soils_forests_and_land_use",
+   "cb_id": "cb_geography_indian_soils_forests_agriculture_indian_soil_types",
+   "ttt_id": "ttt_geography_indian_soils_forests_agriculture_indian_soil_types",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/indian_soils_forests_agriculture/natural_vegetation_and_conservation.json",
+   "subject": "geography",
+   "chapter": "India's Soils, Forests and Agriculture",
+   "title_en": "Evergreen vs Deciduous vs Thorn Forests",
+   "topic_tag": "geography.environment.soils_forests_and_land_use",
+   "cb_id": "cb_geography_indian_soils_forests_agriculture_natural_vegetation_and_conservation",
+   "ttt_id": "ttt_geography_indian_soils_forests_agriculture_natural_vegetation_and_conservation",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/population_states_and_maps/indian_states_ut_and_regions.json",
+   "subject": "geography",
+   "chapter": "Population, States and Reading Maps",
+   "title_en": "States vs Union Territories and India's Regions",
+   "topic_tag": "geography.indian_geography.states_and_union_territories",
+   "cb_id": "cb_geography_population_states_and_maps_indian_states_ut_and_regions",
+   "ttt_id": "ttt_geography_population_states_and_maps_indian_states_ut_and_regions",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/population_states_and_maps/maps_scale_and_directions.json",
+   "subject": "geography",
+   "chapter": "Population, States and Reading Maps",
+   "title_en": "Map Scale vs Direction vs Grid References",
+   "topic_tag": "geography.cartography.maps_and_indian_regions",
+   "cb_id": "cb_geography_population_states_and_maps_maps_scale_and_directions",
+   "ttt_id": "ttt_geography_population_states_and_maps_maps_scale_and_directions",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "geography/population_states_and_maps/population_and_settlement.json",
+   "subject": "geography",
+   "chapter": "Population, States and Reading Maps",
+   "title_en": "Population Density vs Growth vs Migration",
+   "topic_tag": "geography.human_geography.population_and_settlement",
+   "cb_id": "cb_geography_population_states_and_maps_population_and_settlement",
+   "ttt_id": "ttt_geography_population_states_and_maps_population_and_settlement",
+   "evidence": {
+    "templated_stems": "10/10",
+    "placeholder_headings": "5/5",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/federalism_emergency_bodies/centre_state_relations.json",
+   "subject": "polity",
+   "chapter": "Federalism, Emergencies & Constitutional Bodies",
+   "title_en": "Union List vs State List vs Concurrent List",
+   "topic_tag": "polity.federalism.centre_state_relations",
+   "cb_id": "cb_polity_federalism_emergency_bodies_centre_state_relations",
+   "ttt_id": "ttt_polity_federalism_emergency_bodies_centre_state_relations",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/federalism_emergency_bodies/constitutional_bodies.json",
+   "subject": "polity",
+   "chapter": "Federalism, Emergencies & Constitutional Bodies",
+   "title_en": "Election Commission vs CAG, UPSC and Finance Commission",
+   "topic_tag": "polity.constitutional_bodies.election_and_audit",
+   "cb_id": "cb_polity_federalism_emergency_bodies_constitutional_bodies",
+   "ttt_id": "ttt_polity_federalism_emergency_bodies_constitutional_bodies",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/federalism_emergency_bodies/emergency_provisions.json",
+   "subject": "polity",
+   "chapter": "Federalism, Emergencies & Constitutional Bodies",
+   "title_en": "National Emergency vs President's Rule vs Financial Emergency",
+   "topic_tag": "polity.emergency.emergency_provisions",
+   "cb_id": "cb_polity_federalism_emergency_bodies_emergency_provisions",
+   "ttt_id": "ttt_polity_federalism_emergency_bodies_emergency_provisions",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/judiciary/judicial_review_and_pil.json",
+   "subject": "polity",
+   "chapter": "Indian Judiciary: Courts, Rights & Review",
+   "title_en": "Judicial Review, PIL and Court Independence",
+   "topic_tag": "polity.judiciary.courts_and_judicial_system",
+   "cb_id": "cb_polity_judiciary_judicial_review_and_pil",
+   "ttt_id": "ttt_polity_judiciary_judicial_review_and_pil",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/judiciary/supreme_court_and_high_courts.json",
+   "subject": "polity",
+   "chapter": "Indian Judiciary: Courts, Rights & Review",
+   "title_en": "Supreme Court vs High Courts",
+   "topic_tag": "polity.judiciary.courts_and_judicial_system",
+   "cb_id": "cb_polity_judiciary_supreme_court_and_high_courts",
+   "ttt_id": "ttt_polity_judiciary_supreme_court_and_high_courts",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/judiciary/writs_and_remedies.json",
+   "subject": "polity",
+   "chapter": "Indian Judiciary: Courts, Rights & Review",
+   "title_en": "Five Writs: Which Remedy Fits?",
+   "topic_tag": "polity.judiciary.courts_and_judicial_system",
+   "cb_id": "cb_polity_judiciary_writs_and_remedies",
+   "ttt_id": "ttt_polity_judiciary_writs_and_remedies",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/state_and_local_government/governor_and_chief_minister.json",
+   "subject": "polity",
+   "chapter": "State Government and Local Self-Government",
+   "title_en": "Governor vs Chief Minister",
+   "topic_tag": "polity.state_executive.governor_and_chief_minister",
+   "cb_id": "cb_polity_state_and_local_government_governor_and_chief_minister",
+   "ttt_id": "ttt_polity_state_and_local_government_governor_and_chief_minister",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/state_and_local_government/local_self_government.json",
+   "subject": "polity",
+   "chapter": "State Government and Local Self-Government",
+   "title_en": "Panchayat vs Municipality",
+   "topic_tag": "polity.local_government.panchayati_raj_and_municipalities",
+   "cb_id": "cb_polity_state_and_local_government_local_self_government",
+   "ttt_id": "ttt_polity_state_and_local_government_local_self_government",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/state_and_local_government/state_legislature.json",
+   "subject": "polity",
+   "chapter": "State Government and Local Self-Government",
+   "title_en": "State Assembly vs Legislative Council",
+   "topic_tag": "polity.state_legislature.state_legislatures",
+   "cb_id": "cb_polity_state_and_local_government_state_legislature",
+   "ttt_id": "ttt_polity_state_and_local_government_state_legislature",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/union_executive/ordinances_and_executive_power.json",
+   "subject": "polity",
+   "chapter": "Union Executive: President, Prime Minister & Council",
+   "title_en": "Ordinance vs Act: Temporary Law-making",
+   "topic_tag": "polity.union_executive.president_vice_president_and_prime_minister",
+   "cb_id": "cb_polity_union_executive_ordinances_and_executive_power",
+   "ttt_id": "ttt_polity_union_executive_ordinances_and_executive_power",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/union_executive/president_and_vice_president.json",
+   "subject": "polity",
+   "chapter": "Union Executive: President, Prime Minister & Council",
+   "title_en": "President and Vice-President: Constitutional Roles",
+   "topic_tag": "polity.union_executive.president_vice_president_and_prime_minister",
+   "cb_id": "cb_polity_union_executive_president_and_vice_president",
+   "ttt_id": "ttt_polity_union_executive_president_and_vice_president",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  },
+  {
+   "rel_path": "polity/union_executive/prime_minister_and_council.json",
+   "subject": "polity",
+   "chapter": "Union Executive: President, Prime Minister & Council",
+   "title_en": "Prime Minister vs Council of Ministers",
+   "topic_tag": "polity.union_executive.president_vice_president_and_prime_minister",
+   "cb_id": "cb_polity_union_executive_prime_minister_and_council",
+   "ttt_id": "ttt_polity_union_executive_prime_minister_and_council",
+   "evidence": {
+    "templated_stems": "10/10",
+    "distinct_options_in_40_slots": 10,
+    "anchor_equals_why_students_fail": true,
+    "alert0_equals_quick_anchor": true
+   }
+  }
+ ]
+}

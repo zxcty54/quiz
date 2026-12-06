@@ -1,0 +1,59 @@
+[
+  {
+    "day": 215,
+    "month": 8,
+    "expectedKind": "proven",
+    "category": "Everyday physics aur safety",
+    "card": {
+      "title": "Bijli sirf light aur awaaz nahi: gamma rays aur antimatter bhi?",
+      "hook": "6 February 2017 ko Japan ke Kashiwazaki mein lightning ke turant baad detectors ne teen gamma-ray bursts record kiye — ek positron annihilation ka signature tha.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "6 February 2017 ko Japan ke Kashiwazaki city, Niigata mein lightning ke turant baad gamma-ray detectors ne teen bursts record kiye — ek millisecond se chhota flash, ek afterglow, aur lagbhag ek minute chalne wala positron signal.",
+      "central_question": "Lightning se gamma rays aur antimatter kaise nikalte hain, aur thunder baad mein kyun sunai deta hai?",
+      "explanation": [
+        {
+          "heading": "Light flash, sound baad mein: gap ka physics",
+          "text": "Lightning ek powerful electrical discharge hai. NASA ke educational explanation ke mutabik discharge ke aas-paas ki hawa bahut rapidly heat aur expand hoti hai; is sudden expansion se pressure wave banti hai, jo sound ke roop mein thunder sunai deti hai. Light sound se bahut faster travel karti hai, isliye flash pehle dikhta hai aur garaj seconds baad. Flash-to-thunder gap se approximate distance ka idea milta hai, exact location nahi."
+        },
+        {
+          "heading": "2015 se Japan ke coast par gamma-ray detectors",
+          "text": "Kyoto University ke Teruaki Enoto aur unki team ne Japan ke western coastal areas mein chhote gamma-ray detectors lagane ka kaam 2015 mein shuru kiya. 6 February 2017 ko Kashiwazaki city, Niigata mein ek lightning strike ke turant baad detectors ne ek millisecond se bhi chhota gamma-ray flash record kiya. Data analysis mein teen distinct bursts mile."
+        },
+        {
+          "heading": "Teen bursts: flash, afterglow, ek minute ki line",
+          "text": "Pehla burst lightning strike se tha aur ek millisecond se chhota tha. Doosra ek afterglow tha jo several dozens of milliseconds mein decay hua. Teesra prolonged emission lagbhag ek minute tak chala. November 2017 mein Nature mein publish hui report (Enoto et al., Nature 551:481-484) ne ise lightning se triggered photonuclear reactions ka conclusive observational evidence bataya."
+        },
+        {
+          "heading": "Gamma rays nitrogen se neutron nikalte hain",
+          "text": "Thunderclouds ke electric fields relativistic electrons ko accelerate karte hain, aur yeh electrons bremsstrahlung gamma rays emit karte hain. Itni energy waale gamma rays atmosphere ke nitrogen se neutron nikal sakte hain; us neutron ke reabsorption se afterglow bana. Neutron-poor aur unstable nitrogen atoms ke breakdown se positrons release hue, jo electrons se collide karke annihilation events mein gamma rays dete hain."
+        },
+        {
+          "heading": "Settled kya hai, aur kya abhi open hai",
+          "text": "Flash aur thunder ka time gap settled physics hai. Gamma rays, neutrons aur positron annihilation wala hissa ek naya observational result hai: yeh ground-based detections abhi limited events par based hain, aur har storm mein kitna material produce hota hai yeh fully quantify nahi hua. Safety rule unchanged: thunder sunte hi substantial building ya fully enclosed metal vehicle mein chale jaayein, aur local alerts follow karein."
+        }
+      ],
+      "real_world_connection": "Yeh research storm physics aur radiation monitoring dono ke liye relevant hai. Zameen par safety rule wahi rehta hai: thunder sunte hi indoor jaayein, aur flash-to-thunder gap se sirf approximate distance ka idea lein.",
+      "reality_check": {
+        "established": "Lightning ke baad gamma-ray bursts, neutrons aur positron annihilation signals ground detectors se observe hue hain.",
+        "misconception": "Gamma-ray flash ka matlab nahi ki lightning ke paas rehna safe hai; thunder sunte hi indoor jaana chahiye."
+      },
+      "status": "Proven: gamma rays aur positrons observed; poori chain quantify nahi hui",
+      "sources": [
+        {
+          "title": "NASA JPL: lightning, thunder and safety",
+          "url": "https://scijinks.jpl.nasa.gov/lightning"
+        },
+        {
+          "title": "Sci.News (2017): Lightning Strikes Produce Antimatter Particles in Earth’s Atmosphere",
+          "url": "https://www.sci.news/physics/lightning-strikes-antimatter-05460.html"
+        },
+        {
+          "title": "Enoto et al., Nature 551:481-484 (2017): Photonuclear reactions triggered by lightning discharge",
+          "url": "https://www.nature.com/articles/nature24630"
+        }
+      ]
+    }
+  }
+]

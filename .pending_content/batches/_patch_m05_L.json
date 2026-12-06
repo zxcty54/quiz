@@ -1,0 +1,426 @@
+[
+  {
+    "day": 136,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "1995 mein Hubble ne sky ke ek apparently khaali hisse ko 10 din tak dekha. Sawaal tha: wahan sach mein kuch nahi hai, ya hamari light collect karne ki limit hai?",
+    "real_life_scene": "1995 mein Hubble Space Telescope ne sky ke ek chhote, apparently empty patch ki multiple exposures li. Combined image mein faint galaxies saamne aayi jo pehle dikhi nahi thi.",
+    "status": "Proven: long exposure se faint galaxies dikhi; field poora census nahi tha",
+    "b": [
+      {
+        "i": 0,
+        "h": "1995: ek chhota empty patch"
+      },
+      {
+        "i": 1,
+        "h": "Long exposure faint light jama karta hai"
+      },
+      {
+        "i": 2,
+        "h": "Brief observation sirf bright objects dikhata hai"
+      },
+      {
+        "i": 3,
+        "h": "Exposures ko align aur combine karna"
+      },
+      {
+        "i": 4,
+        "h": "Deep Field poora census nahi tha"
+      }
+    ]
+  },
+  {
+    "day": 137,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Us waqt ke atomic model mein positive charge spread out maana jaata tha. Par gold foil se kuch alpha particles bade angles par mud gaye — wo model fit nahi baitha.",
+    "real_life_scene": "Hans Geiger aur Ernest Marsden ne Ernest Rutherford ke research group mein thin gold foil se alpha-particle scattering study ki — 1911 mein uske result ne atomic model badal diya.",
+    "status": "Proven: dense nucleus ka inference scattering se mila",
+    "b": [
+      {
+        "i": 0,
+        "h": "Gold foil par alpha particles"
+      },
+      {
+        "i": 1,
+        "h": "Zyadaatar nikal gaye, kuch mud gaye"
+      },
+      {
+        "i": 2,
+        "h": "Spread-out charge wala model fit nahi baitha"
+      },
+      {
+        "i": 3,
+        "h": "Positive nucleus aur deflection"
+      },
+      {
+        "i": 4,
+        "h": "Ye direct photograph nahi tha"
+      },
+      {
+        "i": 5,
+        "h": "Gold ko chunne ka practical reason"
+      }
+    ]
+  },
+  {
+    "day": 138,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Bahut tiny cells ko metal tweezers se pakadna mushkil hai. Arthur Ashkin ne focused laser light se microscopic particles trap karna dikhaya — 2018 mein Nobel mila.",
+    "real_life_scene": "1986 mein Arthur Ashkin ne focused laser light se microscopic particles ko trap karne ki technique develop ki; 2018 mein is kaam par Physics Nobel ka hissa mila.",
+    "status": "Proven: optical tweezers real tool hain; force bahut chhoti hoti hai",
+    "b": [
+      {
+        "i": 0,
+        "h": "1986: laser se particle trap"
+      },
+      {
+        "i": 1,
+        "h": "Light momentum carry karti hai"
+      },
+      {
+        "i": 2,
+        "h": "Metal tweezers cells ke liye kaam nahi karte"
+      },
+      {
+        "i": 3,
+        "h": "Focused beam particle ko centre mein kheenchti hai"
+      },
+      {
+        "i": 4,
+        "h": "DNA stretch aur molecular motors ke experiments"
+      },
+      {
+        "i": 5,
+        "h": "Displacement se force ka hisaab"
+      }
+    ]
+  },
+  {
+    "day": 139,
+    "month": 5,
+    "expectedKind": "proven",
+    "title": "Venus clouds se dhaka tha — surface ka pata kaise chale?",
+    "hook": "Venus clouds se dhaka tha, isliye surface visible light se nahi dikhta tha. 14 December 1962 ko Mariner 2 ne measure kiya — Venus surprisingly hot nikla.",
+    "real_life_scene": "14 December 1962 ko NASA ka Mariner 2 Venus ke paas se guzra — kisi doosre planet ka pehla successful spacecraft flyby. Uske infrared aur microwave measurements ne Venus ko bahut hot bataya.",
+    "status": "Proven: Mariner 2 ne hot Venus measure kiya; ek flyby poori tasveer nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "14 December 1962: Venus ke paas se"
+      },
+      {
+        "i": 1,
+        "h": "Infrared aur microwave signals"
+      },
+      {
+        "i": 2,
+        "h": "Clouds ke neeche dekhna kyun zaroori tha"
+      },
+      {
+        "i": 3,
+        "h": "Measurements ko interpret karna"
+      },
+      {
+        "i": 4,
+        "h": "Baad ki missions ne aur detail di"
+      },
+      {
+        "i": 5,
+        "h": "Ek single flyby ki limit"
+      }
+    ]
+  },
+  {
+    "day": 140,
+    "month": 5,
+    "expectedKind": "proven",
+    "title": "Invisible waves se message bhejna possible hai — ye pehle prove kaise hua?",
+    "hook": "1888 mein Heinrich Hertz ne electromagnetic waves ka experimental evidence diya. Detect karna aur message bhejna alag steps the — credit ka sawaal 1943 tak gaya.",
+    "real_life_scene": "1888 mein Heinrich Hertz ne electromagnetic waves ka experimental evidence diya, aur 21 June 1943 ko Marconi Wireless Telegraph Co. v. United States ka faisla aaya — jise aksar galat padha jaata hai.",
+    "b": [
+      {
+        "i": 0,
+        "h": "1888: Hertz ka experimental evidence"
+      },
+      {
+        "i": 1,
+        "h": "Radio waves aur light dono EM waves hain"
+      },
+      {
+        "i": 2,
+        "h": "Maxwell ki theory ko test karna"
+      },
+      {
+        "i": 3,
+        "h": "Transmitter se receiver tak signal"
+      },
+      {
+        "i": 4,
+        "h": "Marconi akela inventor nahi tha"
+      }
+    ]
+  },
+  {
+    "day": 141,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Atoms ko visible-light microscope se resolve karna possible nahi tha. 1912 mein ek idea aaya: crystal ko X-rays ka grating banao — aur pattern ne structure bata di.",
+    "real_life_scene": "1912 mein Max von Laue ne propose kiya ki crystal X-rays ko diffract kar sakta hai; Walter Friedrich aur unke colleague ne wo experiment karke diffraction spots record kiye.",
+    "status": "Proven: diffraction se structure nikalti hai; image direct photograph nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "1912: crystal as X-ray grating"
+      },
+      {
+        "i": 1,
+        "h": "Diffraction regular structure ka pattern hai"
+      },
+      {
+        "i": 2,
+        "h": "Atoms ko microscope se resolve karna mushkil tha"
+      },
+      {
+        "i": 3,
+        "h": "Scattered waves ka interference"
+      },
+      {
+        "i": 4,
+        "h": "Structure calculation aur data quality"
+      },
+      {
+        "i": 5,
+        "h": "Candidate structures ko compare karna"
+      }
+    ]
+  },
+  {
+    "day": 142,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Workers metals aur chemicals se sick ho rahe the, par symptoms ko workplace se jodna mushkil tha. 1911–1920 ki studies ne wo link evidence ke saath rakha.",
+    "real_life_scene": "Early 1900s mein physician Alice Hamilton ne industrial workers ki health study ki, aur 1911–1920 ke U.S. Bureau of Labor studies ne workplace exposure aur illness ka connection document kiya.",
+    "status": "Proven: occupational exposure aur illness ka link established hai",
+    "b": [
+      {
+        "i": 0,
+        "h": "Early 1900s: Alice Hamilton ki study"
+      },
+      {
+        "i": 1,
+        "h": "Occupational medicine kya dekhti hai"
+      },
+      {
+        "i": 2,
+        "h": "Symptoms ko workplace se jodna mushkil tha"
+      },
+      {
+        "i": 3,
+        "h": "Lead poisoning dose aur duration par depend"
+      },
+      {
+        "i": 4,
+        "h": "Ventilation, training aur monitoring"
+      }
+    ]
+  },
+  {
+    "day": 143,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Purane Chinese medical texts clue de sakte the, par malaria ki treatment ke liye experiments zaroori the. Tu Youyou ko 2015 mein Medicine Nobel ka hissa mila.",
+    "real_life_scene": "1960s mein Project 523 ke dauran Tu Youyou aur colleagues ne traditional medical sources se clues nikale, aur 2015 mein Tu Youyou ko artemisinin par Medicine Nobel ka hissa diya gaya.",
+    "status": "Proven: artemisinin therapies kaam karti hain; raw plant safe nahi hoti",
+    "b": [
+      {
+        "i": 3,
+        "h": "Traditional text clue deta hai, dose nahi"
+      },
+      {
+        "i": 4,
+        "h": "Combination therapy resistance kyun rokti hai"
+      },
+      {
+        "i": 5,
+        "h": "Plant se derived hona safe hone ka proof nahi"
+      }
+    ]
+  },
+  {
+    "day": 144,
+    "month": 5,
+    "expectedKind": "proven",
+    "real_life_scene": "20 July 1969 ko Neil Armstrong aur Buzz Aldrin lunar module Eagle se descend kar rahe the, tab computer par 1202 alarm aaya. Mission control mein guidance officer Steve Bales aur colleagues ne continue ka call liya.",
+    "status": "Proven: 1202 alarm overload ka tha; exact software sequence par limits",
+    "b": [
+      {
+        "i": 3,
+        "h": "Computer ki resources bahut limited thin"
+      },
+      {
+        "i": 4,
+        "h": "Training aur simulation ke basis par call"
+      },
+      {
+        "i": 5,
+        "h": "Design aur teamwork, par exact details limited"
+      }
+    ]
+  },
+  {
+    "day": 145,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "1920s mein radium wali glow paint fashionable thi. Dial paint karne wali workers ko wo radiation ka price chukana pada jo unhe bataaya hi nahi gaya tha.",
+    "real_life_scene": "1920s mein United States ki kai women workers watch aur instrument dials par radium-containing glowing paint lagati thin. Baad mein unhone workplace practices aur compensation ke liye legal action kiya.",
+    "status": "Proven: radium exposure se illness hui; risk communication fail hua",
+    "b": [
+      {
+        "i": 3,
+        "h": "Glow paint attractive thi, risk nahi bataya gaya"
+      },
+      {
+        "i": 4,
+        "h": "Symptoms turant saamne nahi aate"
+      },
+      {
+        "i": 5,
+        "h": "Risk communication aur compensation ka sabak"
+      }
+    ]
+  },
+  {
+    "day": 146,
+    "month": 5,
+    "expectedKind": "proven",
+    "real_life_scene": "26 April 1920 ko Harlow Shapley aur Heber Curtis ne universe ke scale par apne differing views present kiye. 1920s mein Edwin Hubble ne Andromeda mein Cepheid variable stars identify kiye.",
+    "status": "Proven: Andromeda ek alag galaxy hai; distances calibration par depend",
+    "b": [
+      {
+        "i": 3,
+        "h": "Spiral nebulae ki distances uncertain thin"
+      },
+      {
+        "i": 4,
+        "h": "Shapley ne Sun ko centre se hataya"
+      },
+      {
+        "i": 5,
+        "h": "Cepheids aur Leavitt relation se distance"
+      }
+    ]
+  },
+  {
+    "day": 147,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Ek chhote DNA sample se kaam karna mushkil tha — quantity kam pad jaati thi. 1980s mein Kary Mullis ka repeating-cycle idea aaya, aur 1993 mein Nobel mila.",
+    "real_life_scene": "1980s mein Kary Mullis aur colleagues ne polymerase chain reaction develop ki, aur 1993 mein Mullis ko uske liye Chemistry Nobel ka hissa mila. PCR repeated temperature cycles par tika hai.",
+    "status": "Proven: PCR kaam karti hai; contamination false positives de sakti hai",
+    "b": [
+      {
+        "i": 1,
+        "h": "Repeated temperature cycles ke steps"
+      },
+      {
+        "i": 3,
+        "h": "Primers target ko kaise chunte hain"
+      },
+      {
+        "i": 4,
+        "h": "Har cycle mein quantity badhti hai, efficiency vary"
+      },
+      {
+        "i": 5,
+        "h": "Contamination false positives deta hai"
+      }
+    ]
+  },
+  {
+    "day": 148,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Glass mein signal loss itna tha ki light ko door tak bhejna practical nahi lagta tha. 1966 mein Charles K. Kao ne bataya: problem impurities ki hai, glass ki nahi.",
+    "real_life_scene": "1966 mein engineer Charles K. Kao ne glass fibres mein signal loss study kiya aur dikhaya ki impurities kam karne se light door tak ja sakti hai. 2009 mein is kaam par Physics Nobel ka hissa mila.",
+    "status": "Proven: pure glass se long-distance light; amplifiers zaroori hain",
+    "b": [
+      {
+        "i": 3,
+        "h": "Copper wires ki limit kya thi"
+      },
+      {
+        "i": 4,
+        "h": "Core aur cladding ka refractive index"
+      },
+      {
+        "i": 5,
+        "h": "Attenuation aur dispersion ko manage karna"
+      }
+    ]
+  },
+  {
+    "day": 149,
+    "month": 5,
+    "expectedKind": "unsolved",
+    "real_life_scene": "1953 mein Stanley Miller ne Harold Urey ke guidance mein water aur gases wale apparatus mein electrical sparks chalaye, aur amino acids mile. Living cell nahi bani.",
+    "status": "Unsolved: amino acids bane, par origin of life ka raasta abhi khula hai",
+    "b": [
+      {
+        "i": 3,
+        "h": "Non-living processes se organic molecules"
+      },
+      {
+        "i": 4,
+        "h": "Sparks lightning jaisa role nibhate the"
+      },
+      {
+        "i": 5,
+        "h": "Amino acids se life tak ka gap"
+      }
+    ]
+  },
+  {
+    "day": 150,
+    "month": 5,
+    "expectedKind": "proven",
+    "real_life_scene": "1970s mein X-ray astronomy missions ne Cygnus X-1 se unusual high-energy radiation aur rapid variations record ki. Decades baad 2019 mein Event Horizon Telescope ne black hole ki image di.",
+    "status": "Proven: Cygnus X-1 strong black-hole candidate; evidence combined hai",
+    "b": [
+      {
+        "i": 3,
+        "h": "Event horizon ke andar se light nahi aati"
+      },
+      {
+        "i": 4,
+        "h": "Gas flow se heat aur radiation"
+      },
+      {
+        "i": 5,
+        "h": "Ek flash par inference nahi tika"
+      }
+    ]
+  },
+  {
+    "day": 151,
+    "month": 5,
+    "expectedKind": "proven",
+    "real_life_scene": "1974 mein Russell Hulse aur Joseph Taylor ne ek binary pulsar discover kiya jiski orbit dheere-dheere shrink ho rahi thi. 1993 mein unhe Physics Nobel mila, aur 2015 mein LIGO ne direct detection ki.",
+    "status": "Proven: orbital decay prediction se match hua; 2015 detection alag milestone",
+    "b": [
+      {
+        "i": 3,
+        "h": "Spacetime mein ripples ka idea test karna"
+      },
+      {
+        "i": 4,
+        "h": "Pulse arrival times se orbital period"
+      },
+      {
+        "i": 5,
+        "h": "Indirect aur direct evidence alag hain"
+      }
+    ]
+  }
+]

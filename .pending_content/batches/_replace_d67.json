@@ -1,0 +1,55 @@
+[
+  {
+    "day": 67,
+    "month": 3,
+    "expectedKind": "unsolved",
+    "category": "Maths",
+    "card": {
+      "title": "Ye sawaal maths kabhi hal nahi kar sakti — aur ye sabit ho chuka hai",
+      "hook": "Cantor ne poocha: integers aur reals ke beech teesra size hai? Hilbert ka pehla problem. Jawab: standard axioms se ye na prove ho sakta hai, na disprove.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "1900, Paris: Hilbert ne 20th century ke liye 23 open problems ki list rakhi. Sabse pehla tha Cantor ka continuum hypothesis. 63 saal baad jawab aaya — par wo jawab koi answer nahi tha.",
+      "central_question": "Natural numbers aur real numbers ke beech ka koi infinite set hai?",
+      "explanation": [
+        {
+          "heading": "Cantor ne kya poocha",
+          "text": "1874 mein Cantor ne dikhaya ki natural aur algebraic numbers ke beech one-to-one correspondence hai, par natural aur real numbers ke beech nahi. 1878 tak unhone 1-1 correspondence ko hi 'same size' ka criterion maan liya — matlab infinity ke ek se zyada level hote hain. Turant sawaal: kya reals ka koi intermediate size ka subset hai? Isi koshish se set theory ka janm hua."
+        },
+        {
+          "heading": "Hilbert ne ise pehla problem banaya",
+          "text": "Hilbert khud ispe lade aur nakaam rahe. Cantor bhi zindagi bhar koshish karte rahe. Sadi ke aadhe tak sawaal wahi khada tha — itna central ki ise mathematics ke foundations ka test case maana jaane laga."
+        },
+        {
+          "heading": "Gödel 1940: isse galat nahi kaha ja sakta",
+          "text": "Gödel ne constructible universe banaya aur prove kiya: agar ZFC consistent hai to ZFC + CH bhi consistent hai. Matlab standard axioms se CH ko refute karna namumkin hai. Ye aadha jawab tha, aur 23 saal tak wahi raha."
+        },
+        {
+          "heading": "Cohen 1963: isse sahi bhi nahi kaha ja sakta",
+          "text": "Paul Cohen — number theory se aaye, logic ka background nahi — ne forcing technique banayi aur dikhaya ki ZFC + 'CH galat hai' bhi consistent hai. Dono results milke: CH ZFC se independent hai. Cohen ko 1966 ka Fields Medal mila."
+        },
+        {
+          "heading": "Do log, do alag nateeje",
+          "text": "Cohen (pluralist) kehte the independence ne sawaal khud khatm kar diya — CH ka koi jawab hai hi nahi; aap CH maan lo ya uska negation, dono consistent mathematics banti hai. Gödel (non-pluralist) maante the ki ye sirf humare axioms ki kami dikhata hai, aur naye axioms — large cardinals — CH ko settle karenge."
+        },
+        {
+          "heading": "Gödel ka apna idea isi pe fail hua",
+          "text": "Agle 30 saal mein large cardinal axioms ne independence-era ke darjanon sawaal solve kiye — par CH ko chhua tak nahi. Levy aur Solovay ke results dikhate hain ki standard large cardinals CH ko settle hi nahi kar sakte. Yaani Gödel ne test case wahi chuna jahan unka programme fail hota hai. Aaj bhi Woodin ka omega-logic aur 'generic multiverse' isi sawaal pe kaam karte hain."
+        }
+      ],
+      "real_world_connection": "Independence ka idea sirf philosophy nahi hai: Paris-Harrington theorem ne arithmetic mein bhi natural undecidability dikhayi, aur computer science ka halting problem usi family ka sabse practical nateeja hai.",
+      "reality_check": {
+        "established": "CH ZFC se independent hai — Gödel (1940) aur Cohen (1963) ne dono direction prove kiye, assuming ZFC consistent hai.",
+        "misconception": "Ise settle ya refuted bolna — dono galat. Aur iska matlab ye nahi ki mathematics unreliable hai."
+      },
+      "status": "Still unsolved: independent of the standard axioms",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy: The Continuum Hypothesis",
+          "url": "https://plato.stanford.edu/entries/continuum-hypothesis/"
+        }
+      ]
+    }
+  }
+]

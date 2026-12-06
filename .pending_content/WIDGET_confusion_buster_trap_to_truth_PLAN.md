@@ -412,12 +412,12 @@ write in this service should be checked twice.
 
 ## HOME FEED + HEADINGS — user decisions (12 Oct 2026, evening)
 
-- **Reality Check widget home se off** (content safe): `home_tab.dart` se sirf
-  card + import hataya; model, service, hub/topic screens, teaser card, bundled
-  index (`assets/data/reality_truth_cards.json`) aur 31 artwork webp sab git me
-  zinda hain. Wapas lane ka tarika home_tab me comment ke roop me likha hai.
-  (31 webp + index abhi bhi APK me bundled hain — unbundle ka faisla abhi nahi
-  liya gaya; science-stories wala pattern istemaal ho sakta hai.)
+- **Reality Check retired** (content safe): pehle home slot gaya, phir user ke
+  kahne par poora widget code delete — teaser card, hub + topic screens, model,
+  service — aur bundled 31 artwork webp + pubspec ki asset line bhi. Sirf
+  content JSON bacha: `assets/data/reality_truth_cards.json` (700,745 B).
+  Poora code commit `5968c7f` me wapas mil sakta hai; revive steps home_tab ke
+  comment me likhe hain.
 - **KYB-jaisa heading dono concept cards par:** pehle card ka hero text *aaj ka
   topic* tha aur widget ki pehchan sirf 9.5px eyebrow me thi — pehli nazar me
   pata nahi chalta tha ki widget kis bare me hai. Ab `_TeaserChrome` ka header:

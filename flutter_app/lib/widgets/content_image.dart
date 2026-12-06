@@ -4,11 +4,12 @@ import 'package:flutter/material.dart';
 /// A picture from the `content_base` collections, bundled inside the app.
 ///
 /// Callers pass the repository-relative path the content already uses
-/// (`assets/knowyourbihar/rivers.webp`, `assets/reality_truth/zone_….webp`) and
-/// this widget maps it to the copy that ships in the APK under
-/// `assets/images/`. Bundling is the point: the artwork renders on a first
-/// launch, offline, with no request and no CDN in the path - the same choice
-/// the daily science stories made.
+/// (`assets/knowyourbihar/rivers.webp`) and this widget maps it to the copy
+/// that ships in the APK under `assets/images/`. Bundling is the point: the
+/// artwork renders on a first launch, offline, with no request and no CDN in
+/// the path - the same choice the daily science stories made. A collection
+/// whose bundle was retired with its widget (the reality-check artwork,
+/// 12 Oct 2026) simply resolves through the mirror fallback below.
 ///
 /// The public CDN mirrors are kept strictly as a fallback, for a build where an
 /// image was not bundled or a path the bundle does not carry yet. Both layers

@@ -1,0 +1,293 @@
+[
+  {
+    "day": 152,
+    "month": 6,
+    "expectedKind": "proven",
+    "title": "Purane rocket ka code naye rocket mein daala — 40 second mein kya bigda?",
+    "hook": "Ariane 5 ki maiden flight 4 June 1996 ko hui. Purane rocket ka guidance software reuse hua — aur ek number uski limit se bahar chala gaya.",
+    "real_life_scene": "4 June 1996 ko European Space Agency ka Ariane 5 apni maiden flight par launch hua. Launch ke lagbhag 40 second baad vehicle ka breakup hua — guidance software mein ek numerical conversion problem thi.",
+    "status": "Proven: conversion overflow se guidance fail hua; reuse ki assumptions",
+    "b": [
+      {
+        "i": 0,
+        "h": "4 June 1996: maiden flight"
+      },
+      {
+        "i": 1,
+        "h": "Guidance software mein kya problem thi"
+      },
+      {
+        "i": 2,
+        "h": "Guidance system kya karta hai"
+      },
+      {
+        "i": 3,
+        "h": "Floating-point se integer conversion"
+      },
+      {
+        "i": 4,
+        "h": "Code reuse tabhi safe jab assumptions verify ho"
+      }
+    ]
+  },
+  {
+    "day": 153,
+    "month": 6,
+    "expectedKind": "proven",
+    "hook": "1854 mein London ke Soho mein cholera phaila. Us waqt ka common idea 'bad air' tha — par ek doctor ne deaths ka map aur ek paani ke pump ko compare kiya.",
+    "real_life_scene": "1854 mein London ke Soho area mein cholera outbreak hua. Doctor John Snow ne cases aur deaths ki locations ko map par rakha aur unhe drinking water supply se compare kiya.",
+    "status": "Proven: contaminated water ka link; pump handle hatana akela proof nahi tha",
+    "b": [
+      {
+        "i": 0,
+        "h": "1854 Soho: deaths ka map"
+      },
+      {
+        "i": 1,
+        "h": "'Bad air' wali theory ke against"
+      },
+      {
+        "i": 2,
+        "h": "Ek observation par conclusion nahi tha"
+      },
+      {
+        "i": 3,
+        "h": "Cholera body ko kaise nuksan deta hai"
+      },
+      {
+        "i": 4,
+        "h": "Outbreak already declining tha"
+      }
+    ]
+  },
+  {
+    "day": 154,
+    "month": 6,
+    "expectedKind": "proven",
+    "real_life_scene": "30 June 1908 ko Siberia ke remote Tunguska region mein eyewitnesses ne bright fireball aur massive explosion dekhi. Trees bade area mein gir gaye, par obvious giant crater nahi mila.",
+    "status": "Proven: airburst hua; object ka exact type conclusive nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "30 June 1908: Tunguska fireball"
+      },
+      {
+        "i": 1,
+        "h": "Crater kyun nahi mila"
+      },
+      {
+        "i": 2,
+        "h": "Size aur composition par debate"
+      },
+      {
+        "i": 3,
+        "h": "Witness accounts aur trees ki direction"
+      },
+      {
+        "i": 4,
+        "h": "Remote location ne sampling mushkil ki"
+      },
+      {
+        "i": 5,
+        "h": "Damage pattern airburst ka case banata hai"
+      }
+    ]
+  },
+  {
+    "day": 155,
+    "month": 6,
+    "expectedKind": "proven",
+    "real_life_scene": "1859 mein astronomer Richard Carrington ne Sun par ek bright flare observe ki, aur uske baad strong geomagnetic storm aaya jisse telegraph systems disturb hue.",
+    "status": "Proven: 1859 ka storm real tha; modern grid par impact uncertain",
+    "b": [
+      {
+        "i": 0,
+        "h": "1859: flare aur geomagnetic storm"
+      },
+      {
+        "i": 1,
+        "h": "Charged particles field ko disturb karte hain"
+      },
+      {
+        "i": 2,
+        "h": "NOAA space weather monitor karta hai"
+      },
+      {
+        "i": 3,
+        "h": "Flare aur CME alag cheezein hain"
+      },
+      {
+        "i": 4,
+        "h": "Long conductors mein induced currents"
+      },
+      {
+        "i": 5,
+        "h": "Aurora dekhna aur grid risk alag hain"
+      }
+    ]
+  },
+  {
+    "day": 156,
+    "month": 6,
+    "expectedKind": "divided",
+    "real_life_scene": "1976 mein NASA ke Viking landers ne Mars soil par biology experiments kiye. Gilbert Levin aur team ko ek interesting response mila, par non-biological chemistry ko rule out karna mushkil raha.",
+    "status": "Divided: response mila, par life ka conclusion inconclusive raha",
+    "b": [
+      {
+        "i": 0,
+        "h": "1976: Viking landers ke experiments"
+      },
+      {
+        "i": 1,
+        "h": "Biological ya chemical — dono possible"
+      },
+      {
+        "i": 2,
+        "h": "NASA ne findings inconclusive kaha"
+      },
+      {
+        "i": 3,
+        "h": "Direct soil test ka faayda"
+      },
+      {
+        "i": 4,
+        "h": "Oxidising soil chemistry ne picture badla"
+      }
+    ]
+  },
+  {
+    "day": 157,
+    "month": 6,
+    "expectedKind": "divided",
+    "hook": "1963 ke Yale experiment mein logon ko laga ki wo kisi aur ko electric shock de rahe hain. Result ne obedience aur research ethics dono par sawaal khade kiye.",
+    "real_life_scene": "1963 mein Yale University ke psychologist Stanley Milgram ne obedience experiments report kiye. Participants ko teacher role diya gaya aur experimenter ke prompts ne pressure banaya.",
+    "status": "Divided: obedience data real hai, interpretation contested",
+    "b": [
+      {
+        "i": 0,
+        "h": "1963: Yale ke obedience experiments"
+      },
+      {
+        "i": 1,
+        "h": "Deception aur distress ka cost"
+      },
+      {
+        "i": 2,
+        "h": "Baad ke researchers ne design challenge kiya"
+      },
+      {
+        "i": 3,
+        "h": "Teacher role aur experimenter ke prompts"
+      },
+      {
+        "i": 4,
+        "h": "Informed consent aur debriefing ke norms"
+      },
+      {
+        "i": 5,
+        "h": "Value aur dignity ka balance"
+      }
+    ]
+  },
+  {
+    "day": 158,
+    "month": 6,
+    "expectedKind": "disproven",
+    "hook": "1903 mein René Blondlot ne N-rays report ki aur kuch labs ne bhi wahi dekha. 1904 mein ek physicist ne setup ka critical part chhupa kar remove kar diya.",
+    "real_life_scene": "1903 mein René Blondlot ne N-rays naam ki radiation report ki. 1904 mein physicist Robert W. Wood ne secretly setup ka critical component remove kiya, phir bhi wahi observation report hua.",
+    "status": "Disproven: independent labs reproduce nahi kar paayi; N-rays nahi mile",
+    "b": [
+      {
+        "i": 0,
+        "h": "1903: N-rays ka claim"
+      },
+      {
+        "i": 1,
+        "h": "Independent labs reproduce nahi kar paayi"
+      },
+      {
+        "i": 2,
+        "h": "Blinding aur instrument checks zaroori"
+      },
+      {
+        "i": 3,
+        "h": "Faint changes par expectation ka asar"
+      },
+      {
+        "i": 4,
+        "h": "1904: Wood ka secret test"
+      },
+      {
+        "i": 5,
+        "h": "Blinding ka matlab kya hota hai"
+      }
+    ]
+  },
+  {
+    "day": 159,
+    "month": 6,
+    "expectedKind": "proven",
+    "real_life_scene": "1996 mein Scotland ke Roslin Institute mein Dolly sheep born hui; 1997 mein research publish hui. Team mein Ian Wilmut aur unke colleagues the.",
+    "status": "Proven: adult cell se clone bana; duplicate perfect nahi hoti",
+    "b": [
+      {
+        "i": 0,
+        "h": "1996 Roslin: Dolly ka janm"
+      },
+      {
+        "i": 1,
+        "h": "Nuclear transfer ka tareeka"
+      },
+      {
+        "i": 2,
+        "h": "Welfare aur success rate ke sawaal"
+      },
+      {
+        "i": 3,
+        "h": "Specialised cell wapas kitni flexible hui"
+      },
+      {
+        "i": 4,
+        "h": "Nuclear transfer inefficient tha"
+      },
+      {
+        "i": 5,
+        "h": "Long-term follow-up zaroori tha"
+      }
+    ]
+  },
+  {
+    "day": 160,
+    "month": 6,
+    "expectedKind": "proven",
+    "hook": "1962 mein marine biologist Rachel Carson ki book Silent Spring publish hui. Usne DDT aur doosre pesticides par sawaal uthaye — aur industry ne strong response diya.",
+    "real_life_scene": "1962 mein Rachel Carson ki book Silent Spring publish hui, jisme DDT aur other pesticides ke widespread use par sawaal uthaye gaye. Industry ka response strong tha.",
+    "status": "Proven: book ne debate aur environmental oversight ko influence kiya",
+    "b": [
+      {
+        "i": 0,
+        "h": "1962: Silent Spring publish hui"
+      },
+      {
+        "i": 1,
+        "h": "Effect target insect tak limited nahi hota"
+      },
+      {
+        "i": 2,
+        "h": "Risk assessment dono side dekhta hai"
+      },
+      {
+        "i": 3,
+        "h": "Persistent chemicals food web mein jaate hain"
+      },
+      {
+        "i": 4,
+        "h": "Har pesticide identically harmful nahi"
+      },
+      {
+        "i": 5,
+        "h": "Risk chemical, dose aur ecosystem par depend"
+      }
+    ]
+  }
+]

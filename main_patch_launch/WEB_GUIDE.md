@@ -104,9 +104,11 @@ sahi folder me nahi pahunchi. Check karo ki
 - **Native white frame hatana** (Flutter splash se pehle ka ek pal): iske liye
   `android_overlay/app/src/main/res/` ke kai files web se upload karne padenge.
   Pehle upar wale 3 step kar lo; ye baad me dekh lenge.
-- **Offline category artwork**: 50 `.webp` + `content_image.dart` + pubspec ki
-  2 lines — chaaron saath, warna build fail. Web se 50 file upload thakaane
-  wala kaam hai, isliye tabhi karo jab sach me chahiye.
+- **Offline category artwork**: 19 `knowyourbihar` `.webp` +
+  `content_image.dart` + pubspec ki 1 line — teeno saath, warna build fail.
+  Web se 19 file upload thakaane wala kaam hai, isliye tabhi karo jab sach me
+  chahiye. (Reality-check artwork bundle ab hai hi nahi — widget retire ho
+  chuka, sirf uska JSON bacha hai.)
 - **1.4 MB bachana**: main par `assets/data/science_stories_month_01..12.json`
   abhi bhi bundled hain jabki science-story card hat chuka hai. Web se un 12
   files ko delete kar sakte ho (har file → 🗑 Delete → Commit to main).

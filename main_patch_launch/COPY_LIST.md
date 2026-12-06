@@ -94,17 +94,16 @@ sirf CDN se image khinchna hai.
 | --- | --- |
 | `flutter_app/lib/widgets/content_image.dart` | different (main 129L CDN-only, yahan 172L bundled) |
 | `flutter_app/assets/images/knowyourbihar/` — 19 `.webp` | ❌ missing |
-| `flutter_app/assets/images/reality_truth/` — 31 `.webp` | ❌ missing |
-| `flutter_app/pubspec.yaml` — 2 asset lines | ❌ missing |
+| `flutter_app/pubspec.yaml` — 1 asset line (+ comment) | ❌ missing |
 
-**Chaaron ek saath hi le jao.** Sirf `content_image.dart` ya sirf `pubspec.yaml`
+**Teeno ek saath hi le jao.** Sirf `content_image.dart` ya sirf `pubspec.yaml`
 gaya to `flutter build` fail hoga: "asset directory doesn't exist".
+(Reality-check artwork is branch se hat chuka hai — wo ab bundle nahi hota.)
 
 ```bash
 git archive origin/arena/203fc61a-quiz \
   flutter_app/lib/widgets/content_image.dart \
   flutter_app/assets/images/knowyourbihar \
-  flutter_app/assets/images/reality_truth \
   flutter_app/pubspec.yaml | tar -x
 ```
 
@@ -134,6 +133,26 @@ workflow ise gracefully handle karta hai: secret `GOOGLE_SERVICES_JSON_BASE64`
 (Firebase config ko git me rakhna aapka call hai).
 
 ---
+
+## 6. Reality Check — code delete, sirf JSON content bacha
+
+Is branch par reality widget ka poora code hataya gaya hai: teaser card, hub +
+topic screens, model, service — aur bundled 31 artwork `.webp` + pubspec ki
+asset line bhi. Jo bacha hai wo sirf content hai:
+`flutter_app/assets/data/reality_truth_cards.json` (700,745 B), future use ke
+liye dono branches par.
+
+Main par abhi bhi wo 5 dart files + 31 webp + pubspec line maujood hain. Jab
+aap section 1B wala naya `home_tab.dart` main par lagayenge, wo code dead ho
+jayega (koi import nahi). Main ko bhi is branch jaisa karna ho to wahan bhi
+yahi 5 files, `flutter_app/assets/images/reality_truth/` folder aur pubspec ki
+`- assets/images/reality_truth/` line hata dena — **JSON mat hatana**.
+
+Code wapas chahiye ho to commit `5968c7f` me poora maujood hai:
+
+```bash
+git show 5968c7f:flutter_app/lib/widgets/reality_truth_teaser_card.dart
+```
 
 ## Copy MAT karna — main ka apna kaam overwrite ho jayega
 

@@ -1,0 +1,96 @@
+[
+  {
+    "day": 1,
+    "month": 1,
+    "expectedKind": "proven",
+    "real_life_scene": "Andromeda galaxy lagbhag 25 lakh light-years door hai. Jo roshni aaj hum tak pahunchti hai wo lagbhag 25 lakh saal pehle wahan se nikli thi — yaani hum ek purani tasveer dekh rahe hain."
+  },
+  {
+    "day": 2,
+    "month": 1,
+    "expectedKind": "proven",
+    "real_life_scene": "1975 mein Steve Selvin ne American Statistician mein ek probability problem bheji: teen darwaze, ek car. Naam Monty Hall ke game show par pada, aur jawab aaj bhi counterintuitive lagta hai.",
+    "b": [
+      {
+        "i": 0,
+        "t": "Teen band doors hain. Ek ke peeche car hai, do ke peeche goats hain. Car har door ke peeche equally likely hai. Aap ek door choose karte hain. Host ko pata hai car kahan hai. Woh hamesha aapke na chune hue doors mein se goat wala door kholta hai aur hamesha switch karne ka option deta hai. Agar uske paas do goat doors hon, woh kisi ek ko khol sakta hai. Is problem ko 1975 mein Selvin ne American Statistician mein publish kiya tha, aur naam Let's Make a Deal ke host Monty Hall par pada."
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "month": 1,
+    "expectedKind": "proven",
+    "real_life_scene": "1610 ke aas-paas Galileo ne telescope se Jupiter ke chaar objects ko uske around move karte dekha. Ye us waqt chal rahe Earth-centred model ke liye direct challenge tha, aur 1633 mein unka trial hua."
+  },
+  {
+    "day": 4,
+    "month": 1,
+    "expectedKind": "underReview",
+    "real_life_scene": "1822 aur 1845 mein jo equations bani, aaj unhi se aircraft ke around hawa, rivers ka paani aur weather ke models ka hisaab lagta hai. 2026 mein ek AI-produced proof ne ek case mein breakdown ka claim kiya."
+  },
+  {
+    "day": 5,
+    "month": 1,
+    "expectedKind": "proven",
+    "real_life_scene": "December 1903 mein Samuel Langley ka full-size Aerodrome A launch attempt fail hua aur machine paani mein gir gayi. 1914 mein Glenn Curtiss ne usi aircraft ko modifications ke saath rebuild karke brief flights kiye."
+  },
+  {
+    "day": 6,
+    "month": 1,
+    "expectedKind": "unsolved",
+    "real_life_scene": "December 2013 tak A. J. Yee aur S. Kondo pi ke 12.1 trillion digits calculate kar chuke the. Itne digits mein aapka phone number dhoondha ja sakta hai — par normality ka proof abhi bhi nahi hai.",
+    "b": [
+      {
+        "i": 4,
+        "t": "Computer pi ke already calculated digits mein particular pattern search kar sakta hai. Agar aapka number mil jaaye, woh ek matching sequence ka result hoga; isse yeh prove nahi hota ki pi aapko jaanta hai ya future predict karta hai. Aur ek particular pattern milna, har possible pattern ke liye proof nahi hai. December 2013 tak Yee aur Kondo ne pi ke 12.1 trillion digits calculate kar liye the."
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "month": 1,
+    "expectedKind": "unsolved",
+    "real_life_scene": "15 August 1977 ko Ohio State University ke Big Ear radio telescope ne ek strong unexpected signal record kiya jo ~72 second chala. Follow-up searches mein wahi signal reliably repeat nahi hua."
+  },
+  {
+    "day": 8,
+    "month": 1,
+    "expectedKind": "proven",
+    "real_life_scene": "1572 mein Tycho Brahe aur doosre observers ne sky mein ek unusually bright point dekha. 2008 mein Oliver Krause aur colleagues ne us explosion ki delayed light echo ka spectrum study kiya."
+  },
+  {
+    "day": 9,
+    "month": 1,
+    "expectedKind": "proven",
+    "real_life_scene": "1928 mein Alexander Fleming ki ek laboratory dish par accidentally mould aa gaya, aur uske aas-paas bacteria ki growth nahi hui. Us observation se widely available dawai ban-ne mein 1945 tak ka waqt laga."
+  },
+  {
+    "day": 10,
+    "month": 1,
+    "expectedKind": "disproven",
+    "real_life_scene": "2011 mein OPERA team ne CERN se Gran Sasso bheje neutrinos ko light se ~60 nanosecond jaldi pahunchte report kiya. 2012 mein timing system ke fibre-optic connection ka fault nikla aur results consistent mile."
+  },
+  {
+    "day": 16,
+    "month": 1,
+    "expectedKind": "proven",
+    "real_life_scene": "Perth, Australia: pathologist Robin Warren ko stomach biopsies mein curved bacteria dikhe. 1984 mein Barry Marshall ne lab mein ugaya H. pylori khud pee liya — gastritis hui, phir antibiotics se theek hue."
+  },
+  {
+    "day": 19,
+    "month": 1,
+    "expectedKind": "unsolved",
+    "real_life_scene": "2010 ke fall se 2011 ke spring tak NIST aur NC State ke experiment ne ultracold neutrons ko magnetic trap mein rok kar data collect kiya. Sensitivity roughly ten seconds tak simti — aur trap-beam gap aaj bhi unexplained hai.",
+    "b": [
+      {
+        "i": 3,
+        "t": "Bottle method mein researchers stored neutrons ki number change measure karte hain. Beam method mein moving neutron beam ke decay se bane protons count kiye jaate hain. Dono techniques alag measurements aur corrections par depend karti hain. Historically averages mein roughly eight seconds ka gap scientific uncertainty ke comparison mein notable raha hai. NIST aur NC State ke ek magnetic-trap experiment ne 2010 ke fall se 2011 ke spring tak data collect kiya, par statistical sensitivity roughly ten seconds tak simat gayi."
+      },
+      {
+        "i": 4,
+        "t": "Neutron lifetime early universe mein hydrogen aur helium formation ki calculations, aur particle physics ke tests ke liye relevant hai. Difference measurement errors, hard-to-detect systematic effects ya kisi aur explanation ki taraf point kar sakta hai. Abhi is gap ko automatically new physics ya kisi ek team ki mistake nahi keh sakte. Better experiments aur independent cross-checks zaroori hain, taaki hidden measurement errors ko identify kiya ja sake. NIST ke mutabik trap aur beam results ka discrepancy abhi bhi samajh mein nahi aaya."
+      }
+    ]
+  }
+]

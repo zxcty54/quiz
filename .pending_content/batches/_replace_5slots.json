@@ -1,0 +1,283 @@
+[
+  {
+    "day": 78,
+    "month": 3,
+    "expectedKind": "proven",
+    "category": "Biology",
+    "card": {
+      "title": "Jenner ki report Royal Society ne reject ki, phir law ne vaccine compulsory kiya",
+      "hook": "14 May 1796 ko Jenner ne 8 saal ke James Phipps ko cowpox diya. Report Royal Society ne reject ki; 1853 ke law ne vaccination compulsory kar di.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Aaj vaccine ek routine step lagta hai. 1840 mein England ne purani variolation practice ko illegal kar diya, aur 1853 ke Act ne har newborn ki vaccination compulsory kar di; mana karne par fine lagta tha.",
+      "central_question": "Variolation se vaccination tak kya badla, aur compulsion ne opposition kyun badhaya?",
+      "explanation": [
+        {
+          "heading": "Variolation kaam karti thi, par risky thi",
+          "text": "Variolation mein jaan-boojh kar smallpox ka material healthy insaan ko diya jaata tha. Isse infection se hone wali deaths dramatic tarike se girtin, par risks significant the, jismein naye smallpox outbreaks trigger hone ka khatra bhi shaamil tha. Yeh ek continuous supply par depend karti thi: material ke liye smallpox-infected log chahiye hote the. 18th century mein variolation widely practise hone lagi, aur ek simple observation par zyada dhyan gaya."
+        },
+        {
+          "heading": "1774: Jesty, phir 14 May 1796: Jenner",
+          "text": "Dairy workers aksar serious smallpox se bache rehte the, kyunki cows ki cowpox unmein mild hoti thi. Aisi protection ki reports 1760s mein circulate kar rahi thin; cowpox Orthopoxvirus genus ka member hai, jismein variola bhi hai. 1774 mein farmer Benjamin Jesty ne apni wife aur do beto ko cowpox material se inoculate kiya; woh baad ke epidemics mein healthy rahe, par publish nahi kiya. 14 May 1796 ko Jenner ne 8 saal ke James Phipps ko milkmaid Sarah Nelms ka cowpox material diya; Phipps halka bimaar hua, theek ho gaya. July mein use smallpox material se variolate kiya gaya: disease nahi hui."
+        },
+        {
+          "heading": "Royal Society ne reject ki; 1798 monograph",
+          "text": "Jenner ki initial report Royal Society ne reject kar di; 1798 mein unhone khud ek monograph chhaapi jismein Phipps aur 22 additional cases documented the. Isi approach ko “vaccination” kaha gaya, Latin ke vacca yaani cow ke naam par. 1800 tak vaccination Europe aur United States tak phail chuki thi. 1800s mein cowpox aur horsepox dono use hue, aur Jenner ke original vaccine mein exactly kaun sa virus tha, yeh aaj bhi unknown hai. Modern smallpox vaccine mein vaccinia virus hota hai, jo cowpox se related par genetically distinct hai."
+        },
+        {
+          "heading": "1840: variolation illegal; 1853: compulsion",
+          "text": "Vaccination Act 1840 ne variolation ko formally outlaw kar diya. 1853 ke Act ne England mein paida hue sabhi bachchon ke liye smallpox vaccination compulsory kar di, mana karne par fines lagte the. Isi se first anti-vaccination movement bani, jo itni significant hui ki 1896 mein ek commission appoint kiya gaya. Commission ne conclude kiya ki vaccination disease se protective hai, lekin financial penalties ke against recommend kiya. 1898 ke Act ne parents ko certificate of conscientious objection lene ki ijazat di."
+        },
+        {
+          "heading": "Immunity kitni der chalti, kya open hai",
+          "text": "Vaccine ka mechanism 20th century tak clear nahi tha. 1970s ke studies ne suggest kiya ki pre-existing neutralizing titres protection ko predict karte hain. 2003 mein un logon ka analysis hua jo 25 se 75 saal pehle vaccinate hue the: 90 % mein antibody titres highly stable the aur vaccinia-specific T cells mile; kareeb 50 % protection ke liye sufficient maane gaye. WHO ne 1980 mein smallpox ko eradicated declare kiya. Limits: iska matlab yeh nahi ki koi vaccine har person mein 100 % protection degi; effectiveness product aur disease se vary karti hai."
+        }
+      ],
+      "real_world_connection": "Compulsion ka sawaal aaj bhi repeat hota hai: 1853 ke fines se first anti-vaccination movement bani, 1896 ki commission ne protection maani par penalties ke against recommend kiya, aur 1898 ke Act ne conscientious objection ka certificate allowed kiya.",
+      "reality_check": {
+        "established": "Cowpox-based vaccination smallpox se protect karti thi; WHO ne 1980 mein smallpox eradicated declare kiya.",
+        "misconception": "Jenner ka idea turant accept nahi hua, aur unke original vaccine ka exact virus aaj bhi unknown hai."
+      },
+      "status": "Proven: vaccination protect karti thi; compulsory law ne opposition badhaya",
+      "sources": [
+        {
+          "title": "Nature Reviews Immunology (2020): Putting smallpox out to pasture",
+          "url": "https://www.nature.com/articles/d42859-020-00007-6"
+        },
+        {
+          "title": "WHO: how vaccines work",
+          "url": "https://www.who.int/news-room/feature-stories/detail/how-do-vaccines-work"
+        }
+      ]
+    }
+  },
+  {
+    "day": 83,
+    "month": 3,
+    "expectedKind": "proven",
+    "category": "Space",
+    "card": {
+      "title": "Jo blink taaron ko jhilmilata hai, wahi 8 m telescope ko 20 cm bana deti hai",
+      "hook": "Earth ki atmosphere 8 m telescope ki resolution 20 cm jaisi kar deti hai. Iska solution ek classified military program tha, jo May 1991 mein declassify hua.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Garam road ke upar door ki cheez hilti dikhti hai — wahi effect aasmaan mein hota hai. 1953 mein Horace Babcock ne isi turbulence ko correct karne ka idea diya, par kaam ka system classified defense research se aaya.",
+      "central_question": "Atmospheric turbulence star light ko kaise distort karti hai, aur telescopes use kaise correct karte hain?",
+      "explanation": [
+        {
+          "heading": "Seeing 1 arcsecond, ideal limit 0.012",
+          "text": "Telescope bante hi pata chala ki observations ki quality atmospheric turbulence se limited hai: short exposures distort hoti hain, long exposures blur. Newton ne kaha tha ki clear observations ke liye oonche pahaadon par jaana padega. Par Maunakea ya Chile ke pahaadon par bhi turbulence visible light mein kisi bhi arbitrarily bade telescope ki resolution ko ek 20-cm telescope tak gher deti hai. Perfect resolution 500 nm par 8 m telescope ke liye 0.012 arcsecond hoti hai, jabki typical seeing kareeb 1 arcsecond: do orders of magnitude worse."
+        },
+        {
+          "heading": "Point source blink karta, disk nahi",
+          "text": "Atmosphere mein alag temperature aur density wali air layers move karti hain, jisse light ki direction thodi-thodi badalti rehti hai. Door ke taare almost point source dikhte hain, isliye unki brightness aur position rapidly fluctuate karti lag sakti hai. Planets larger apparent disks dikhate hain, aur disk ke alag points ki light fluctuations ko average kar deti hai, isliye planets generally kam twinkle karte hain. Star ki actual power har second usi tarah nahi badal rahi hoti."
+        },
+        {
+          "heading": "1953 ka idea, 1973 ka pehla demo",
+          "text": "1953 mein Horace Babcock ne adaptive optics ka concept diya: turbulence ke wavefront aberrations ko sensor se measure karo aur corrector se compensate karo. Babcock ko limitation bhi pata thi: technique sirf bright guide stars ke aas-paas kaam karegi, yaani sky ka bahut chhota hissa. DARPA ki funding aur push se defense-oriented research early 1970s mein shuru hui. 1973 mein laboratory mein pehla successful demo hua: Real-Time Atmospheric Compensator, RTAC. Baad mein field tests aaye aur CIS jaise systems Air Force Maui Optical Station par lage."
+        },
+        {
+          "heading": "1989: COME-ON ne starlight dekhi",
+          "text": "Mid-1980s tak detectors, deformable mirrors aur reconstructors available the, par restricted use ke saath. Europe mein Léna, Fontanella, Merkle aur Gaffard ne COME-ON shuru kiya: 19-actuator deformable mirror, 20-subaperture Shack-Hartmann wavefront sensor aur 32 × 32 pixel near-infrared imager. November 1989 mein France ke Observatoire de Haute-Provence par iski first light hui aur usne 1.5-m telescope ki near-infrared diffraction limit achieve ki. Baad mein ise ESO ke La Silla 3.6-m telescope par 1992 tak chalaya."
+        },
+        {
+          "heading": "May 1991: classified kaam khula",
+          "text": "May 1991 mein US Department of Defence ke adaptive optics kaam ka bada hissa declassify hua. Yeh research 1970s se DARPA aur Strategic Defense Initiative ke under chal rahi thi; declassified hisse mein laser beams se aasmaan mein artificial guide star banane ka kaam bhi tha. Laser guide star AO ke demos 1995 mein Multi-Mirror Telescope aur 1996 mein Lick ke 3-m Shane telescope par hue. Keck ne 2003 mein LGS mode mein loop close kiya, aur 2004 se 2012 ke beech saare LGS-based astronomy papers ka 72 % usi system se aaya. Limits: AO ko ek reference chahiye aur correction ek limited field tak hoti hai."
+        }
+      ],
+      "real_world_connection": "Adaptive optics ne ground telescopes ko space bhejne ki zaroorat kam ki. Rigaut ke mutabik AO ab major observatories mein kareeb 25 % allocated observing time leta hai, aur yehi technique solar imaging aur retina jaisi medical imaging mein bhi use hoti hai.",
+      "reality_check": {
+        "established": "Atmospheric turbulence star twinkling ka main reason hai, aur adaptive optics isi distortion ko deformable mirror se correct karti hai.",
+        "misconception": "Star har blink mein on-off nahi hota; telescope ka blur lens ki quality nahi, beech ki hawa ka effect hai."
+      },
+      "status": "Proven: turbulence blink aur blur karti; fix 1991 mein declassify hua",
+      "sources": [
+        {
+          "title": "Rigaut 2015, PASP 127:1197 — Astronomical Adaptive Optics",
+          "url": "https://iopscience.iop.org/article/10.1086/684512"
+        },
+        {
+          "title": "Physics Today (Feb 1992): DOD adaptive optics declassified",
+          "url": "https://physicstoday.aip.org/news/making-stars-to-see-stars-dod-adaptive-optics-work-is-declassified"
+        },
+        {
+          "title": "NASA: stars twinkle",
+          "url": "https://spaceplace.nasa.gov/stars/en/"
+        }
+      ]
+    }
+  },
+  {
+    "day": 164,
+    "month": 6,
+    "expectedKind": "proven",
+    "category": "Everyday technology",
+    "card": {
+      "title": "Battery ki zindagi ka test saalon leta tha; model ne 16 din mein chun liya",
+      "hook": "Ek charging protocol ki cycle life jaanne mein mahine lagte the. 2020 mein ek closed-loop system ne 224 protocols mein se behtareen wale 16 din mein chun liye.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Fast charging ka promise hai ki gaadi 10 minute mein kaafi charge ho jaaye. Par 2019 tak har protocol ko end tak test karna mahine ka kaam tha, aur current-voltage combinations hazaaron bante hain.",
+      "central_question": "Battery kitni der chalegi, yeh pehle se predict karna possible kaise hua?",
+      "explanation": [
+        {
+          "heading": "Zindagi ka test mahine se saal tak",
+          "text": "Battery ki lifetime maximize karna ek common goal hai, par ek hi experiment mein lifetime evaluate karne mein mahine se saal tak lag jaate hain. Iski wajah sirf time nahi: parameter space bada hai aur cell-to-cell sampling variability bhi zyada hai, isliye experiments ki badi sankhya chahiye hoti hai. Asli challenge yeh hai ki experiments ki sankhya aur unki duration dono ko kam kiya jaaye. Charging protocol isi problem ka hissa hai, kyunki current aur voltage ka profile aging ko directly affect karta hai."
+        },
+        {
+          "heading": "124 cells, 150 se 2,300 cycles",
+          "text": "Severson aur unke colleagues ne 2019 mein ek comprehensive dataset banaya: 124 commercial lithium iron phosphate aur graphite cells ko fast-charging conditions par cycle kiya gaya. Inki cycle lives widely varying thin, 150 se 2,300 cycles tak. Matlab ek hi type ke commercial cells bhi same protocol par itna alag behave kar sakte hain ki best case worst case se kareeb 15 guna lamba chalta hai. Data publicly available rakha gaya, aur processing code bhi release kiya gaya. Yahi variability prediction ko mushkil aur zaroori dono banati hai."
+        },
+        {
+          "heading": "Pehle 100 cycles se prediction",
+          "text": "Model ke features discharge capacity se nahi, discharge voltage curves se banaye gaye, jo abhi capacity degradation dikhane wale cycles se pehle ke hote hain. Best models ne first 100 cycles se cycle life quantitatively predict karne mein 9.1 % test error diya; in 100 cycles mein capacity initial se median 0.2 % hi badhi thi, yaani degradation visibly shuru nahi hui thi. Classification ke liye sirf first 5 cycles se 4.9 % test error mila. Yani cell ka lambe samay ka behaviour shuruaati voltage signature mein already likha hota hai."
+        },
+        {
+          "heading": "224 protocols, 16 din ka closed loop",
+          "text": "Attia aur colleagues ne 2020 mein isi early-prediction model ko Bayesian optimization se joda, jo exploration aur exploitation ko balance karta hai. System six-step, ten-minute fast-charging protocols ke parameter space ko explore karta tha aur 224 candidates mein se high-cycle-life protocols 16 din mein identify kar leta. Wahi kaam exhaustive search se, bina early prediction ke, 500 din se zyada leta. Loop automatically past experiments ka feedback future decisions mein daalta hai, isliye har round mehnga nahi hota."
+        },
+        {
+          "heading": "Limits: ek chemistry, ek test bed",
+          "text": "Yeh result strong hai par narrow: cells commercial lithium iron phosphate aur graphite the, aur protocols fast-charging type ke six-step, ten-minute patterns the. Early prediction ka 9.1 % error average hai; har individual cell ke liye guarantee nahi. 16 din ka number exhaustive baseline se compare karke nikla hai, yaani speed ka claim setup par depend karta hai. Dusri chemistries, temperatures aur real driving profiles par transfer alag se test karna padega. Broader point: jahan ek experiment mahine leta hai, wahan early signal plus smart search experiment count ko gira sakta hai."
+        }
+      ],
+      "real_world_connection": "Severson ke 2019 dataset mein 124 commercial cells ki cycle life 150 se 2,300 tak phaili thi. Attia ke 2020 closed-loop run ne early prediction ko Bayesian optimization se jodkar 224 six-step, ten-minute protocols mein se high-life wale 16 din mein chun liye; exhaustive search ko 500 din se zyada lagte.",
+      "reality_check": {
+        "established": "Commercial lithium-ion cells ki cycle life pehle cycles ke discharge voltage curves se predict ki ja sakti hai.",
+        "misconception": "Cell zindagi bhar ek hi predictable curve par ghistta nahi; batches aur conditions se result badalta hai."
+      },
+      "status": "Proven: pehle 100 cycles se cycle life predict hoti hai",
+      "sources": [
+        {
+          "title": "Attia et al. 2020, Nature 578: Closed-loop optimization of fast-charging protocols",
+          "url": "https://www.nature.com/articles/s41586-020-1994-5"
+        },
+        {
+          "title": "Severson et al. 2019, Nature Energy 4:383: data-driven cycle-life prediction",
+          "url": "https://www.nature.com/articles/s41560-019-0356-8"
+        },
+        {
+          "title": "Nobel Prize: lithium-ion battery",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/"
+        }
+      ]
+    }
+  },
+  {
+    "day": 234,
+    "month": 8,
+    "expectedKind": "proven",
+    "category": "Weather aur safety",
+    "card": {
+      "title": "Equator par cyclone nahi banta tha; 2001 mein Vamei ne 1.5 degree par bana diya",
+      "hook": "300 km ka equatorial belt tropical cyclone-free maana jaata tha. 27 December 2001 ko Singapore ke paas ek cyclone bana, jiska centre 1.5 degree north tha.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Equator ke paas rehne walon ko cyclone ka warning system barely cover karta hai, kyunki wahan cyclone banna hi nahi maana jaata tha. December 2001 mein Singapore aur Malaysia ke coast par ek chhota par intense cyclone aa gaya.",
+      "central_question": "Equator ke paas cyclone kyun nahi bante, aur Vamei ne yeh rule kaise toda?",
+      "explanation": [
+        {
+          "heading": "Equator ke 300 km: no-go zone",
+          "text": "Tropical cyclone research aur forecasting mein yeh maana jaata tha ki equator ke dono taraf 300 km ka belt tropical cyclone formation se free hai. Reason Coriolis force hai: equator ke paas yeh itni kamzor hoti hai ki horizontal convergence se relative vorticity generate nahi ho paati, jo spin ke liye zaroori hai. Isi wajah se tropical cyclones generally 5 degree latitude se equator ki taraf bante nahi dekhe gaye. North Atlantic mein 1886 se aur western North Pacific mein 1945 se records hain, aur us data mein yeh pattern consistent raha."
+        },
+        {
+          "heading": "27 December 2001: Singapore ke paas",
+          "text": "27 December 2001 ko 0600 UTC ke aas-paas Singapore ke paas ek tropical cyclone bana. Chang, Liu aur Kuo ke 2003 ke paper ke mutabik yeh pehla recorded tropical cyclone formation tha jo equator ke 1.5 degree ke andar hua: centre 1.5 degree north par tha aur convective clouds ka radius kareeb 200 km. Circulation equator ke dono taraf phaili hui thi. Isse pehle ka record 1956 ke Typhoon Sarah ke naam tha, jo 3.3 degree north par bana tha. Vamei chhota tha, par structure poora tropical cyclone jaisa."
+        },
+        {
+          "heading": "Borneo vortex aur cold surge",
+          "text": "Mechanism do hisson ka tha. Pehla: ek weak Borneo vortex, yaani Borneo ke west coast ke paas banne wali low-level circulation, drift karke South China Sea ke southern tip mein chala gaya aur wahan chaar din tak bana raha. Doosra: ek strong aur persistent cold surge, jo winter mein South China Sea ke upar chalti hai. Dono ke combination ne equator par hi background cyclonic vorticity bada diya. Yani spin Coriolis se nahi, pre-existing vortex aur bade scale ke flow se aaya, isliye equator par bhi cyclone ban saka."
+        },
+        {
+          "heading": "Coriolis ka role kya hai",
+          "text": "Coriolis effect Earth ke rotation se aata hai aur latitude ke saath badhta hai; equator par practically zero hota hai. Bina uske convergence se aane wali hawa seedha low pressure ke centre mein chali jaati hai, ghoomti nahi. Isliye equatorial belt ko formation ke liye unfavourable maana gaya. Vamei ne dikhaya ki yeh ek statistical regularity hai, absolute rule nahi: agar spin kisi aur source se mil jaaye, toh kamzor Coriolis ke bawajood system organize ho sakta hai. Warming ke saath is boundary ka kya hoga, yeh ek open question hai."
+        },
+        {
+          "heading": "39 m/s wind, 100-400 saal ka repeat",
+          "text": "Vamei chhote size ke bawajood intense tha: naval ships ne maximum sustained wind 39 m/s aur gusts 54 m/s report kiye. Paper ke mutabik isse USS Carl Vinson aur ek accompanying ship ko damage hua. Data mein NOGAPS ke 1 degree 850 hPa fields, QuikSCAT ke 25 km winds aur 51 winters ka NCEP reanalysis use kiya gaya. Inhi se authors ne estimate kiya ki equator ke itne paas aisa formation 100 se 400 saal mein ek baar ho sakta hai. Practical limit: equator ke kareeb ke regions standard cyclone warning zones mein nahi aate, isliye aisa event bina formal warning ke aa sakta hai."
+        }
+      ],
+      "real_world_connection": "Chang, Liu aur Kuo ne 2003 mein Geophysical Research Letters mein likha ki Vamei pehla recorded tropical cyclone formation tha jo equator ke 1.5 degree ke andar hua; naval ships ne 39 m/s sustained wind aur 54 m/s gusts report kiye, aur recurrence 100 se 400 saal estimate ki gayi.",
+      "reality_check": {
+        "established": "Tropical cyclones equator ke kareeb isliye rare hain ki wahan Coriolis force bahut kamzor hoti hai.",
+        "misconception": "Vamei ka banna is baat ka saboot nahi ki equatorial cyclone aam hain; yeh ek exceptional event tha."
+      },
+      "status": "Proven: Vamei 1.5 degree north par bana; recurrence 100-400 saal",
+      "sources": [
+        {
+          "title": "Chang, Liu & Kuo 2003, GRL: Typhoon Vamei, an equatorial tropical cyclone",
+          "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2002GL016365"
+        },
+        {
+          "title": "NASA: the anatomy of a hurricane",
+          "url": "https://science.nasa.gov/resource/anatomy-of-a-hurricane/"
+        },
+        {
+          "title": "NOAA: tropical cyclones and safety",
+          "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/hurricanes"
+        }
+      ]
+    }
+  },
+  {
+    "day": 301,
+    "month": 10,
+    "expectedKind": "proven",
+    "category": "Human body",
+    "card": {
+      "title": "20 second baad inner ear bolta hai: turn ruk gaya, jabki turn chal raha hai",
+      "hook": "Ek constant turn 20 second se zyada chala toh inner ear ka fluid diwar ke saath move karne lagta hai, aur brain ko lagta hai turn khatam ho gaya.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Ghoomte jhoolay par jab aap rukte hain tab bhi duniya ghoomti lagti hai. Flight training is century mein bhi wahi rule sikhati hai: body sensation par nahi, instruments par bharosa karo.",
+      "central_question": "Inner ear motion kaise naapta hai, aur pilot ko galat kyun batata hai?",
+      "explanation": [
+        {
+          "heading": "Inner ear: 3 gyro aur 2 level",
+          "text": "Inner ear ka vestibular system kareeb ek pencil eraser jitna hai. Ismein do structures hain: semicircular canals, jo angular acceleration detect karte hain, aur otolith organs, yaani utricle aur saccule, jo linear acceleration aur gravity detect karte hain. Teen canals ek doosre ke perpendicular planes mein hote hain, jaise teen gyroscopes: har plane aircraft ke roll, pitch ya yaw se match karta hai. Har canal endolymph naam ke fluid se bhara hota hai aur usmein hair cells hote hain jinke ends cupula naam ke gelatinous structure mein dabe hote hain."
+        },
+        {
+          "heading": "20 second: fluid catch up kar leta hai",
+          "text": "Jab head ya aircraft turn karta hai, canal move karta hai par fluid inertia se peeche reh jaata hai; fluid hairs ko opposite bend karta hai aur brain ko signal jaata hai ki turn shuru hua. Problem constant rate wale turn mein aati hai. Agar turn 20 second se zyada chalta hai toh friction ki wajah se fluid canal ki deewaron ke saath move karne lagta hai. Tab hairs seedhe khade ho jaate hain aur brain ko galat signal jaata hai ki turn ruk gaya, jabki turn chal raha hota hai."
+        },
+        {
+          "heading": "Leans: sabse common illusion",
+          "text": "FAA ke mutabik flight mein sabse common illusion Leans hai. Yeh tab hota hai jab ek gradual, prolonged turn bina notice ke chala jaata hai aur phir aircraft achanak level flight mein laut jaata hai. Pilot ko gradual turn ka pata isliye nahi chalta ki 2 degree per second ya usse kam rotational acceleration semicircular canals ki detection threshold ke neeche hota hai. Wings level karne par ulta illusion banta hai ki aircraft opposite direction mein bank kar raha hai, aur pilot isi ko correct karne ke liye original turn ki taraf jhuk jaata hai."
+        },
+        {
+          "heading": "Graveyard spiral aur Coriolis illusion",
+          "text": "Graveyard spiral, graveyard spin se zyada common hai. Prolonged left bank turn ke baad wings level karne par use lagta hai aircraft right turn kar raha hai; illusion itna compelling hota hai ki pilot wapas left turn mein chala jaata hai, jabki aircraft left mein hi ghoom raha hai aur altitude kho raha hai. Coriolis illusion do canals ko ek saath stimulate karta hai: turn ke dauraan head aage, peeche ya side mein tilt ho, jaise chart dekhne ke liye, toh aircraft ek saath roll, pitch aur yaw karta lagta hai."
+        },
+        {
+          "heading": "Otolith gravity aur acceleration alag nahi kar sakta",
+          "text": "Utricle horizontal plane mein linear acceleration detect karta hai aur saccule vertical plane mein gravity. Par linear acceleration ki inertial forces aur gravity ki force mein farq nahi kiya ja sakta, isliye gravity bhi inhe stimulate karti hai. Otoconia naam ke chhote calcium stones cupula ko kheenchte hain. Isi ambiguity se somatogravic illusions bante hain: steep ascent ke baad level off par inversion illusion, aur level flight mein sudden acceleration par head-up illusion. FAA ka rule: illusion feel ho to instruments par bharosa karo aur sensory perceptions ko disregard karo."
+        }
+      ],
+      "real_world_connection": "FAA ke mutabik general aviation accidents ka 5 se 10 % spatial disorientation se juda hai aur unmein se 90 % fatal hote hain. FAA ka standard instruction yahi hai: vestibular illusion feel ho to instruments par bharosa karo aur apni body sensation ko disregard karo.",
+      "reality_check": {
+        "established": "Semicircular canals angular acceleration detect karte hain, aur constant turn mein signal galat ho jaata hai.",
+        "misconception": "Chakkar hamesha inner ear ki problem nahi hoti, aur illusion ka matlab yeh nahi ki organ kharab hai."
+      },
+      "status": "Proven: vestibular illusion measurable hai; 5-10 % GA accidents",
+      "sources": [
+        {
+          "title": "FAA Safety: Spatial Disorientation (pilot safety brochure)",
+          "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/media/spatiald.pdf"
+        },
+        {
+          "title": "FAA Safety Team: vestibular illusions FlySafe notice",
+          "url": "https://www.faasafety.gov/SPANS/noticeView.aspx?nid=14132"
+        },
+        {
+          "title": "NIH NIDCD: hearing and balance research",
+          "url": "https://www.nidcd.nih.gov/about/strategic-plan/2017-2021-nidcd-strategic-plan"
+        }
+      ]
+    }
+  }
+]

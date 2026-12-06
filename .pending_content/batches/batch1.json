@@ -1,0 +1,165 @@
+[
+  {
+    "day": 25,
+    "month": 1,
+    "expectedKind": "divided",
+    "category": "Scientists aur environment",
+    "card": {
+      "title": "Satellite ke paas data tha — par 'kharab' bolkar hata diya gaya",
+      "hook": "Nimbus 7 roz ~140,000 ozone readings leta tha. Antarctica pe values itni kam aayi ki code ne unhe outlier bolkar fill values se badal diya.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "1982, Halley Bay: Joe Farman ka purana Dobson spectrophotometer 'haywire' ho gaya — aadha ozone gayab. Unhe laga machine kharab hai, isliye 1984 mein nayi lagayi. Nayi ne aur gehra hole dikhaya.",
+      "central_question": "Satellite ke paas 6 saal ka data tha, phir ozone hole 1985 tak kyun nahi mila?",
+      "explanation": [
+        {
+          "heading": "1974 mein warning aa chuki thi",
+          "text": "Molina aur Rowland ne 1974 mein bataya ki CFCs stratosphere mein ozone tod sakte hain. CFCs fridge, AC aur aerosol cans mein the, aur chemically inert hone ki wajah se sabne unhe safe maana. US ne 1978 tak aerosol propellant par ban laga diya. Par kisi ne expect nahi kiya ki damage poore globe pe nahi, ek jagah aur ek season mein concentrated hoga."
+        },
+        {
+          "heading": "Code ne values ko unreliable bola",
+          "text": "Nimbus 7 ka TOMS instrument 1979 se roz ~140,000 readings le raha tha. Antarctic spring mein values itni low aayi ki processing code ne unhe unreliable flag kiya aur 'fill values' se badal diya. Data delete nahi hua — par scientists ko jo numbers dikhe wo asli nahi the, aur shak karne ki koi wajah nahi bachi."
+        },
+        {
+          "heading": "Farman ne zameen se pakda",
+          "text": "British Antarctic Survey ke Farman, Gardiner aur Shanklin 1957 se ground-based Dobson instrument se naap rahe the. 16 May 1985, Nature: mid-October ozone 1975 se 1984 tak ~40% gir gaya. Shanklin ye data CFC ka dar galat SAABIT karne ke liye dekh rahe the — badle mein systematic decline mila. NASA ne raw data dobara khola aur wahi drop 1983 se dikha."
+        },
+        {
+          "heading": "Ab ye version khud disputed hai",
+          "text": "'NASA ne data phenk diya' — ye popular version contested hai. Bhartia (jisne data process kiya) kehte hain software ne delete nahi, flag aur substitute kiya. NASA ke McPeters ne 1990 mein likha ki team ne Farman se pehle hi low values ko real maan liya tha. Farman ka jawab: jo actually kaam mein tha, usse maine ye dawa kabhi nahi suna. Doosri galti: NASA ne pehle ise Antarctic spring ki normal variability samjha."
+        },
+        {
+          "heading": "Antarctica hi kyun",
+          "text": "Jawab polar stratospheric clouds mein mila. Antarctica ki stratosphere itni thandi hoti hai ki barf ke clouds bante hain, aur unki surface par CFCs se nikla chlorine activate hota hai. 1985 mein ek research plane hole ke andar udi aur wahi reactions pakde. Sun wapas aane par chlorine ozone ko tezi se todta hai — isliye hole har spring banta hai, baaki duniya mein nahi."
+        },
+        {
+          "heading": "Duniya ka sabse successful treaty",
+          "text": "Montreal Protocol 1987 mein bana aur aaj tak ye UN ka akela universally ratified treaty hai. CFCs phase out hue aur ozone layer recover ho rahi hai — UN ke assessment ke mutabik Antarctica ke upar 1980 wale levels tak lautne mein isi sadi ke madhya tak ka waqt lag sakta hai. Ye sabse bada proof hai ki coordinated global action kaam karta hai."
+        }
+      ],
+      "real_world_connection": "Refrigerant aur AC ke chemicals aaj bhi badal rahe hain — CFCs ke baad HCFCs aur HFCs aaye, aur HFCs khud greenhouse gases nikle. Isliye 2016 ka Kigali Amendment unhe bhi phase down karta hai.",
+      "reality_check": {
+        "established": "CFCs ne Antarctica ke upar seasonal, bahut bada ozone depletion kiya — 1985 se documented, aur layer ab recover ho rahi hai.",
+        "misconception": "NASA ne data delete kar diya — code ne flag karke fill values daale; aur NASA ka 'pehle pata tha' dawa disputed hai."
+      },
+      "status": "Divided: depletion documented; the NASA outlier story is disputed",
+      "sources": [
+        {
+          "title": "Farman, Gardiner & Shanklin 1985, Nature",
+          "url": "https://www.nature.com/articles/315207a0"
+        },
+        {
+          "title": "New Scientist: Who really discovered the ozone hole?",
+          "url": "https://www.newscientist.com/article/1896808-who-really-discovered-the-ozone-hole/"
+        }
+      ]
+    }
+  },
+  {
+    "day": 67,
+    "month": 3,
+    "expectedKind": "unsolved",
+    "category": "Maths",
+    "card": {
+      "title": "Ye sawaal maths kabhi hal nahi kar sakti — aur ye sabit ho chuka hai",
+      "hook": "Cantor ne poocha: integers aur reals ke beech teesra size hai? Hilbert ka pehla problem. Jawab: standard axioms se ye na prove ho sakta hai, na disprove.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "1900, Paris: Hilbert ne 20th century ke liye 23 open problems ki list rakhi. Sabse pehla tha Cantor ka continuum hypothesis. 63 saal baad jawab aaya — par wo jawab koi answer nahi tha.",
+      "central_question": "Natural numbers aur real numbers ke beech ka koi infinite set hai?",
+      "explanation": [
+        {
+          "heading": "Cantor ne kya poocha",
+          "text": "1874 mein Cantor ne dikhaya ki natural aur algebraic numbers ke beech one-to-one correspondence hai, par natural aur real numbers ke beech nahi. 1878 tak unhone 1-1 correspondence ko hi 'same size' ka criterion maan liya — matlab infinity ke ek se zyada level hote hain. Turant sawaal: kya reals ka koi intermediate size ka subset hai? Isi koshish se set theory ka janm hua."
+        },
+        {
+          "heading": "Hilbert ne ise pehla problem banaya",
+          "text": "Hilbert khud ispe lade aur nakaam rahe. Cantor bhi zindagi bhar koshish karte rahe. Sadi ke aadhe tak sawaal wahi khada tha — itna central ki ise mathematics ke foundations ka test case maana jaane laga."
+        },
+        {
+          "heading": "Gödel 1940: isse galat nahi kaha ja sakta",
+          "text": "Gödel ne constructible universe banaya aur prove kiya: agar ZFC consistent hai to ZFC + CH bhi consistent hai. Matlab standard axioms se CH ko refute karna namumkin hai. Ye aadha jawab tha, aur 23 saal tak wahi raha."
+        },
+        {
+          "heading": "Cohen 1963: isse sahi bhi nahi kaha ja sakta",
+          "text": "Paul Cohen — number theory se aaye, logic ka background nahi — ne forcing technique banayi aur dikhaya ki ZFC + 'CH galat hai' bhi consistent hai. Dono results milke: CH ZFC se independent hai. Cohen ko 1966 ka Fields Medal mila."
+        },
+        {
+          "heading": "Do log, do alag nateeje",
+          "text": "Cohen (pluralist) kehte the independence ne sawaal khud khatm kar diya — CH ka koi jawab hai hi nahi; aap CH maan lo ya uska negation, dono consistent mathematics banti hai. Gödel (non-pluralist) maante the ki ye sirf humare axioms ki kami dikhata hai, aur naye axioms — large cardinals — CH ko settle karenge."
+        },
+        {
+          "heading": "Gödel ka apna idea isi pe fail hua",
+          "text": "Agle 30 saal mein large cardinal axioms ne independence-era ke darjanon sawaal solve kiye — par CH ko chhua tak nahi. Levy aur Solovay ke results dikhate hain ki standard large cardinals CH ko settle hi nahi kar sakte. Yaani Gödel ne test case wahi chuna jahan unka programme fail hota hai. Aaj bhi Woodin ka omega-logic aur 'generic multiverse' isi sawaal pe kaam karte hain."
+        }
+      ],
+      "real_world_connection": "Independence ka idea sirf philosophy nahi hai: Paris-Harrington theorem ne arithmetic mein bhi natural undecidability dikhayi, aur computer science ka halting problem usi family ka sabse practical nateeja hai.",
+      "reality_check": {
+        "established": "CH ZFC se independent hai — Gödel (1940) aur Cohen (1963) ne dono direction prove kiye, assuming ZFC consistent hai.",
+        "misconception": "Ise settle ya refuted bolna — dono galat. Aur iska matlab ye nahi ki mathematics unreliable hai."
+      },
+      "status": "Still unsolved: independent of the standard axioms",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy: The Continuum Hypothesis",
+          "url": "https://plato.stanford.edu/entries/continuum-hypothesis/"
+        }
+      ]
+    }
+  },
+  {
+    "day": 16,
+    "month": 1,
+    "expectedKind": "proven",
+    "category": "Biology aur medicine",
+    "card": {
+      "title": "Ulcer stress se nahi, infection se — is baat pe saalon hansi hui",
+      "hook": "1982 tak ulcer ka cause stress maana jaata tha. Marshall ne lab mein ugaya bacteria khud pee liya. Aaj: 90%+ duodenal ulcers ek bacterium se hote hain.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Perth, Australia: pathologist Robin Warren ko stomach biopsies mein chhote curved bacteria dikhe — lagbhag 50% patients mein. Unka crucial observation: inflammation hamesha bacteria ke bilkul paas ki mucosa mein tha.",
+      "central_question": "Ulcer ka asli cause stress aur spicy khana hai, ya ek infection?",
+      "explanation": [
+        {
+          "heading": "Dogma: acid mein koi zinda nahi reh sakta",
+          "text": "Us waqt ka consensus tha ki stomach ka acid itna tez hai ki wahan koi organism survive nahi kar sakta. Isliye peptic ulcer ko chronic aur lifestyle-driven maana jaata tha, aur treatment ka matlab tha acid suppress karna — dawaiyan roz, saalon tak. Ek infectious theory ka matlab tha poora model badalna."
+        },
+        {
+          "heading": "Marshall ne culture karke sabit kiya",
+          "text": "Young clinical fellow Barry Marshall, Warren ke findings mein interested hue. Dono ne 100 patients ki biopsies ka study shuru kiya. Kai attempts ke baad Marshall ek unknown species culture karne mein kaamyaab hue — baad mein Helicobacter pylori. Wo organism lagbhag har gastritis, duodenal ulcer aur gastric ulcer patient mein mila."
+        },
+        {
+          "heading": "Marshall ne khud pe experiment kiya",
+          "text": "1984 mein Marshall ne lab mein ugaya H. pylori khud pee liya. Unhe gastritis hui — nausea aur vomiting ke saath — aur phir antibiotics se theek hue. Ye human volunteer study Koch ke postulates ke liye zaroori thi. Dhyan rahe: unhe gastritis hui, ulcer nahi — ye distinction important hai."
+        },
+        {
+          "heading": "Aur phir model badal gaya",
+          "text": "Ulcer acid suppress karne se heal toh ho jaate the, par baar-baar laut aate the — kyunki bacteria aur chronic inflammation bane rehte the. Treatment studies ne dikhaya ki patients tabhi theek hue jab bacteria eradicated hua. 1994 mein NIH consensus conference ne peptic ulcer ke liye antibiotics endorse kiye."
+        },
+        {
+          "heading": "Aaj kitna established hai",
+          "text": "Nobel Assembly ke mutabik ab firmly established hai ki H. pylori 90% se zyada duodenal ulcers aur 80% tak gastric ulcers cause karta hai. Ye link human volunteer studies, antibiotic trials aur epidemiology — teeno se bana. Ulcer ab chronic, disabling condition nahi, balki antibiotics aur acid inhibitors ke short course se curable disease hai."
+        },
+        {
+          "heading": "Jo abhi bhi khula hai",
+          "text": "Duniya ki aadhi se zyada population mein H. pylori hai, par zyada tar logon ko ulcer ya cancer nahi hota. Kaun se strain dangerous hain aur host genetics ka kitna role hai — ye poori tarah settled nahi. Antibiotics pe resistance badh rahi hai, jisse eradication failure rates kai jagah upar ja rahe hain. 2005 mein Warren aur Marshall ko Nobel mila."
+        }
+      ],
+      "real_world_connection": "Aaj H. pylori ka test ek simple breath ya stool test hai, aur eradication therapy 10-14 din ki hoti hai. Par resistance ki wajah se treatment fail hone par doosri line chahiye — isliye confirmatory test ab routine ban raha hai.",
+      "reality_check": {
+        "established": "H. pylori 90%+ duodenal aur ~80% gastric ulcers ka cause hai; antibiotics se cure hota hai — 2005 Nobel.",
+        "misconception": "Ulcer stress ya spicy khane se hota hai aur life-long antacid chahiye — 1982 ka ye model galat nikla."
+      },
+      "status": "Proven: infectious cause established; why only some fall ill is open",
+      "sources": [
+        {
+          "title": "Nobel Prize in Physiology or Medicine 2005 — press release",
+          "url": "https://www.nobelprize.org/prizes/medicine/2005/press-release/"
+        }
+      ]
+    }
+  }
+]

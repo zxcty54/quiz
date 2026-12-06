@@ -1,0 +1,60 @@
+{
+  "day": 0,
+  "_slot_note": "DRAFT — day slot abhi assign nahi hua. Ship karne se pehle ek din chunna hoga (365 din full hain: ya kisi existing story ko replace karein, ya year ko 366+ pe le jaayein).",
+  "category": "Brain aur history",
+  "card": {
+    "title": "Tesla: har thought padha ja sakega — rasta galat, direction sahi",
+    "hook": "1933 mein unhone kaha thoughts retina pe image banate hain aur photograph ho sakte hain. Mechanism galat nikla, par aaj machines brain activity padhti hain.",
+    "cta": "Puri kahani padhein"
+  },
+  "detail": {
+    "real_life_scene": "Aaj ek paralyzed insaan sirf likhne ka soch kar screen pe shabd likh deta hai, aur scanner mein baithe aadmi ki suni gayi kahani text ban jaati hai. 1933 mein Tesla ne isi ka dawa kiya tha — par bilkul alag mechanism se.",
+    "central_question": "Kya thoughts physical hote hain aur padhe ja sakte hain, jaisa Tesla ne kaha tha?",
+    "explanation": [
+      {
+        "heading": "Tesla ne exactly kya kaha",
+        "text": "Kansas City Journal-Post, 10 September 1933: 78 saal ke Tesla ne kaha — I expect to photograph thoughts. Mechanism bhi bataya: 1893 se wo convinced the ki thought mein bani image reflex action se retina pe corresponding image banati hai, jise suitable apparatus padh sake. Conclusion: har insaan ka har thought padha ja sakega — our minds would then be like open books. Wo khud premise ko if it be true keh kar hedge kar rahe the."
+      },
+      {
+        "heading": "Idea hawa mein nahi tha: optogram",
+        "text": "Tesla ke zamane mein optogram mashhoor tha. 1870s mein Boll ne rhodopsin discover kiya, jo light pe bleach hota hai; Kuhne ne use fix karke rabbit ki aankh se ek barred window ki halki outline nikali. Par 1880 mein phaansi paaye ek aadmi ki aankh pe bleaching hui, identifiable image nahi. Wajah: human fovea sirf ~1.5 mm hai aur rhodopsin tezi se regenerate aur degrade hota hai. Aaj researchers kehte hain wo images zyadatar pareidolia thin."
+      },
+      {
+        "heading": "Mechanism galat kyun hai",
+        "text": "Optogram ki chemistry andar aane wale photons se chalti hai. Thought aankh mein koi photon nahi bhejta, isliye bleach karne ko kuch nahi. Doosri baat: retina input transducer hai — photoreceptors se ganglion cells, phir optic nerve — projector ya screen nahi. Koi reflex action imagined content ko retina pe dobara image nahi karta. Aur Tesla ne blueprint, prototype ya demonstration kabhi banaya hi nahi, isliye test karne ko kuch tha nahi."
+      },
+      {
+        "heading": "Aaj machines kya kar paati hain",
+        "text": "Yahan kahani palat jaati hai. Kamitani aur Tong (2005) ne fMRI se bataya ki subject kaunsi orientation ki grating dekh raha hai. Nishimoto (2011) ne movies dekhte waqt visual experience reconstruct kiya. Willett (2021) ne intracortical BCI se paralyzed participant ke attempted handwriting ko 90 characters per minute par text banaya. Tang, LeBel, Jain aur Huth (2023) ne non-invasive semantic decoder dikhaya jo fMRI se continuous language nikaalta hai — suni aur imagine ki gayi speech, hattaki silent videos ka matlab."
+      },
+      {
+        "heading": "Limits jo saath chalti hain",
+        "text": "In sab ke liye scanner ya implanted electrodes chahiye. Tang 2023 ko per-subject ~16 ghante ka training data laga (7 sessions ke baad plateau), aur ye verbatim shabd nahi, gist deta hai. Non-invasive decoding perceptual tasks pe sabse achha hai; imagine kiye content pe accuracy kaafi girti hai. Ek 2024 paper ne dikhaya ki diffusion-based reconstructions mein se kai averaged data pe tiki hain. Door se, bina machine ke, dimaag padhne wali koi cheez aaj nahi hai."
+      },
+      {
+        "heading": "Open books ab ek kanoon ka sawaal hai",
+        "text": "Tesla ka open books wala jumla aaj legal category hai. Chile ne October 2021 mein constitution amend karke brain activity aur usse nikli information ko protect kiya; August 2023 mein wahan ki Supreme Court ne duniya ka pehla neuroprivacy faisla diya — Emotiv ke EEG headset ke against — aur neural data delete karne ka order diya. Colorado neural data ko sensitive data maanne wala pehla US state bana, aur UNESCO ne November 2025 mein pehla global neurotechnology ethics standard adopt kiya."
+      }
+    ],
+    "real_world_connection": "Brain signals padhne wale headsets aur implants aaj market mein hain, isliye kuch desh neural data ko organ jaisa protect kar rahe hain. Koi app ya device aapki brain data maange to consent aur storage ki shartein padhna zaroori hai — India mein abhi iske liye alag se kanoon nahi hai.",
+    "reality_check": {
+      "established": "Thoughts brain ki physical activity hain aur decode ho sakte hain — par scanner ya implant se, aur subject ke cooperation ke saath.",
+      "misconception": "Retina pe thought ki image banti hai jo photograph ho sake — retina input sensor hai, screen nahi."
+    },
+    "status": "Not established: retinal thought-photography; brain decoding now works",
+    "sources": [
+      {
+        "title": "Kansas City Journal-Post, 10 September 1933 (Carol Bird interview): Tremendous New Power Soon to be Unleashed",
+        "url": "https://teslaresearch.jimdofree.com/articles-interviews/tremendous-new-power-soon-to-be-unleashed-kansas-city-journal-post-september-10-1933/"
+      },
+      {
+        "title": "Tang, LeBel, Jain & Huth (2023), Nature Neuroscience: Semantic reconstruction of continuous language from non-invasive brain recordings",
+        "url": "https://www.nature.com/articles/s41593-023-01304-9"
+      },
+      {
+        "title": "Future of Privacy Forum: Privacy and the Rise of Neurorights in Latin America",
+        "url": "https://fpf.org/blog/privacy-and-the-rise-of-neurorights-in-latin-america/"
+      }
+    ]
+  }
+}

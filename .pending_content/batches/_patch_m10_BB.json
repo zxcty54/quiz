@@ -1,0 +1,297 @@
+[
+  {
+    "day": 284,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Kabhi old building tilted dikhti hai ya road uneven ho jaati hai; iske multiple reasons ho sakte hain. 20th century mein Mexico City ke bade hisse mein long-term groundwater extraction se significant subsidence document hui.",
+    "status": "Proven: long-term pumping se subsidence ho sakti hai; har tilt isi se nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "Mexico City ka documented case",
+        "t": "US Geological Survey ne Mexico City mein long-term groundwater extraction se significant land subsidence document ki hai. Subsidence ka matlab ground surface ka dheere-dheere neeche jaana hai, aur isse buildings, roads aur water infrastructure damage ho sakte hain. Yeh subsidence 20th century mein bade paimane par document hui."
+      },
+      {
+        "i": 1,
+        "h": "Pores ka pressure ghatne par compaction"
+      },
+      {
+        "i": 2,
+        "h": "Har well se damaging subsidence nahi"
+      },
+      {
+        "i": 3,
+        "h": "Clay layers consolidate hoti hain"
+      },
+      {
+        "i": 4,
+        "h": "Compacted sediments hamesha recover nahi"
+      }
+    ]
+  },
+  {
+    "day": 285,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Beach ya road par purani plastic sunlight aur wear se brittle lagti hai. 20th century ke mid decades se plastic ka bade paimane par production badha, aur uske tootne se bane chhote particles ab environment mein detect hote hain.",
+    "status": "Proven: microplastics small plastic particles hain; disease cause prove nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "Paanch mm se chhote plastic pieces",
+        "t": "Microplastics generally five millimetres se chhote plastic pieces hote hain. Kuch chhote size mein hi banaye jaate hain, jaise certain products ke microbeads. Doosre larger plastic items ke breakdown se bante hain, jab sunlight, weather aur physical wear unhe fragments mein todte hain. 20th century ke mid decades se plastic production bade paimane par badhne se environment mein fragments ki quantity bhi badhi."
+      },
+      {
+        "i": 1,
+        "h": "Particles samples se detect hote hain"
+      },
+      {
+        "i": 2,
+        "h": "Chhota hona gayab hona nahi hai"
+      },
+      {
+        "i": 3,
+        "h": "Fibres, tyre wear aur breakdown"
+      },
+      {
+        "i": 4,
+        "h": "Human tissues mein detection investigate"
+      }
+    ]
+  },
+  {
+    "day": 286,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Har mosquito bite se malaria nahi hota. 1880 mein Alphonse Laveran ne parasite human blood mein dekha, aur 1897 mein Ronald Ross ne India mein mosquitoes ke andar parasite stages identify kiye.",
+    "status": "Proven: infected Anopheles parasite transmit karti hain; bad air se nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "1880: Laveran ne parasite dekha"
+      },
+      {
+        "i": 1,
+        "h": "1897: Ross ke mosquitoes"
+      },
+      {
+        "i": 2,
+        "h": "Grassi ka bhi contribution tha"
+      },
+      {
+        "i": 3,
+        "h": "Bad air wala idea galat nikla"
+      },
+      {
+        "i": 4,
+        "h": "Bed nets aur control approaches"
+      }
+    ]
+  },
+  {
+    "day": 287,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Weather report ke liye measurements chahiye; ocean ke andar regular observation mushkil hoti hai. Argo programme around 1999 se free-drifting robotic floats se upper ocean ka temperature aur salinity collect karta hai.",
+    "status": "Proven: Argo floats andar measurements lete; deepest point tak nahi jaate",
+    "b": [
+      {
+        "i": 0,
+        "h": "1999 ke aas-paas programme start hua"
+      },
+      {
+        "i": 1,
+        "h": "Buoyancy adjust karke depth badalti hai"
+      },
+      {
+        "i": 2,
+        "h": "Core floats 2,000 metres tak"
+      },
+      {
+        "i": 3,
+        "h": "Vertical profiles se trends"
+      },
+      {
+        "i": 4,
+        "h": "Sea ice aur coastal coverage mushkil"
+      }
+    ]
+  },
+  {
+    "day": 288,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Khula lock sabke paas ho, par kholne ki key sirf owner ke paas. Public-key cryptography ka idea 1970s ke mid mein public research mein aaya, aur aaj websites aur apps isi par depend karte hain.",
+    "status": "Proven: key pair encryption aur signature deta; private key secret rehti hai",
+    "b": [
+      {
+        "i": 0,
+        "h": "Do related keys ka pair",
+        "t": "Public-key cryptography mein mathematically related key pair hota hai: public key aur private key. Public key share ki ja sakti hai; private key owner ko secret rakhni hoti hai. Suitable encryption system mein sender recipient ki verified public key use karke information encrypt kar sakta hai, aur corresponding private key se recipient use decrypt kar sakta hai. Yeh idea 1970s ke mid mein public research mein aaya."
+      },
+      {
+        "i": 1,
+        "h": "Public se private calculate karna mushkil"
+      },
+      {
+        "i": 2,
+        "h": "Shared-key encryption bhi use hoti hai"
+      },
+      {
+        "i": 3,
+        "h": "Private key ko protect karna essential"
+      },
+      {
+        "i": 4,
+        "h": "Fake public key ka risk, certificates"
+      }
+    ]
+  },
+  {
+    "day": 289,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Bachche parents se gene copies inherit karte hain. 1954 mein Anthony Allison ke studies ne dikhaya ki sickle cell trait severe malaria se partial protection de sakta hai; do copies se serious blood disease hoti hai.",
+    "status": "Proven: trait severe malaria se partial protection deta; poora nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "HbS aur haemoglobin ke versions",
+        "t": "Haemoglobin red blood cells ke andar oxygen carry karne wala protein hai. Sickle haemoglobin banane wale gene version ko HbS kehte hain. Aam taur par ek normal haemoglobin version aur ek HbS version inherit karne wale person ko sickle cell trait hota hai, aur do HbS copies inherit hone par sickle cell anaemia ho sakta hai. Is link ko 1954 mein Anthony Allison ke studies ne support diya."
+      },
+      {
+        "i": 1,
+        "h": "Rigid curved cells flow block karti hain"
+      },
+      {
+        "i": 2,
+        "h": "Protection partial hai, complete nahi"
+      },
+      {
+        "i": 3,
+        "h": "Malaria wale regions mein trait common"
+      },
+      {
+        "i": 4,
+        "h": "Do copies se sickle cell disease"
+      }
+    ]
+  },
+  {
+    "day": 290,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Hospital ki X-ray image aur night sky ki normal photo alag information deti hain. NASA ki Chandra X-ray Observatory 1999 mein launch hui, kyunki Earth ki atmosphere most cosmic X-rays ko block kar deti hai.",
+    "status": "Proven: Chandra cosmic X-rays detect karti; display colours naked-eye nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "1999: Chandra launch hui"
+      },
+      {
+        "i": 1,
+        "h": "Hot gas aur energetic regions X-rays dete"
+      },
+      {
+        "i": 2,
+        "h": "Colours screen ke liye assign hote hain"
+      },
+      {
+        "i": 3,
+        "h": "Atmosphere X-rays block karti hai"
+      },
+      {
+        "i": 4,
+        "h": "Colours energy encode karte hain"
+      }
+    ]
+  },
+  {
+    "day": 291,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Building blocks ko todkar naye combinations banana familiar idea hai. 1971 mein Yves Chauvin ne ek mechanism explain kiya, aur 2005 ka Chemistry Nobel Chauvin, Grubbs aur Schrock ko metathesis ke liye mila.",
+    "status": "Proven: catalysts se fragments rearrange hote; dance analogy literal nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "Olefin metathesis ka matlab"
+      },
+      {
+        "i": 1,
+        "h": "1971: Chauvin ka mechanism"
+      },
+      {
+        "i": 2,
+        "h": "2005 Nobel: teen scientists"
+      },
+      {
+        "i": 3,
+        "h": "Metal catalyst double bonds reorganise"
+      },
+      {
+        "i": 4,
+        "h": "Catalyst degrade ya separate karna padta"
+      }
+    ]
+  },
+  {
+    "day": 292,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Phone par alert aane aur shaking feel hone ke beech kuch seconds mil jaayein toh protective action ka time milta hai. 21st century mein US West Coast par ShakeAlert jaise systems public alerts dene lage.",
+    "status": "Proven: shaking se pehle seconds ka alert mil sakta; prediction nahi hoti",
+    "b": [
+      {
+        "i": 0,
+        "h": "P waves pehle, strong shaking baad",
+        "t": "Earthquake start hone par energy seismic waves ke form mein travel karti hai. Different wave types ki speed alag hoti hai. Faster P waves pehle sensors tak pahunch sakti hain; slower waves strong shaking produce kar sakti hain. Sensor networks initial signals detect karke earthquake aur expected shaking ka rapid estimate banate hain. Aise systems 21st century mein public alerts tak pahuche."
+      },
+      {
+        "i": 1,
+        "h": "ShakeAlert West Coast par use hota"
+      },
+      {
+        "i": 2,
+        "h": "Earthquake pehle start ho chuka hota"
+      },
+      {
+        "i": 3,
+        "h": "Software rapid estimate bhejta hai"
+      },
+      {
+        "i": 4,
+        "h": "Epicentre ke paas warning short hoti"
+      }
+    ]
+  },
+  {
+    "day": 293,
+    "month": 10,
+    "expectedKind": "proven",
+    "real_life_scene": "Kitchen scale sabzi ka weight dikha deti hai; molecules ke liye alag tools chahiye. 1980s mein John Fenn ne electrospray ionisation develop ki, aur 2002 ka Chemistry Nobel share soft ionisation methods ko mila.",
+    "status": "Proven: ions ka mass-to-charge ratio measure hota; tray par weigh nahi karte",
+    "b": [
+      {
+        "i": 0,
+        "h": "Ions ka mass-to-charge ratio"
+      },
+      {
+        "i": 1,
+        "h": "1980s: electrospray ionisation"
+      },
+      {
+        "i": 2,
+        "h": "Spectrum ki peaks ka matlab"
+      },
+      {
+        "i": 3,
+        "h": "Soft ionisation se bade molecules"
+      },
+      {
+        "i": 4,
+        "h": "Fragmentation aur reference data"
+      }
+    ]
+  }
+]

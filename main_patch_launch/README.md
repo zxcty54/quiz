@@ -45,17 +45,18 @@ Koi nayi file nahi, **koi pubspec edit nahi**.
 
 ## Zaroori warning — pubspec copy mat karna
 
-Is branch ka `flutter_app/pubspec.yaml` main ke pubspec se 4 lines zyada hai:
+Is branch ka `flutter_app/pubspec.yaml` main ke pubspec se 2 lines zyada hai
+(ek comment + ek asset entry):
 
 ```yaml
     - assets/images/knowyourbihar/     # 19 files, sirf is branch par
-    - assets/images/reality_truth/     # 31 files, sirf is branch par
 ```
 
-Wo 50 image files **main par maujood nahi**. Agar is branch ka pubspec main par
-copy kiya gaya bina image dirs ke, to `flutter build` fail hoga
-("asset directory doesn't exist"). Ya to pubspec chhodo, ya dono image dirs
-bhi saath le jao.
+Wo 19 image files **main par maujood nahi**. Agar is branch ka pubspec main par
+copy kiya gaya bina image dir ke, to `flutter build` fail hoga
+("asset directory doesn't exist"). Ya to pubspec chhodo, ya knowyourbihar
+folder bhi saath le jao. (Reality-check artwork is branch se hat chuka hai,
+isliye wo ab is list me nahi.)
 
 ## Option B — poora splash file le jana (agar design badalna ho)
 

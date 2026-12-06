@@ -1,0 +1,268 @@
+[
+  {
+    "day": 325,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Khet ya highway ke paas tall wind turbines dikhte hain; blades fan jaise lagte hain par energy flow ulta hota hai. Large-scale wind generation 20th century ke aakhri decades aur 21st century mein tezi se badhi.",
+    "status": "Proven: blades aur generator hawa se bijli banate; power constant nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "Moving hawa ki kinetic energy",
+        "t": "Moving air ke paas kinetic energy, yaani motion ki energy, hoti hai. Turbine blades ki aerodynamic shape hawa ke flow se forces generate karti hai aur rotor ko rotate karati hai. Rotor blades aur central hub ka assembly hota hai. Modern large-scale wind generation 20th century ke aakhri decades aur 21st century mein tezi se badhi."
+      },
+      {
+        "i": 1,
+        "h": "Rotor generator ko drive karta"
+      },
+      {
+        "i": 2,
+        "h": "Fan ka ulta: energy nikalna"
+      },
+      {
+        "i": 3,
+        "h": "Aerodynamic forces rotor ghumati"
+      },
+      {
+        "i": 4,
+        "h": "Variable wind par grid balancing"
+      }
+    ]
+  },
+  {
+    "day": 326,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Chhoti cut par clotting bleeding rok deti hai, par clot ek switch par nahi banta. Hemophilia ki clinical description 19th century mein aayi, aur factor VIII ya IX ki deficiency baad mein identify hui.",
+    "status": "Proven: factor VIII ya IX ki kami clotting rok deti; sirf males nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "Inherited bleeding disorder",
+        "t": "Hemophilia generally inherited bleeding disorder hai. Hemophilia A mein clotting factor VIII kam ya ineffective hota hai; hemophilia B mein factor IX ki problem hoti hai. Clotting factors proteins hain jo stable blood clot banane ki chain of reactions mein help karte hain. Hemophilia ki clinical description 19th century mein aayi; factor VIII aur IX ki deficiency baad mein identify hui."
+      },
+      {
+        "i": 1,
+        "h": "Low factor par spontaneous bleeding"
+      },
+      {
+        "i": 2,
+        "h": "Har long bleeding hemophilia nahi"
+      },
+      {
+        "i": 3,
+        "h": "Cascade mein multiple proteins"
+      },
+      {
+        "i": 4,
+        "h": "Treatment factor replacement se"
+      }
+    ]
+  },
+  {
+    "day": 327,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Beach par seaweed sirf waste lagti hai, par ocean mein same material kuch animals ke liye moving habitat hai. 2011 ke baad tropical Atlantic aur Caribbean ke kuch regions mein unusually large accumulations aayin.",
+    "status": "Proven: floating mats habitat deti hain; beach piles problems karti",
+    "b": [
+      {
+        "i": 0,
+        "h": "Floating mats shelter deti hain"
+      },
+      {
+        "i": 1,
+        "h": "2011 ke baad bade accumulations"
+      },
+      {
+        "i": 2,
+        "h": "Decay se smell aur access problems"
+      },
+      {
+        "i": 3,
+        "h": "Juvenile fish aur turtles ka habitat"
+      },
+      {
+        "i": 4,
+        "h": "Satellite tracking se monitoring"
+      }
+    ]
+  },
+  {
+    "day": 328,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Weather forecast mein computer observations aur physical rules combine karta hai. Chemistry mein Karplus, Levitt aur Warshel ke multiscale models par 2013 ka Nobel diya gaya.",
+    "status": "Proven: multiscale models reactions simulate karte; testing zaroori",
+    "b": [
+      {
+        "i": 0,
+        "h": "Atoms ke connections badalte hain"
+      },
+      {
+        "i": 1,
+        "h": "Karplus, Levitt aur Warshel ka kaam"
+      },
+      {
+        "i": 2,
+        "h": "2013 Nobel: model copy nahi hota"
+      },
+      {
+        "i": 3,
+        "h": "Full quantum calculation expensive"
+      },
+      {
+        "i": 4,
+        "h": "Predictions assumptions se judi"
+      }
+    ]
+  },
+  {
+    "day": 329,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Earth par drone ke blades hawa push karke lift banate hain. Mars ki atmosphere bahut patli hai; 19 April 2021 ko NASA ke Ingenuity ne wahan pehli powered, controlled flight complete ki.",
+    "status": "Proven: Ingenuity ne Mars par controlled flight ki; hawa patli hai",
+    "b": [
+      {
+        "i": 0,
+        "h": "19 April 2021: pehli powered flight"
+      },
+      {
+        "i": 1,
+        "h": "Patli hawa mein lift ka challenge"
+      },
+      {
+        "i": 2,
+        "h": "Real-time joystick se nahi udi"
+      },
+      {
+        "i": 3,
+        "h": "Lightweight design, fast blades"
+      },
+      {
+        "i": 4,
+        "h": "Technology demonstration ka scope"
+      }
+    ]
+  },
+  {
+    "day": 330,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Recipe ka ek step missing ho toh dish nahi banti. 1941 mein Beadle aur Tatum ne Neurospora bread mould ko X-rays se mutate kiya; 1958 ka Medicine Nobel isi kaam ko half share mein mila.",
+    "status": "Proven: genes chemical pathways se jude; one gene-one enzyme nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "1941: Neurospora par X-ray mutation"
+      },
+      {
+        "i": 1,
+        "h": "Nutrient add karne par growth wapas"
+      },
+      {
+        "i": 2,
+        "h": "1958 Nobel aur modern nuance"
+      },
+      {
+        "i": 3,
+        "h": "Pathway ka kaunsa step fail hua"
+      },
+      {
+        "i": 4,
+        "h": "Protein subunits ka complex mapping"
+      }
+    ]
+  },
+  {
+    "day": 332,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Seedhiyaan chadhne par unusual thakaan ho toh reason sleep, nutrition ya illness ho sakta hai. Iron-deficiency anaemia ki diagnosis aur treatment guidance 20th century mein standard lab tests par bani.",
+    "status": "Proven: iron ki kami se anaemia hota; har anaemia iron se nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "Haemoglobin oxygen carry karta",
+        "t": "Red blood cells mein haemoglobin naam ka protein oxygen carry karta hai. Iron haemoglobin ka important component hai. Agar body mein available iron insufficient ho, toh normal haemoglobin banana difficult ho sakta hai. Isse iron-deficiency anaemia develop ho sakta hai. Iron-deficiency anaemia ki diagnosis aur treatment guidance 20th century mein standard lab tests par bani."
+      },
+      {
+        "i": 1,
+        "h": "Kami ke chaar possible raste"
+      },
+      {
+        "i": 2,
+        "h": "Anaemia ke aur bhi causes"
+      },
+      {
+        "i": 3,
+        "h": "Oxygen transport par asar"
+      },
+      {
+        "i": 4,
+        "h": "Tests se cause investigate hota"
+      }
+    ]
+  },
+  {
+    "day": 333,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Normal microscope light aur lenses se image banata hai. Scanning electron microscope ka idea 1930s mein develop hua; aaj SEM signal intensity ka map dikhata hai, natural colour nahi.",
+    "status": "Proven: SEM scanned beam se surface images banata; colours added hote",
+    "b": [
+      {
+        "i": 0,
+        "h": "Electron beam surface scan karti",
+        "t": "Scanning electron microscope, ya SEM, sample ki surface par focused electron beam scan karta hai. Electrons electrically charged particles hain. Beam aur sample material ke interaction se additional electrons surface ke paas se bahar nikal sakte hain ya beam electrons scatter ho sakte hain. Scanning electron microscope ka idea 1930s mein develop hua."
+      },
+      {
+        "i": 1,
+        "h": "Point-by-point signal se image"
+      },
+      {
+        "i": 2,
+        "h": "Image colour photograph nahi hoti"
+      },
+      {
+        "i": 3,
+        "h": "Intensity aur position ka map"
+      },
+      {
+        "i": 4,
+        "h": "Vacuum aur preparation limits"
+      }
+    ]
+  },
+  {
+    "day": 334,
+    "month": 11,
+    "expectedKind": "proven",
+    "real_life_scene": "Sunset ke colours roz badalte hain; rare conditions mein horizon ke paas momentary green flash ki reports milti hain. Atmospheric refraction ka systematic study 19th century mein hua.",
+    "status": "Proven: refraction par green flash dikhti; Sun green nahi hota",
+    "b": [
+      {
+        "i": 0,
+        "h": "Air density aur light ka bending",
+        "t": "Jab sunlight atmosphere ki layers se travel karti hai, air density height ke saath change hoti hai. Light ka path bend ho sakta hai; ise atmospheric refraction kehte hain. Different colours thoda different amount se bend hote hain, isliye Sun ke apparent edge par colours ki positions slightly separate ho sakti hain. Atmospheric refraction ka systematic study 19th century mein hua."
+      },
+      {
+        "i": 1,
+        "h": "Horizon ke paas ka brief moment"
+      },
+      {
+        "i": 2,
+        "h": "Yeh real optical phenomenon hai"
+      },
+      {
+        "i": 3,
+        "h": "Wavelengths alag bend hote hain"
+      },
+      {
+        "i": 4,
+        "h": "Sun ki taraf stare na karein"
+      }
+    ]
+  }
+]

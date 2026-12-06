@@ -1,0 +1,240 @@
+{
+  "bpsc": {
+    "display_name": "BPSC PCS",
+    "badge": "CCE + AEO",
+    "icon": "🏛️",
+    "color": "#7C3AED",
+    "folders": {
+      "cce": {
+        "name": "CCE",
+        "badge": "PRELIMS + MAINS",
+        "icon": "🏛️"
+      },
+      "aedo": {
+        "name": "AEO",
+        "badge": "AGRI EXTENSION OFFICER",
+        "icon": "🌾"
+      },
+      "aedo/aptitude": {
+        "name": "Quantitative Aptitude",
+        "icon": "📐"
+      },
+      "aedo/reasoning": {
+        "name": "General Reasoning",
+        "icon": "🧠"
+      },
+      "aedo/english": {
+        "name": "General English",
+        "icon": "📖"
+      },
+      "aedo/hindi": {
+        "name": "सामान्य हिंदी",
+        "icon": "📝"
+      }
+    },
+    "items": [
+      {
+        "title": "🏛️ BPSC PCS (CCE) Special Zone",
+        "sets": 6,
+        "folder": "sectional_mock/bpsc/cce",
+        "set_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          14,
+          18,
+          19,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "title": "📐 Quantitative Aptitude Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bpsc/aedo/aptitude"
+      },
+      {
+        "title": "🧠 General Reasoning Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bpsc/aedo/reasoning"
+      },
+      {
+        "title": "📖 General English Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bpsc/aedo/english"
+      },
+      {
+        "title": "📝 सामान्य हिंदी Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bpsc/aedo/hindi"
+      }
+    ]
+  },
+  "ssc": {
+    "display_name": "SSC / NTPC",
+    "badge": "TCS PATTERN",
+    "icon": "⚡",
+    "color": "#0EA5E9",
+    "items": [
+      {
+        "title": "⚡ General Reasoning Sets",
+        "sets": 5,
+        "folder": "sectional_mock/ssc_cgl_ntpc/reasoning"
+      },
+      {
+        "title": "📐 Quantitative Aptitude Sets",
+        "sets": 5,
+        "folder": "sectional_mock/ssc_cgl_ntpc/aptitude"
+      },
+      {
+        "title": "📖 English Language Sets",
+        "sets": 5,
+        "folder": "sectional_mock/ssc_cgl_ntpc/english"
+      }
+    ]
+  },
+  "bssc": {
+    "display_name": "BSSC",
+    "badge": "CGL · 10+2 · LDC",
+    "icon": "📚",
+    "color": "#059669",
+    "folders": {
+      "cgl": {
+        "name": "CGL",
+        "badge": "GRADUATE LEVEL",
+        "icon": "🧾"
+      },
+      "inter": {
+        "name": "INTER",
+        "badge": "10+2 LEVEL",
+        "icon": "🎓"
+      },
+      "ldc": {
+        "name": "LDC",
+        "badge": "CLERK GRADE",
+        "icon": "⌨️"
+      },
+      "ldc/gk_gs": {
+        "name": "GK & General Science",
+        "icon": "🌍"
+      },
+      "ldc/computer": {
+        "name": "Basic Computer",
+        "icon": "💻"
+      }
+    },
+    "items": [
+      {
+        "title": "🧠 BSSC CGL Reasoning Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bssc/cgl/reasoning"
+      },
+      {
+        "title": "📐 BSSC CGL Mathematics / Aptitude Sets",
+        "sets": 6,
+        "folder": "sectional_mock/bssc/cgl/aptitude"
+      },
+      {
+        "title": "🧠 Mental Ability & Reasoning Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bssc/inter/reasoning"
+      },
+      {
+        "title": "📐 General Mathematics Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bssc/inter/aptitude"
+      },
+      {
+        "title": "🌍 General Knowledge & General Science Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bssc/ldc/gk_gs"
+      },
+      {
+        "title": "📐 General Mathematics Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bssc/ldc/mathematics"
+      },
+      {
+        "title": "💻 Basic Computer & Office Skills Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bssc/ldc/computer"
+      },
+      {
+        "title": "📖 General English Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bssc/ldc/english"
+      }
+    ]
+  },
+  "btsc": {
+    "display_name": "BTSC",
+    "badge": "HOSTEL MANAGER",
+    "icon": "🏨",
+    "color": "#F59E0B",
+    "items": [
+      {
+        "title": "🏨 Hostel Manager — Hotel Management, Nutrition & Safety Sets",
+        "sets": 5,
+        "folder": "sectional_mock/btsc/hostel_manager/hotel_management"
+      },
+      {
+        "title": "🌍 Hostel Manager — GK, GS & Current Affairs Sets",
+        "sets": 5,
+        "folder": "sectional_mock/btsc/hostel_manager/gk_gs_ca"
+      },
+      {
+        "title": "🧠 Hostel Manager — Reasoning & Quantitative Aptitude Sets",
+        "sets": 5,
+        "folder": "sectional_mock/btsc/hostel_manager/reasoning_maths"
+      },
+      {
+        "title": "💻 Hostel Manager — ICT & Administrative Aptitude Sets",
+        "sets": 5,
+        "folder": "sectional_mock/btsc/hostel_manager/ict_admin_aptitude"
+      },
+      {
+        "title": "📖 Hostel Manager — General Hindi & English Sets",
+        "sets": 5,
+        "folder": "sectional_mock/btsc/hostel_manager/hindi_english"
+      }
+    ]
+  },
+  "bihar_si": {
+    "display_name": "BIHAR SI",
+    "badge": "POLICE / DAROGA",
+    "icon": "🎯",
+    "color": "#DC2626",
+    "items": [
+      {
+        "title": "🎯 Bihar SI Practice Sets",
+        "sets": 2,
+        "folder": "sectional_mock/bihar_si",
+        "upcoming_sets": 3,
+        "upcoming_text": "Live Tomorrow 8 PM"
+      }
+    ]
+  },
+  "bihar_constable": {
+    "display_name": "BIHAR CONSTABLE",
+    "badge": "POLICE",
+    "icon": "🚓",
+    "color": "#1D4ED8",
+    "items": [
+      {
+        "title": "🚓 Bihar Police Constable Mock Sets",
+        "sets": 5,
+        "folder": "sectional_mock/bihar_constable"
+      }
+    ]
+  }
+}

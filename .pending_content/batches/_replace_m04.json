@@ -1,0 +1,120 @@
+[
+  {
+    "day": 94,
+    "month": 4,
+    "expectedKind": "unsolved",
+    "category": "Space",
+    "card": {
+      "title": "Chelyabinsk ka asteroid telescopes ne pehle kyun nahi dekha?",
+      "hook": "15 February 2013 ko Russia ke upar ek superbolide phata. Object lagbhag 18 metre ka tha, par telescopes ne use nahi dekha — wo Sun ki taraf se aa raha tha.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "15 February 2013, 03:20:33 GMT: Chelyabinsk ke paas 23.3 km ki altitude par fireball peak brightness par pahuncha. Use 1908 ke Tunguska blast ke baad ka sabse energetic impact event bataya gaya.",
+      "central_question": "Chhote near-Earth objects ko zameen par takraane se pehle detect karna kyun mushkil hai?",
+      "explanation": [
+        {
+          "heading": "15 February 2013: sky mein superbolide",
+          "text": "03:20:33 GMT par Chelyabinsk ke paas ek fireball peak brightness par pahuncha — 23.3 km ki altitude par, 18.6 km/s ki speed se. JPL ke analysis ke mutabik ye lagbhag 17–20 metre ka asteroid tha jo shallow angle par atmosphere mein aaya, high altitude par fragment hua, aur uske tukde meteorites bankar gire. Radiated energy 3.75 × 10^14 joules thi — kareeb 90 kt — jabki total impact energy ka estimate lagbhag 440 kt tha. Ise 1908 ke Tunguska blast ke baad ka sabse energetic impact event bataya gaya."
+        },
+        {
+          "heading": "Telescopes use pehle kyun nahi dekh paaye",
+          "text": "Sabse uncomfortable sawaal yahi hai. Impactor Earth ki taraf ek aise direction se aaya jo Sun ki direction ke 15 degree ke andar hi raha, aur asteroid detection telescopes sky ke us hisse ko scan nahi kar sakte jo Sun ke itne paas ho. Object ka chhota size detection aur mushkil karta hai. Isliye wo bina kisi warning ke aa pahuncha — aur event ka pata cameras, infrasound detectors aur US Government sensors ke record se chala."
+        },
+        {
+          "heading": "Wo object kahan se aa raha tha",
+          "text": "Impactor ka orbit asteroid belt se lekar Venus ke orbit ke paas tak phaila tha, aur wo har outbound leg par Earth ka orbit cross karta tha — shayad hazaaron saal se. Usi din asteroid 2012 DA14 Earth ke 27,700 km ke andar se guzra, lagbhag 16 ghante baad. Dono events unrelated the: directions alag, orbits alag, aur composition bhi. 2012 DA14 carbon-dominated spectral colours dikhata hai; Chelyabinsk meteorites silicate-rich ordinary chondrites hain."
+        },
+        {
+          "heading": "Zameen se pehle hi object kyun toot gaya",
+          "text": "Entry ke dauran object slow aur heat hota hai. Uske aage bow shock banta hai, jahan atmospheric gases compress aur heat hote hain. Kuch energy object par radiate hokar use ablate karti hai. Fragmentation se zyada atmosphere intercept hoti hai aur braking badhti hai. Jab aage aur peeche ke pressure ka farq object ki tensile strength se zyada ho jaata hai, wo catastrophically disrupt ho jaata hai — Chelyabinsk mein wahi airburst hua."
+        },
+        {
+          "heading": "Record behtar hua, detection ka gap wahi hai",
+          "text": "Energy ka estimate radiated energy se ek empirical formula se nikala gaya jo Peter Brown aur colleagues ne derive kiya: E = 8.2508 × Eo^0.885. Aaj CNEOS ka fireball catalogue US Government sensor detections par based hai, aur 2019 mein pata chala ki GOES weather satellites par lage Geostationary Lightning Mapper instruments bhi fireballs detect kar sakte hain. Yaani event ke baad ka record bahut behtar hua hai — event se pehle ka detection abhi bhi gap hai."
+        },
+        {
+          "heading": "Ye numbers kitne pakke hain",
+          "text": "Limits saaf hain. Total energy, effective diameter (kareeb 18 metre) aur mass (kareeb 11,000 tons) ke estimates very approximate hain. CNEOS in sensor events ko independently verify ya reanalyse nahi karta, aur updated information milne par reported parameters revise ho sakte hain. Isliye ek event se detection completeness ka poora hisaab lagana mushkil hai — catalogue mein har fireball report bhi nahi hota."
+        }
+      ],
+      "real_world_connection": "Aaj fireball events sensors aur cameras se record hote hain, par chhote objects ko pehle dhoondhna planetary defence ka khula challenge hai.",
+      "reality_check": {
+        "established": "Chelyabinsk superbolide documented hai: 17–20 m asteroid, kareeb 440 kt impact energy, Tunguska 1908 ke baad ka sabse energetic event.",
+        "misconception": "Ise asteroid 2012 DA14 se jodna — dono ka koi connection nahi tha, na direction na composition mein."
+      },
+      "status": "Unsolved: Sun ki taraf se aane wale chhote objects detect nahi hote",
+      "sources": [
+        {
+          "title": "NASA/JPL CNEOS: Additional Details on the Large Fireball Event over Russia on Feb. 15, 2013",
+          "url": "https://cneos.jpl.nasa.gov/news/fireball_130301.html"
+        },
+        {
+          "title": "NASA/JPL CNEOS: Fireball and Bolide Data",
+          "url": "https://cneos.jpl.nasa.gov/fireballs/"
+        }
+      ]
+    }
+  },
+  {
+    "day": 103,
+    "month": 4,
+    "expectedKind": "divided",
+    "category": "Everyday science",
+    "card": {
+      "title": "Garam paani thande se pehle freeze ho sakta hai — sach ya artefact?",
+      "hook": "2016 ke controlled experiments ka conclusion tha: meaningful Mpemba effect ka evidence nahi mila. Par Aristotle se RSC competition tak ye claim repeat hota aaya.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "2012 mein Royal Society of Chemistry ne Mpemba effect ki explanation maangne wala competition rakha. 2016 mein Henry Burridge aur Paul Linden ne carefully controlled cooling experiments ka result publish kiya.",
+      "central_question": "Kya initially hotter paani same conditions mein thande paani se pehle 0 °C tak pahunchta hai?",
+      "explanation": [
+        {
+          "heading": "Claim kya hai, aur definition kahan atakti hai",
+          "text": "Mpemba effect ka assertion hai ki initial temperature zyada ho to paani ko kisi given temperature tak cool hone mein kam time lagta hai. Par koi universally accepted definition nahi hai: Mpemba aur Osborne ne 1969 mein freezing commence hone ka time document kiya, kuch studies poora freezing process shamil karti hain. Comparison aksar 0 °C par hoti hai — phase change measurement ko mushkil kar deti hai."
+        },
+        {
+          "heading": "Aristotle se RSC competition tak",
+          "text": "Observation nayi nahi. Aristotle ne likha ki Pontus ke ancient Greeks barf par camp karke machhli pakadte waqt iska faayda uthate the; Bacon (1620) aur Descartes (1637) ne bhi aisi observations repeat ki. Modern awareness Tanzanian schoolboy Mpemba ke accidental experiments se aayi — 1969 ka paper 'Cool?' Physics Education mein chhapa. 2012 ka RSC competition is sawaal ko phir headline mein le aaya."
+        },
+        {
+          "heading": "Thermodynamics isse tuta nahi",
+          "text": "Pehla khayal hota hai ki first law of thermodynamics breach ho raha hai — par aisa nahi. Zyadaatar cooling near-constant-temperature environment mein hoti hai, constant heat flux mein nahi. Freezer mein warm ice-tray ka temperature difference bada hota hai, isliye initial heat flux bhi bada. Phir bhi isse effect explain nahi hota: garam paani ko pehle thande sample ke temperature tak aana padta hai, aur uske baad aage ka cooling time same hona chahiye — total time zyada."
+        },
+        {
+          "heading": "Chaaron mechanisms aapas mein coupled hain",
+          "text": "RSC competition ki winning entry ne chaar factors suggest kiye: evaporation, dissolved gases, convective mixing aur supercooling. Chaaron cooling rate ko affect karte hain aur aapas mein coupled ho sakte hain. Alag initial temperatures par convective currents alag bante hain, isliye paani ka particle container ki imperfection ya impurity ke contact mein kitni der rehta hai wo badal jaata hai — aur ice crystals ke liye zaroori supercooling bhi."
+        },
+        {
+          "heading": "2016: zyadaatar data 'Mpemba line' ke neeche",
+          "text": "Burridge aur Linden ne carefully controlled conditions mein paani cool kiya aur published data bhi analyse kiya. Zyadaatar data Mpemba effect line ke neeche pada — yaani effect observe nahi hua. Jo studies effect report karti hain unka data line ke bilkul upar hai: temperature measurement ki height mein 1 cm ki galti conclusion badal sakti thi, aur kai studies ne wo height report hi nahi ki. Freezing shamil karne par koi single study repeatable observation report nahi kar saki."
+        },
+        {
+          "heading": "Molecular claims aur aage ka debate",
+          "text": "Molecular claims bhi aaye: Zhang aur colleagues (2014) ne hydrogen-bond memory ka model rakha, aur Jin aur Goddard (2015) ne molecular dynamics simulations kiye. Burridge aur Linden ka point ye hai ki chhote molecular effects paani ki thermal aur fluid properties ke andar parameterised hote hain — isliye wo tabhi explain kar sakte hain jab meaningful hysteresis bane. Baad ke saalon mein phase transitions aur quantum systems ke versions par research publish hui."
+        }
+      ],
+      "real_world_connection": "Ice-tray se lab tak, initial conditions aur measurement details hi result decide karte hain — isliye definition aur protocol zaroori hain.",
+      "reality_check": {
+        "established": "Sirf initial temperature alag ho aur baaki sab same ho, to hotter sample ko 0 °C tak pahunchne mein zyada der lagti hai.",
+        "misconception": "Har baar garam paani jaldi freeze hota hai — repeatable aur statistically significant observation abhi report nahi hui."
+      },
+      "status": "Divided: 2016 ko meaningful evidence nahi mila; mechanism debate chalu",
+      "sources": [
+        {
+          "title": "Scientific Reports (2016): Questioning the Mpemba effect: hot water does not cool more quickly than cold",
+          "url": "https://www.nature.com/articles/srep37665"
+        },
+        {
+          "title": "Communications Physics (2022): Landau theory for the Mpemba effect through phase transitions",
+          "url": "https://www.nature.com/articles/s42005-022-01063-2"
+        },
+        {
+          "title": "Nature Communications (2025): Observation of quantum strong Mpemba effect",
+          "url": "https://www.nature.com/articles/s41467-024-54303-0"
+        }
+      ]
+    }
+  }
+]

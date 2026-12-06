@@ -1,0 +1,200 @@
+[
+  {
+    "day": 81,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "0.999... aur 1 ke beech koi gap hai ya nahi?",
+    "hook": "Calculator par 0.999... aur 1 alag dikhte hain. Standard maths mein dono exactly barabar hain — iska short algebraic proof hai. Confusion dots ke matlab se aati hai.",
+    "real_life_scene": "21st century mein ye sawaal internet par baar-baar aata hai: 0.999... aur 1 barabar hain ya nahi. Price tag par 0.99 aur 1.00 alag hote hain, par dots ka matlab hi yahan alag hai.",
+    "status": "Proven: 0.999... equals 1 in standard real-number maths",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: dots ka matlab kya hai",
+        "t": "Calculator par 0.999... aur 1 alag numbers lagte hain, aur intuition kehti hai ki unke beech thoda sa gap hona chahiye. Standard real-number mathematics mein 0.999... exactly 1 hai. Ek short argument: x = 0.999..., toh 10x = 9.999...; subtract karne par 9x = 9, isliye x = 1."
+      },
+      {
+        "i": 1,
+        "h": "Dots infinite decimal ka limit hain"
+      }
+    ]
+  },
+  {
+    "day": 82,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Absolute zero se neeche ka temperature — kya wo sach mein thanda hai?",
+    "hook": "Kelvin ki scale par absolute zero 0 kelvin hai, yaani minus 273.15°C. Kuch quantum systems ke negative-kelvin states hote hain — par wo 'zero se thanda' nahi hote.",
+    "real_life_scene": "20th century mein Kelvin ki scale se lekar aaj ke quantum labs tak: systems ko absolute zero ke behad kareeb laya ja chuka hai, par exactly zero par nahi. Kuch specially prepared quantum systems negative-kelvin states dikhaate hain.",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: 'sabse thanda' ka matlab kya hai"
+      },
+      {
+        "i": 1,
+        "h": "Negative kelvin ka puzzle"
+      }
+    ]
+  },
+  {
+    "day": 83,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Taare blink kyun karte hain, aur planets kyun nahi?",
+    "hook": "Taara blink nahi karta — Earth ki hawa karti hai. Alag temperature wali moving air light ki direction badalti hai, aur point jaisa source jhilmilata dikhta hai.",
+    "real_life_scene": "Garam road ke upar door ki cheez kabhi-kabhi hilti dikhti hai — wahi effect aasmaan mein hota hai. 20th century mein astronomers ke liye ye alag karna zaroori ho gaya ki kaun sa signal source ka hai aur kaun sa Earth ki hawa ka.",
+    "status": "Proven: twinkling is our atmosphere; planets' disks average it out",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: blink source mein hai ya beech ki hawa mein",
+        "t": "Raat ke aasmaan mein taare jhilmilate dikhte hain, aur pehla andaaza ye hota hai ki source khud badal raha hai. Par astronomers atmospheric turbulence ko observations mein account karte hain — aur space telescopes, atmosphere ke upar hone se, is blur se bach jaate hain. Yaani problem Earth ki hawa mein hai."
+      },
+      {
+        "i": 1,
+        "h": "Point source aur disk ka farq"
+      }
+    ]
+  },
+  {
+    "day": 84,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Khud ko tickle karna mushkil kyun hai — brain pehle jaan leta hai?",
+    "hook": "1998 mein Blakemore aur colleagues ne experiments kiye: jab touch khud produce ki ho, brain uska effect predict kar leta hai aur sensation kam ho jaati hai.",
+    "real_life_scene": "1998 ke experiments mein ek hi touch do tarikon se diya gaya — khud produce kiya hua, aur kisi aur ke through. Brain movement command se expected sensory effect ka estimate banata hai, isliye self-produced touch kam intense laga.",
+    "status": "Proven: predicted touch feels weaker; shown in 1998 experiments",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: same touch, do alag sensations",
+        "t": "Apne haath se khud ko tickle karna lagbhag kaam nahi karta, jabki wahi touch koi aur kare to sensation alag hoti hai. 1998 mein Sarah-Jayne Blakemore aur colleagues ne self-produced touch aur brain prediction par experiments report kiye, jinhone isi farq ko test kiya."
+      },
+      {
+        "i": 1,
+        "h": "Brain apne action ka effect predict karta hai"
+      }
+    ]
+  },
+  {
+    "day": 85,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Earth ki age kaise nikali, jab us waqt koi witness maujood na tha?",
+    "hook": "1950s mein Clair Patterson ne meteorites ke lead isotopes naap kar Earth ki age estimate ki. Wo rocks Earth ke nahi the — aur wahi wajah thi ki wo kaam kar gaye.",
+    "real_life_scene": "1950s, lab mein: Clair Patterson meteorites ke lead isotopes naap rahe the — wo rocks Earth ke nahi the, isliye unka record yahan ki geological halchal se bacha hua tha. Usi se solar system ki age ka estimate nikla.",
+    "status": "Proven: radiometric dating on meteorites; Earth's own rocks recycle",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: jo kisi ne dekha nahi, uski date kaise nikalein",
+        "t": "Earth ki age poochna aasaan hai, par us waqt koi witness maujood nahi tha — aur Earth ki sabse purani rocks bhi geological processes se badal chuki hain. Clair Patterson ne 1950s mein meteorites ke lead-isotope measurements se solar system aur Earth ki age estimate ki. Different dating studies aur old rocks broader evidence provide karte hain."
+      },
+      {
+        "i": 1,
+        "h": "Atomic clock ki tarah kaam karne wale isotopes"
+      }
+    ]
+  },
+  {
+    "day": 86,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Venus zyada garam hai, jabki Mercury Sun ke zyada paas hai — kyun?",
+    "hook": "Distance se socha jaaye to Mercury sabse garam hona chahiye. Par Venus ka dense carbon-dioxide atmosphere heat ko trap karta hai, aur surface zyada garam hai.",
+    "real_life_scene": "Spacecraft missions ne Venus ki surface ka temperature aur dense atmosphere measure kiya, aur Mercury ke din-raat ke bade swings bhi. 20th century ke measurements ne sawaal khada kiya: sabse nazdeek ka planet sabse garam kyun nahi?",
+    "status": "Proven: Venus's thick CO2 atmosphere traps heat; Mercury's does not",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: doori decide karti, to Mercury jeetta",
+        "t": "Sun se doori ke hisaab se Mercury ko sabse garam planet hona chahiye tha. Par spacecraft observations ne Venus ke dense carbon-dioxide atmosphere aur extremely hot surface ko measure kiya. Mercury ki atmosphere bahut thin hai aur uska temperature day-night mein widely vary karta hai."
+      },
+      {
+        "i": 1,
+        "h": "Greenhouse effect ne Venus ko kya bana diya"
+      }
+    ]
+  },
+  {
+    "day": 87,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Kya life khud broth mein ban jaati hai — flask ka jawab kya tha?",
+    "hook": "1860s mein Pasteur ne curved-neck flask ka experiment kiya. Broth ubla tha aur hawa andar ja sakti thi — phir bhi contamination nahi hui, jab tak dust na pahuncha.",
+    "real_life_scene": "1860s, Pasteur ki lab: ek flask ki neck ko curve dekar moda gaya, taaki hawa andar ja sake par dust broth tak na pahunch sake. Broth ubla hua tha. Jab tak neck waisi rahi kuch nahi uga — jab dust pahuncha, growth ho gayi.",
+    "status": "Proven: the swan-neck flask test killed spontaneous generation",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: life apne aap banti hai ya kahin se aati hai",
+        "t": "Lambe time tak ye maana jaata tha ki khule khane ya broth mein life apne aap ban jaati hai. Louis Pasteur ne 1860s mein swan-neck flask experiments se show kiya ki boiled broth protected rahe to contamination avoid ho sakti hai, while dust-borne microbes pahunchne par growth hoti hai."
+      },
+      {
+        "i": 1,
+        "h": "Swan-neck flask ka design clever kyun tha"
+      }
+    ]
+  },
+  {
+    "day": 88,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Ek map ke liye kitne colours kaafi hain — proof computer ne kyun kiya?",
+    "hook": "1852 mein Guthrie ne sawaal uthaya: ek map ke liye kitne colours kaafi hain? 1976 mein Appel aur Haken ka computer-assisted proof aaya — aur ek nayi bahas shuru hui.",
+    "real_life_scene": "1852 mein Francis Guthrie ne sawaal uthaya, aur 1976 mein Kenneth Appel aur Wolfgang Haken ne computer-assisted proof announce kiya. Beech ke 124 saal mathematicians har possible map ko cover karne ka tareeqa dhoondhte rahe.",
+    "status": "Proven for planar maps; the computer-checked proof drew debate",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: har possible map ko ek saath cover karna",
+        "t": "Francis Guthrie ne 1852 mein ek simple dikhne wala sawaal raise kiya: shared boundary wale regions ko alag colour dene ke liye kitne colours kaafi hain? Kuch individual maps par test kar lena general proof nahi hota. Kenneth Appel aur Wolfgang Haken ne 1976 mein computer-assisted proof announce kiya; baad mein proof methods aur verification refine hue."
+      },
+      {
+        "i": 1,
+        "h": "Rule kya hai: shared boundary, ya sirf ek corner"
+      }
+    ]
+  },
+  {
+    "day": 89,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Chand rotate karta hai — phir humein ek hi face kyun dikhta hai?",
+    "hook": "Chand apni axis par rotate karta hai, aur uski orbital aur rotation period lagbhag same hain. Isi wajah se ek hi side dikhti hai — far side permanently dark nahi.",
+    "real_life_scene": "Spacecraft images ne Chand ke far side ko bhi record kiya — wo side jo Earth se kabhi nahi dikhti. 20th century ke un images ne ek purani confusion saaf ki: far side permanently dark nahi hai, bas permanently door rehti hai.",
+    "status": "Proven: tidal locking; the far side is not permanently dark",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: rotate karte hue bhi ek hi chehra kyun",
+        "t": "Chand aasmaan mein hamesha ek jaisa dikhta hai, isliye pehla andaaza ye hota hai ki wo rotate hi nahi karta. Par lunar observations aur spacecraft images show karte hain ki Moon apni axis par rotate karta hai. Earth ke around uski orbital period aur rotation period approximately same hain."
+      },
+      {
+        "i": 1,
+        "h": "Tidal locking kya hai"
+      }
+    ]
+  },
+  {
+    "day": 90,
+    "month": 3,
+    "expectedKind": "proven",
+    "title": "Phone ka map accurate rahe, iske liye Einstein ko kyun chahiye?",
+    "hook": "GPS satellites par atomic clocks hote hain. Relativity ke motion aur gravity effects unki rate badal dete hain — isliye system mein correction lagti hai.",
+    "real_life_scene": "Phone ka location app satellites se time signals leta hai. Un satellites par atomic clocks hain aur unki rate Earth par rakhe clock se alag chalti hai — relativity ki wajah se. 20th century ki physics aaj navigation ka hissa hai.",
+    "status": "Proven: relativistic clock corrections are built into GPS",
+    "b": [
+      {
+        "i": 0,
+        "h": "Problem: time ka chhota farq, location ka bada error",
+        "t": "GPS position time signals se nikalta hai, isliye clock ka chhota sa error bhi location ka bada error ban jaata hai. GPS satellites par precise atomic clocks hote hain. Relativity ke motion aur gravity effects un clocks ke rates ko Earth-based clocks ke comparison mein affect karte hain, aur system design mein corrections apply ki jaati hain."
+      },
+      {
+        "i": 1,
+        "h": "Signal ke travel time se distance kaise banti hai"
+      }
+    ]
+  }
+]

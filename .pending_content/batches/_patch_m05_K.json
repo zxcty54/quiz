@@ -1,0 +1,378 @@
+[
+  {
+    "day": 121,
+    "month": 5,
+    "expectedKind": "proven",
+    "title": "1999 mein Mars ke paas pahunchne wala spacecraft achanak kyun gayab hua?",
+    "hook": "23 September 1999 ko Mars Climate Orbiter ka signal cut gaya. Baad mein nikla: ek team pounds mein data bhej rahi thi, doosri metric maan rahi thi.",
+    "real_life_scene": "23 September 1999 ko NASA ka Mars Climate Orbiter Mars ke around orbit mein aane wala tha, par signal cut gaya. Investigation ke mutabik ek file mein impulse pound-force seconds mein tha, jabki software newtons maan raha tha.",
+    "status": "Proven: unit mismatch mission loss ki wajah bana; process gaps bhi the",
+    "b": [
+      {
+        "i": 0,
+        "h": "1998 launch, 1999 ka signal loss"
+      },
+      {
+        "i": 1,
+        "h": "Thruster pushes ka record kyun zaroori tha"
+      },
+      {
+        "i": 2,
+        "h": "Trajectory ka hisaab kahan bigda"
+      },
+      {
+        "i": 3,
+        "h": "Pound-force seconds vs newtons"
+      },
+      {
+        "i": 4,
+        "h": "Sirf ek arithmetic galti nahi thi"
+      }
+    ]
+  },
+  {
+    "day": 122,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "1990 mein launch ke baad Hubble ki images blur aayi — primary mirror ki shape expected jaisi nahi thi. 1993 mein astronauts ne space mein corrective optics lagaye.",
+    "real_life_scene": "December 1993 mein astronauts ne Hubble servicing mission mein Wide Field and Planetary Camera 2 aur COSTAR install kiye. 1990 ke launch ke baad primary mirror ki shape ki galti saamne aayi thi.",
+    "status": "Proven: spherical aberration thi; December 1993 servicing ne theek kiya",
+    "b": [
+      {
+        "i": 0,
+        "h": "1990 launch, phir blur images"
+      },
+      {
+        "i": 1,
+        "h": "Mirror shape aur focus ka relation"
+      },
+      {
+        "i": 2,
+        "h": "Space telescope se sharper pictures ki ummeed"
+      },
+      {
+        "i": 3,
+        "h": "Spherical aberration kya hoti hai"
+      },
+      {
+        "i": 4,
+        "h": "December 1993 ka servicing fix"
+      }
+    ]
+  },
+  {
+    "day": 123,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Cells ke andar ek specific protein kab aur kahan jaata hai, ye dekhna mushkil tha. Jellyfish ka ek green protein iska label ban gaya — aur 2008 mein Nobel mila.",
+    "real_life_scene": "2008 mein green fluorescent protein par kaam ke liye Chemistry Nobel diya gaya. Osamu Shimomura ne GFP ko jellyfish Aequorea victoria se isolate kiya tha, aur baad mein ise living cells mein label ki tarah use kiya gaya.",
+    "status": "Proven: GFP ek working tool hai; tag protein behaviour badal bhi sakta hai",
+    "b": [
+      {
+        "i": 0,
+        "h": "Jellyfish se Nobel tak ka safar"
+      },
+      {
+        "i": 1,
+        "h": "Protein aur fluorescence ka basics"
+      },
+      {
+        "i": 2,
+        "h": "Cells ke andar protein track karna kyun zaroori tha"
+      },
+      {
+        "i": 3,
+        "h": "GFP gene ko target gene se jodna"
+      },
+      {
+        "i": 4,
+        "h": "Tag lagane ki apni limits hain"
+      }
+    ]
+  },
+  {
+    "day": 124,
+    "month": 5,
+    "expectedKind": "proven",
+    "title": "Quinine banane baitha tha, purple colour mil gaya — accident industry kyun badla?",
+    "hook": "1856 mein William Henry Perkin synthetic quinine bana rahe the. Experiment fail hua, par residue purple tha — wahi synthetic dye industry ki shuruaat bani.",
+    "real_life_scene": "1856 mein young chemist William Henry Perkin synthetic quinine banane ki koshish kar rahe the — quinine malaria ki dawai thi aur natural sources se milta tha. Lab mein jo residue bacha wo purple tha.",
+    "status": "Proven: ek failed experiment se synthetic dye industry ka raasta khula",
+    "b": [
+      {
+        "i": 0,
+        "h": "1856: quinine ki jagah purple residue"
+      },
+      {
+        "i": 1,
+        "h": "Dye material ko rang kaise deta hai"
+      },
+      {
+        "i": 2,
+        "h": "Purple dye us waqt mehnga kyun tha"
+      },
+      {
+        "i": 3,
+        "h": "Residue silk ko dye kar sakta tha"
+      },
+      {
+        "i": 4,
+        "h": "Serendipity ka matlab random nahi hota"
+      },
+      {
+        "i": 5,
+        "h": "Lab discovery se industrial process tak"
+      }
+    ]
+  },
+  {
+    "day": 125,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Mercury Sun ke sabse paas hai, phir bhi uske polar craters mein water ice ke consistent signals mile. 2012 mein NASA ke MESSENGER ne wahan ka data diya.",
+    "real_life_scene": "2012 mein NASA ke MESSENGER spacecraft ne Mercury ke polar regions ka data diya, jabki usse pehle Earth-based radar ne wahan bright reflections dikhaye the jo ice ke consistent the.",
+    "status": "Proven: permanently shadowed craters mein ice; exact amounts uncertain",
+    "b": [
+      {
+        "i": 0,
+        "h": "Radar ke bright spots, MESSENGER ka data"
+      },
+      {
+        "i": 1,
+        "h": "Permanently shadowed craters thande kyun hain"
+      },
+      {
+        "i": 2,
+        "h": "Average doori se har jagah ka hisaab nahi lagta"
+      },
+      {
+        "i": 3,
+        "h": "Radar reflection ko interpret karna"
+      },
+      {
+        "i": 4,
+        "h": "Kuch deposits insulating layer ke neeche"
+      }
+    ]
+  },
+  {
+    "day": 126,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "1971 mein rats ke hippocampus mein cells mile jo room ki ek specific jagah par active hote the. 2014 mein is par Nobel mila — par brain ka map GPS jaisa nahi hai.",
+    "real_life_scene": "1971 mein John O'Keefe aur John Dostrovsky ne moving rats ke hippocampus mein place-related cell activity report ki. 2014 mein is research par Nobel Prize diya gaya.",
+    "status": "Proven: place aur grid cells real hain; literal map nahi hai",
+    "b": [
+      {
+        "i": 0,
+        "h": "1971: place cells ki report"
+      },
+      {
+        "i": 1,
+        "h": "Place cells aur grid cells ka farq"
+      },
+      {
+        "i": 2,
+        "h": "Location ka estimate kyun zaroori hai"
+      },
+      {
+        "i": 3,
+        "h": "Movement par cells kaise fire karte hain"
+      },
+      {
+        "i": 4,
+        "h": "Brain mein literal map nahi hota"
+      }
+    ]
+  },
+  {
+    "day": 127,
+    "month": 5,
+    "expectedKind": "proven",
+    "title": "Energy ka hisaab nahi baith raha tha — to ek invisible particle maan liya gaya?",
+    "hook": "1930 mein Wolfgang Pauli ne beta decay ke energy puzzle ke liye ek neutral, weakly interacting particle propose kiya. Use detect karna decades tak mushkil raha.",
+    "real_life_scene": "1930 mein Wolfgang Pauli ne ek aisa particle propose kiya jo charge nahi rakhta aur matter se shayad hi interact kare. 1956 mein Cowan aur Reines ne reactor antineutrinos ko target material se interact karte detect kiya.",
+    "status": "Proven: neutrino real hai; uske kai properties abhi bhi khule hain",
+    "b": [
+      {
+        "i": 0,
+        "h": "1930: energy ka hisaab nahi baitha"
+      },
+      {
+        "i": 1,
+        "h": "Beta decay aur weak interaction"
+      },
+      {
+        "i": 2,
+        "h": "Electrons ki energies alag kyun thin"
+      },
+      {
+        "i": 3,
+        "h": "1956: reactor antineutrinos ka detection"
+      },
+      {
+        "i": 4,
+        "h": "Detect karna itna mushkil kyun hai"
+      }
+    ]
+  },
+  {
+    "day": 128,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "1610 mein Galileo ko Saturn ki shape ajeeb lagi aur unhone use triple-like appearance ki tarah interpret kiya. 1655 tak rings ki sahi tasveer saamne aayi.",
+    "real_life_scene": "1610 mein Galileo ne telescope se Saturn ki unusual shape observe ki aur use triple-like appearance ki tarah interpret kiya. 1655 mein rings ki behtar explanation saamne aayi.",
+    "status": "Proven: rings individual particles ke bane hain, solid disk nahi",
+    "b": [
+      {
+        "i": 0,
+        "h": "1610: Saturn ki ajeeb shape"
+      },
+      {
+        "i": 1,
+        "h": "Rings solid disk nahi hain"
+      },
+      {
+        "i": 2,
+        "h": "Early telescope ki resolution limit"
+      },
+      {
+        "i": 3,
+        "h": "Edge-on view par rings kyun chhupti hain"
+      },
+      {
+        "i": 4,
+        "h": "Ring regions mein sizes vary karte hain"
+      }
+    ]
+  },
+  {
+    "day": 129,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "Har gene har waqt use nahi hota. 1998 mein ek chhote worm ke experiment ne dikhaya ki double-stranded RNA se specific gene ko silence kiya ja sakta hai.",
+    "real_life_scene": "1998 mein Andrew Fire aur Craig Mello ne C. elegans worms mein double-stranded RNA se specific genes ko silence karke dikhaya. 2006 mein is kaam par Nobel Prize diya gaya.",
+    "status": "Proven: RNA interference real hai; DNA sequence permanently edit nahi hoti",
+    "b": [
+      {
+        "i": 0,
+        "h": "1998: worm experiment ka result"
+      },
+      {
+        "i": 1,
+        "h": "mRNA message kaise carry karta hai"
+      },
+      {
+        "i": 2,
+        "h": "Gene function jaanne ka sawaal"
+      },
+      {
+        "i": 3,
+        "h": "Double-stranded RNA se silencing"
+      },
+      {
+        "i": 4,
+        "h": "Silencing permanent edit nahi hoti"
+      },
+      {
+        "i": 5,
+        "h": "Intensity cell type par depend karti hai"
+      }
+    ]
+  },
+  {
+    "day": 131,
+    "month": 5,
+    "expectedKind": "proven",
+    "title": "Engineers ne launch rokne ko kaha tha — phir bhi launch kyun hua?",
+    "hook": "27 January 1986 ki pre-launch discussion mein engineers ne low temperature par seals ki concern uthayi. Phir bhi launch hua, aur 73 second baad vehicle toot gaya.",
+    "real_life_scene": "27 January 1986 ki pre-launch discussion mein engineer Roger Boisjoly aur Morton Thiokol ke colleagues ne low temperature par seals ki concern rakhi. Us thandi subah launch hua, aur liftoff ke 73 second baad Challenger toot gaya.",
+    "status": "Proven: seal failure disaster se judi; decision process par sawaal bhi",
+    "b": [
+      {
+        "i": 0,
+        "h": "27 January 1986 ki raat ki call"
+      },
+      {
+        "i": 1,
+        "h": "Booster joint ki seal failure"
+      },
+      {
+        "i": 2,
+        "h": "Cold temperature seal par kya kar sakti thi"
+      },
+      {
+        "i": 3,
+        "h": "Uncertainty ka matlab risk absent nahi"
+      },
+      {
+        "i": 4,
+        "h": "Saat astronauts ki death ke baad kya badla"
+      }
+    ]
+  },
+  {
+    "day": 132,
+    "month": 5,
+    "expectedKind": "divided",
+    "hook": "1921 mein Toronto mein pancreatic extracts ke experiments se insulin ka raasta khula. 1923 ka Nobel mila, par team ke andar credit ka jhagda chalta raha.",
+    "real_life_scene": "1921 mein University of Toronto mein Frederick Banting aur Charles Best ne pancreatic extracts par experiments kiye. 1923 mein Nobel diya gaya, aur Banting us decision se khush nahi the.",
+    "status": "Divided: discovery established hai, credit ka batwara contested raha",
+    "b": [
+      {
+        "i": 0,
+        "h": "1921 Toronto: extracts ke experiments"
+      },
+      {
+        "i": 1,
+        "h": "Insulin glucose ko kaise regulate karta hai"
+      },
+      {
+        "i": 2,
+        "h": "Pehle type 1 diabetes usually fatal thi"
+      },
+      {
+        "i": 3,
+        "h": "Pancreas se cells tak insulin ka kaam"
+      },
+      {
+        "i": 4,
+        "h": "Treatment lifesaving hai, universal cure nahi"
+      }
+    ]
+  },
+  {
+    "day": 135,
+    "month": 5,
+    "expectedKind": "proven",
+    "hook": "UV radiation aur normal chemistry se DNA roz damage hota hai. Repair machinery ke bina genome tik nahi sakta — 2015 mein isi kaam par Nobel diya gaya.",
+    "real_life_scene": "2015 mein DNA repair ke mechanisms par kaam ke liye Chemistry Nobel diya gaya. Tomas Lindahl ne dikhaya ki DNA molecules naturally damage ho sakte hain, aur Aziz Sancar ne UV damage repair ka mechanism samjhaya.",
+    "status": "Proven: repair pathways real hain; perfection guarantee nahi karti",
+    "b": [
+      {
+        "i": 0,
+        "h": "DNA naturally damage hota hai"
+      },
+      {
+        "i": 1,
+        "h": "Repair proteins kya karte hain"
+      },
+      {
+        "i": 2,
+        "h": "Genome ko reliable rakhna kyun zaroori tha"
+      },
+      {
+        "i": 3,
+        "h": "Base excision aur doosre pathways"
+      },
+      {
+        "i": 4,
+        "h": "Repair perfection guarantee nahi karta"
+      },
+      {
+        "i": 5,
+        "h": "Damage zyada ho to division ruk jaati hai"
+      }
+    ]
+  }
+]

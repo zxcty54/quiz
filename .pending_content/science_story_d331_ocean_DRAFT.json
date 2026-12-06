@@ -1,0 +1,60 @@
+{
+  "day": 331,
+  "_slot_note": "DRAFT ONLY — proposed replacement for month_11 day 331 ('Ocean ka deep water move kaise hota hai?'). Strip before shipping.",
+  "category": "Ocean aur climate",
+  "card": {
+    "title": "Samundar ka deep water chalta hai — par energy ka hisaab nahi milta",
+    "hook": "Deep ocean chalane ke liye 2.1 TW chahiye; tides sirf ~0.9 dete hain. Ye gap aaj bhi poora nahi hua — aur wo current khud ruk sakti hai.",
+    "cta": "Puri kahani padhein"
+  },
+  "detail": {
+    "real_life_scene": "Bina deep mixing ke ocean kuch hazaar saal mein thande, namkeen paani ka stagnant pool ban jaata — Munk aur Wunsch ne 1998 mein yehi likha. Us mixing ke liye chahiye 2.1 TW, jabki tides deep ocean ko sirf ~0.9 de paate hain.",
+    "central_question": "Deep ocean ko chalane wali energy kahan se aati hai, aur wo current kitni jaldi ruk sakti hai?",
+    "explanation": [
+      {
+        "heading": "Pehla puzzle: energy ka hisaab nahi baithta",
+        "text": "1966 mein Walter Munk ne deep ocean ke density profiles ka hisaab lagaya — 'Abyssal Recipes'. Bina mixing ke abyss kuch hazaar saal mein thande namkeen paani ka stagnant pool ban jaata. 1998 mein Munk aur Wunsch ne budget banaya: 30 sverdrup deep-water formation ke against 2.1 terawatt chahiye. Tides ~3.7 TW kharch karte hain, par zyada tar shallow seas mein — deep ocean ko sirf ~0.9 TW milta hai. Factor of two ka gap."
+      },
+      {
+        "heading": "Mixing kahan milti hai — aur kyun nahi milti",
+        "text": "Jawab rough topography mein mila. Polzin (1997), Toole (1994) aur Kunze (2006) ne dikhaya ki ubad-khabad seafloor par mixing kayi guna zyada hoti hai: barotropic tide internal tide mein convert hoti hai, waves toot-ti hain, hotspots bante hain. Par ye 'partial success' hai. 2024 ke kaam kehte hain sirf mixing se abyssal upwelling possible nahi — densest bottom water ka andar ghusna bhi zaroori hai."
+      },
+      {
+        "heading": "Dusra puzzle: ye current khud ko rok sakti hai",
+        "text": "North Atlantic mein paani thanda aur namkeen hone se dense ban kar doobta hai, aur doobte waqt garam paani upar bhejta hai — yehi AMOC hai. Stommel (1961) ne dikhaya isme self-amplifying loop hai: meltwater se surface paani fresh aur halka hota hai, doobna kam hota hai, salt transport kam hota hai, freshening aur badhti hai. Ek threshold ke paar ye vicious circle hai. Heinrich aur Dansgaard-Oeschger events kehte hain ye pehle bhi ho chuka hai."
+      },
+      {
+        "heading": "Controversy: collapse kab, ya kabhi nahi?",
+        "text": "Ditlevsen aur Ditlevsen (2023, Nature Communications) ne SST ke early-warning signals se estimate lagaya: collapse 2025–2095 ke beech, mid-century sabse likely. Criticism: bina physical link ke SST-only inference kamzor maana gaya. Van Westen (2024) ne physics-based freshwater indicator se kaha system tipping ki taraf hai. IPCC AR6 (2021): weakening 'very likely', abrupt collapse 2100 se pehle 'unlikely' — sirf medium confidence ke saath. Direction pe sab agree karte hain, distance pe koi nahi."
+      },
+      {
+        "heading": "Hum kitna kam jaante hain",
+        "text": "AMOC ko directly measure karna 2004 mein shuru hua — RAPID array ke saath. Matlab ~20 saal ka record, us current ke liye jiska ek water parcel poora loop karne mein ~1000 saal leta hai. Climate models observed 'cold blob' reproduce nahi kar paate; weakening ka range 4–46% (low emission) se 17–55% (high emission) tak jaata hai. Argo floats se pata chala Gulf Stream is sadi mein ~10 km shore ki taraf khisak gayi hai."
+      },
+      {
+        "heading": "India ke liye kyun matter karta hai",
+        "text": "IPCC ke mutabik collapse se tropical rain belt selatan khisak sakti hai, jisse African aur Asian monsoons kamzor ho sakte hain — Bihar ki baarish ka pattern bhi isi current se juda hai. Northwest Europe mein cooling aur storminess badhegi, US Atlantic coast par sea level zyada chadhega, deep ocean tak oxygen kam pahunchega. November 2025 mein Iceland ne potential AMOC collapse ko national security risk declare kiya."
+      }
+    ],
+    "real_world_connection": "Isi circulation par Europe ki narmi, Atlantic ka sea level aur monsoon systems ka balance tikka hai. RAPID array, Argo floats aur satellite altimetry ise naapte hain, par direct record sirf 2004 se hai — models aapas mein 4–46% tak disagree karte hain.",
+    "reality_check": {
+      "established": "Density differences deep circulation chalate hain, aur AMOC pichhli sadi mein kamzor hui hai — direction pe multiple lines agree karti hain.",
+      "misconception": "Ek rigid 'conveyor belt' hai jiske collapse ki date pata hai — timing pe scientists divided hain, aur energy budget bhi poora nahi."
+    },
+    "status": "Divided: mixing budget partly open; collapse timing disputed",
+    "sources": [
+      {
+        "title": "Munk & Wunsch 1998, Abyssal Recipes II (Deep-Sea Research I)",
+        "url": "https://pordlabs.ucsd.edu/pcessi/theory2017/MunkWunsch98.pdf"
+      },
+      {
+        "title": "Ditlevsen & Ditlevsen 2023, Nature Communications",
+        "url": "https://doi.org/10.1038/s41467-023-39810-w"
+      },
+      {
+        "title": "Oceanography: Is the AMOC Approaching a Tipping Point?",
+        "url": "https://tos.org/oceanography/article/is-the-atlantic-overturning-circulation-approaching-a-tipping-point"
+      }
+    ]
+  }
+}

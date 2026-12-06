@@ -1,0 +1,373 @@
+[
+  {
+    "day": 53,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Physics",
+    "card": {
+      "title": "Suraj ke particles detector tak pahunchte-pahunchte kahan gayab ho gaye?",
+      "hook": "Homestake experiment ko Sun se expected electron neutrinos ka sirf ek hissa mila. Galti Sun ke model mein thi, detector mein, ya neutrinos mein? Jawab teesra nikla.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Suraj ki core se nikli light ko bahar aane mein lamba, complex safar karna padta hai. Neutrinos matter se itni kam interact karte hain ki wo seedha nikal jaate hain — isi wajah se wo core ke asli messengers hain.",
+      "central_question": "Solar neutrinos detector tak pahunchte hue kahan gaye, aur kami ka matlab kya tha?",
+      "explanation": [
+        {
+          "heading": "Problem: Suraj ke andar jhankne ka koi tareeqa nahi tha",
+          "text": "Suraj ki core mein chalne wale reactions ko directly dekhna possible nahi hai. Core se produced light ek complex journey karti hai aur bahut der baad surface tak pahunchti hai, isliye wo aaj ki core ki direct tasveer nahi deti. Par neutrinos matter ke saath bahut rarely interact karte hain aur Sun se nikal jaate hain. Isliye wo core reactions ke important messengers bane — agar unhe pakda ja sake."
+        },
+        {
+          "heading": "Prediction aur measurement",
+          "text": "John Bahcall ne solar models se expected neutrino production calculate ki. Raymond Davis ka Homestake experiment — ek underground detector — ne actual signal measure kiya. Underground isliye, kyunki cosmic rays jaisa background noise signal ko chhupa sakta tha. Nateeja expected se kam nikla: detector ko electron-type neutrinos utne nahi mile jitne models keh rahe the."
+        },
+        {
+          "heading": "Teen sambhav explanations",
+          "text": "Jab measurement aur prediction match na karein, to teen raaste khulte hain. Pehla: Sun ka model galat hai — core mein reactions humari soch se alag hain. Doosra: measurement mein galti hai — detector expected neutrinos ko pakad hi nahi pa raha. Teesra: humari samajh khud neutrino particle ke baare mein adhoori hai. Teesra raasta sabse ajeeb tha, aur wahi sahi nikla."
+        },
+        {
+          "heading": "Neutrino ke flavours hote hain",
+          "text": "Neutrinos ke different flavours hote hain, aur early detectors mainly ek flavour — electron-type — ke liye sensitive the. Agar particle travel ke dauran apna flavour badal le, to detector use count nahi karega, halanki particle pahunch gaya ho. Iska matlab ye nahi ki neutrinos disappear ho gaye the. Wo pahunche the, par ek aisi pehchaan ke saath jo us detector ko dikhti hi nahi thi."
+        },
+        {
+          "heading": "Solution ka evidence",
+          "text": "Baad ke experiments, Sudbury Neutrino Observatory samet, ne flavour change aur different neutrino types ka evidence diya. Is process ko neutrino oscillation kehte hain. Ye sirf solar puzzle ka hal nahi tha — neutrino flavour ka badalna unke mass se related discovery thi, jo particle physics ke liye apne aap mein bada nateeja tha. Isne solar physics aur particle physics dono ko test karne ka powerful way diya."
+        },
+        {
+          "heading": "Sabak: kami ka matlab galti nahi hota",
+          "text": "Early measurement ka unexpected hona automatically experiment ya Sun model ko useless nahi banata. Yahan measurement sahi thi, model broadly sahi tha, aur kami ne ek nayi physics ki taraf ishara kiya. Aaj neutrino observatories isi principle par kaam karte hain — aur ye case padhaya jaata hai ki ek 'failed' number kabhi-kabhi sabse important result hota hai."
+        }
+      ],
+      "real_world_connection": "Neutrino observations se Sun ke andar chalne wali processes aur particle physics dono ka study hota hai. Aaj underground neutrino detectors supernova alerts aur nuclear physics ke experiments mein bhi use hote hain.",
+      "reality_check": {
+        "established": "Neutrino flavour change solar neutrino deficit ki established explanation hai.",
+        "misconception": "Particles poori tarah disappear hue the, aisa samajhna misleading hai — wo flavour badal kar pahunche the."
+      },
+      "status": "Proven: neutrinos change flavour; the missing ones were not lost",
+      "sources": [
+        {
+          "title": "Nature Physics — the solar neutrino problem",
+          "url": "https://www.nature.com/articles/nphys1350"
+        }
+      ]
+    }
+  },
+  {
+    "day": 54,
+    "month": 2,
+    "expectedKind": "divided",
+    "category": "Science aur evidence",
+    "card": {
+      "title": "100 published studies ko dobara kiya gaya — kitni dobara chal payi?",
+      "hook": "2015 mein ek team ne 100 psychology studies repeat ki; significant results ka proportion kam nikla. 2016 mein doosri team ne us interpretation par sawaal utha diya.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Ek recipe ek kitchen mein kaam kar jaati hai. Doosri kitchen mein same steps se wahi nateeja aana — yahi asli test hai. Science mein ise replication kehte hain, aur 2015 mein psychology ne yahi test bade level par kiya.",
+      "central_question": "Kya published psychology experiments ko repeat karne par same results milte hain?",
+      "explanation": [
+        {
+          "heading": "Problem: ek result par bharosa kaise karein",
+          "text": "Ek psychology study kisi behaviour aur condition ke beech ek effect report kar sakti hai. Agar wo result dependable hai, to comparable conditions mein nayi study ko bhi related evidence milna chahiye — halanki random variation expected hai. Replication ka matlab yahi hai: study ko dobara karke result ki reliability evaluate karna. Bina iske ek single paper ka weight judge karna mushkil hai."
+        },
+        {
+          "heading": "2015 ka bada project",
+          "text": "Open Science Collaboration ne 2015 mein 100 published psychology studies ki replication attempts report ki. Original studies ke comparison mein, replication results mein statistically significant findings ka proportion lower tha. Ye ek systematic effort thi, kisi ek lab ka niji nateeja nahi — isliye isne poore field ka dhyaan kheencha."
+        },
+        {
+          "heading": "Iska matlab har claim jhootha nahi",
+          "text": "Important nuance: isse ye directly prove nahi hota ki har original claim false hai. Statistical significance ek threshold hai — uske paar ya us paar hone se effect ka size aur uski uncertainty describe nahi hoti. Kuch replications mein effect chhota nikla, kuch mein nahi mila. In dono cheezon ka matlab alag hai, aur numbers ko bina is farq ke padhna misleading ho sakta hai."
+        },
+        {
+          "heading": "2016: critique bhi aaya",
+          "text": "2016 mein Daniel Gilbert aur colleagues ne project ke methods aur interpretation par critique publish ki. Unka point tha ki replication ko kaise judge kiya gaya, wo khud ek methodological sawaal hai. Samples mein differences, context, statistical power aur study design — sab results ko influence kar sakte hain. Yaani debate sirf studies ke baare mein nahi, balki 'successful replication' ki definition ke baare mein bhi thi."
+        },
+        {
+          "heading": "Kya cheezein result badal sakti hain",
+          "text": "Ek replication fail hone ke kai reasons ho sakte hain: chance, small samples, alag population ya context, method differences, aur selective publication — yaani sirf positive results ka chhapna. Ye sab mil kar original literature ko actual se zyada strong dikha sakte hain. Isi wajah se ek replication fail hona kisi effect ke absence ka final proof nahi hota, aur na hi wo proof hota hai ki original researcher ne cheating ki."
+        },
+        {
+          "heading": "Iske baad kya badla",
+          "text": "Research community ne improvements par kaam kiya: preregistration — yaani analysis plan pehle register karna, data sharing, larger samples aur better statistical practice. In changes ka maqsad ye hai ki results pehle se zyada transparent aur check karne layak hon. Jo cheez documented hai wo ye ki reproducibility concerns real hain; exact rate aur individual failures ki interpretation abhi bhi debated hai."
+        }
+      ],
+      "real_world_connection": "Transparent data aur stronger methods research par trust banane mein help karte hain — ye sirf psychology ka sawaal nahi, medicine aur nutrition studies par bhi laagu hota hai. Ek headline padhne se pehle ye poochna useful hai: kitne logon par test hua, aur kisi ne use dohraaya hai?",
+      "reality_check": {
+        "established": "Reproducibility concerns documented hain; exact rate aur individual failures ki interpretation debated hai.",
+        "misconception": "Ek failed replication automatically proof nahi hota ki original researcher ne cheating ki."
+      },
+      "status": "Divided: the replication gap is documented; what it means is debated",
+      "sources": [
+        {
+          "title": "Science — methodological critique of the replication project",
+          "url": "https://www.science.org/doi/10.1126/science.aad7243"
+        }
+      ]
+    }
+  },
+  {
+    "day": 55,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Quantum physics",
+    "card": {
+      "title": "Agar do particles ke jawab pehle se likhe hote, to ye correlation nahi milti",
+      "hook": "1964 mein John Bell ne ek mathematical limit nikali jo hidden-instruction models ko obey karni thi. 2015 mein Delft mein wo limit toot gayi — 1.3 km door spins se.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Do sealed boxes mein matching cards dekh kar lag sakta hai ki answers pehle se decide the. Quantum experiments mein correlations isse zyada tricky hote hain — aur unhe naapa ja sakta hai.",
+      "central_question": "Kya local hidden-variable models quantum results ko reproduce kar sakte hain?",
+      "explanation": [
+        {
+          "heading": "Problem: itni door baithe particles ek jaise jawab kyun dete hain",
+          "text": "Quantum theory mein entangled particles ke measurements correlated ho sakte hain, chahe particles ek doosre se bahut door hon. Sawaal ye tha: kya in correlations ko pehle se set hidden instructions aur local influences se explain kiya ja sakta hai? Yahan 'local' ka matlab hai ki relevant experiment ke dauran information ya influence light se tez door tak na jaaye."
+        },
+        {
+          "heading": "Bell ne ise testable bana diya",
+          "text": "John Bell ne 1964 mein dikhaya ki kuch local hidden-variable assumptions ke under correlations ek mathematical limit obey karti hain — jise Bell inequality kehte hain. Ye bahut bada step tha, kyunki isne ek philosophical sawaal ko ek naapne layak sawaal bana diya. Quantum theory kuch conditions mein is limit ko exceed karne ki prediction deti hai. Yani dono positions ek hi experiment se alag ho sakti thin."
+        },
+        {
+          "heading": "Test kaise kiya jaata hai",
+          "text": "Researchers randomly measurement settings choose karte hain aur many trials ke results compare karte hain. Ek pair ka single result Bell inequality test complete nahi karta — statistical pattern hi evaluate hota hai. Isi wajah se ye experiment ek baar ka nahi, hazaron trials ka hota hai, aur randomness ka setup isme critical hota hai."
+        },
+        {
+          "heading": "Loopholes: purane tests mein kya kami thi",
+          "text": "Early Bell tests mein do major loopholes the. Detection loophole: agar bahut se particles detect hi na hon, to jo detect hue unka sample poora picture na de. Locality loophole: agar measurement settings ek doosre ko influence kar sakti hon, to result ka matlab badal jaata hai. Kisi bhi ek loophole ke khule rehne par conclusion par sawaal uthaya ja sakta tha."
+        },
+        {
+          "heading": "2015: Delft ka loophole-free test",
+          "text": "Bas Hensen aur Delft team ne 2015 mein 1.3 km alag rakhe electron spins ke saath experiment report kiya, jisme Bell inequality violate hui aur detection aur locality ke major loopholes ko address kiya gaya. Independent experimental teams ne bhi related tests kiye. Result us combined assumption set ko challenge karta hai — local hidden instructions aur locality dono ek saath nahi bach sakte."
+        },
+        {
+          "heading": "Kya iska matlab light se tez message bhej sakte hain",
+          "text": "Nahi. Violation ka matlab ye nahi ki controllable faster-than-light messaging possible hai, aur na hi ye kisi ek unique interpretation ko prove karta hai. Experimental assumptions aur statistical uncertainty ko carefully evaluate karna padta hai. Practical value alag hai: aise experiments quantum communication aur physics foundations research mein useful hain, aur correlations ki security isi physics par tikti hai."
+        }
+      ],
+      "real_world_connection": "Aise experiments quantum communication aur quantum key distribution ki research ki buniyaad hain. Aur Bell ka kaam is baat ka example hai ki ek philosophical sawaal — 'kya jawab pehle se likhe hain' — ko maths ki madad se lab mein testable bana diya gaya.",
+      "reality_check": {
+        "established": "Specified assumptions ke under local-realist models ke against strong evidence hai.",
+        "misconception": "Experiment faster-than-light messaging ya kisi ek unique interpretation ko prove nahi karta."
+      },
+      "status": "Proven: the inequality is violated; FTL messaging is still impossible",
+      "sources": [
+        {
+          "title": "Hensen et al., Nature 2015 — loophole-free Bell test",
+          "url": "https://doi.org/10.1038/nature15759"
+        }
+      ]
+    }
+  },
+  {
+    "day": 56,
+    "month": 2,
+    "expectedKind": "unsolved",
+    "category": "Cosmology",
+    "card": {
+      "title": "Agar black hole gayab ho jaaye, to andar giri cheezon ka record kahan gaya?",
+      "hook": "1976 mein Hawking ke kaam se ek tension nikli: quantum theory information preserve karti hai, black hole evaporation kuch aur ishara karti thi. Jawab adhura hai.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Ek book jalne ke baad pages gayab ho jaate hain, par raakh aur dhuein mein uska hisaab theoretically bacha rehta hai. Physics ka sawaal aur gehra hai: kya wo record fundamentally bacha rehta hai, ya mit jaata hai?",
+      "central_question": "Black hole evaporate hone par quantum information ka kya hota hai?",
+      "explanation": [
+        {
+          "heading": "Problem: black hole sirf nigalta nahi, dheere-dheere khud bhi khatm hota hai",
+          "text": "Black hole gravity ka aisa region hai jahan se ek boundary ke andar ki light bhi bahar nahi pahunchti — us boundary ko event horizon kehte hain. Stephen Hawking ki calculations suggest karti hain ki black holes quantum effects ki wajah se radiation emit kar sakte hain, aur bahut long time mein evaporate ho sakte hain. Yaani black hole hamesha ke liye nahi tikta — aur yahi se problem shuru hoti hai."
+        },
+        {
+          "heading": "Yahan 'information' ka matlab kya hai",
+          "text": "Is sawaal mein information ka matlab koi ordinary text message nahi hai. Wo physical system ki quantum state se judi details hain — jo cheez andar giri, uska poora description. Standard quantum evolution mein information preservation ek important concept hai: system badalta hai, par uska state ka record principles mein reconstruct ho sakta hai."
+        },
+        {
+          "heading": "Tension kahan banti hai",
+          "text": "Agar black hole poori tarah disappear ho jaaye aur outgoing radiation mein initial state ki details fundamentally lost hon, to quantum theory aur gravity ke rules mein tension banti hai. Ek taraf quantum theory information preserve karti hai, doosri taraf evaporation ka simple picture us record ko mitata dikhta hai. 1976 mein Hawking ne calculation publish ki jisme yahi tension saamne aayi."
+        },
+        {
+          "heading": "Don Page aur mathematical models",
+          "text": "Don Page aur baad ke researchers ne radiation aur information ke mathematical models study kiye. Idea ye tha ki evaporation ke dauran radiation mein information ka pattern kaise badalta hai, use precisely likha jaaye. Ye kaam pure theory mein hua — kisi black hole ko evaporate hote dekh kar nahi, kyunki aisa observation aaj possible nahi hai."
+        },
+        {
+          "heading": "Modern progress, par mechanism adhura",
+          "text": "Modern work ne information recovery ke support mein important theoretical progress ki hai, especially idealised models mein. Yaani aise simplified setups jahan gravity aur quantum theory ko ek saath handle kiya ja sake. Lekin realistic black hole mein complete mechanism aur interpretation par questions remain karte hain. Isliye ye paradox aaj bhi khula hai — band nahi hua."
+        },
+        {
+          "heading": "Kya claim nahi kar sakte",
+          "text": "Is discussion ka matlab ye nahi ki scientists ne kisi actual black hole ko fully evaporate hote observe kiya hai. Hawking radiation ko ordinary telescope se har black hole ke liye directly observe nahi kar liya gaya. Ye ek theory-driven paradox hai: do bahut successful frameworks — quantum theory aur gravity — ek specific case mein aapas mein match nahi karte, aur wahi ise important banata hai."
+        }
+      ],
+      "real_world_connection": "Quantum physics aur gravity ko ek saath samajhne ki research ko yahi sawaal motivate karta hai. Black hole information paradox ek rare test case hai jahan dono theories ko ek hi calculation mein takraate dekha ja sakta hai.",
+      "reality_check": {
+        "established": "Information paradox ek genuine theoretical problem hai; idealised models mein recovery ke support mein progress hui hai.",
+        "misconception": "Hawking radiation ko ordinary telescope se har black hole ke liye directly observe nahi kar liya gaya."
+      },
+      "status": "Still unsolved: information recovery has models, not a mechanism",
+      "sources": [
+        {
+          "title": "Hawking 1976 — black-hole evaporation and information loss",
+          "url": "https://doi.org/10.1103/PhysRevD.14.2460"
+        }
+      ]
+    }
+  },
+  {
+    "day": 57,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Biology",
+    "card": {
+      "title": "Aapki har cell ke andar ek structure hai jiska apna DNA hai — kyun?",
+      "hook": "Mitochondria ke paas apna DNA hai, do membranes hain, aur genetic code bacteria se milta hai. 1967 mein Lynn Margulis ne in clues ko jod kar explanation aage rakha.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Ek bade organisation mein kabhi ek independent team integrate hokar ek important department ban jaati hai — apna naam aur kuch apne rules bacha kar. Cell ke andar mitochondria ke saath kuch aisa hi hua, evolutionary time par.",
+      "central_question": "Mitochondria ka origin bacteria se kaise connected hai?",
+      "explanation": [
+        {
+          "heading": "Problem: cell ka saara DNA nucleus mein hona chahiye tha",
+          "text": "Complex cells mein genetic material aam taur par ek nucleus ke andar hota hai. Par mitochondria — cells ke andar ke wo structures jo usable energy banane mein major role play karte hain — ke paas apna DNA hota hai. Ye ek ajeeb exception tha, aur exceptions aksar history ke baare mein batate hain. Sawaal bana: ye alag DNA wahan kyun hai?"
+        },
+        {
+          "heading": "Clues jo bacteria ki taraf ishara karte hain",
+          "text": "Researchers ne notice kiya ki mitochondria ke kuch features bacteria se milte hain. Unke paas apna DNA hai, unki do membranes hain, aur unki genetic similarities bacterial ancestry ki taraf ishara karti hain. Ye teen clues alag-alag weak ho sakte the, par saath milkar ek consistent picture banate the — jisne evolutionary origin ka sawaal khada kiya."
+        },
+        {
+          "heading": "Endosymbiosis ka idea",
+          "text": "Theory ke mutabik ek ancient host cell aur bacteria ke ancestors long-term close association mein aaye. Endosymbiosis ka basic idea yahi hai: ek organism doosre ke andar long-term relationship mein rehne laga, aur evolutionary time ke saath integrated ho gaya. Bacterial partner dheere-dheere cell ka hissa ban gaya aur modern mitochondria ka ancestor bana."
+        },
+        {
+          "heading": "1967: Margulis ne case banaya",
+          "text": "Biologist Lynn Margulis ne 1967 mein endosymbiotic theory ko develop aur advocate kiya, pehle se maujood ideas par build karte hue. Important nuance ye hai ki unhone ye concept bilkul pehli baar invent nahi kiya — unka contribution ise ek serious, evidence-backed case ke roop mein aage rakhna tha. Baad ke genetic aur structural evidence ne mitochondria ki bacterial ancestry ko support kiya."
+        },
+        {
+          "heading": "Genes nucleus mein kyun shift hue",
+          "text": "Evolution ke dauran many genes host cell ke nucleus mein transfer hue ya lost ho gaye. Isi wajah se aaj mitochondria ke paas apna DNA hai, par wo poora genome nahi — kaafi hissa nucleus chala gaya. Ye gene transfer endosymbiosis ke baad ka ek natural process hai, aur yahi batata hai ki integration ek din ka event nahi tha balki ek lamba evolutionary rasta tha."
+        },
+        {
+          "heading": "Kya claim nahi kar sakte",
+          "text": "Aaj ke mitochondria cells ke andar independent free-living bacteria nahi hain, aur unki functions energy tak limited nahi. Host aur bacterial ancestor ka relationship evolutionary time mein gradually badla — isme inherited changes aur selection involved the. Ise ek single generation ka sudden conversion nahi maana jaata. Jo strongly established hai wo hai bacterial ancestry; jo nahi, wo ye ki mitochondria abhi bhi bacteria hain."
+        }
+      ],
+      "real_world_connection": "DNA comparisons evolution aur cell history ko study karne mein help karti hain — mitochondria ka DNA aaj ancestry aur population genetics ke studies mein bhi use hota hai. Aur ye case batata hai ki ek reject kiya gaya idea baad mein standard textbook ban sakta hai.",
+      "reality_check": {
+        "established": "Mitochondria ka bacterial ancestry strongly established hai — apna DNA, double membranes aur genetic similarities.",
+        "misconception": "Aaj ke mitochondria ko cells ke andar independently living ordinary bacteria kehna accurate nahi."
+      },
+      "status": "Proven: mitochondria descend from bacteria; they are not bacteria now",
+      "sources": [
+        {
+          "title": "Margulis 1967 — the original endosymbiosis paper",
+          "url": "https://doi.org/10.1016/0022-5193(67)90079-3"
+        }
+      ]
+    }
+  },
+  {
+    "day": 58,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Space",
+    "card": {
+      "title": "Ek radio flash sirf milliseconds chala — source dhoondhna itna mushkil kyun?",
+      "hook": "2007 mein telescope ke purane data se ek signal mila jo sirf milliseconds chala tha. 2020 mein Milky Way ke ek magnetar se aisa hi burst mila. Sab settled nahi.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Camera flash ek moment ke liye bright hota hai, phir gayab. Space mein radio waves ke bhi aise flashes detect hote hain — par wo aankhon se dikhne wali light nahi hote, aur unka source batana mushkil hota hai.",
+      "central_question": "Fast radio bursts ka engine kya hai?",
+      "explanation": [
+        {
+          "heading": "Problem: itna chhota flash, itni zyada energy",
+          "text": "Radio telescope ko kabhi ek extremely brief flash milta hai jo sirf milliseconds tak last kar sakta hai — millisecond ek second ka hazaarva hissa hai. Aise signal ko fast radio burst, yaani FRB, kehte hain. Sawaal ye banta hai ki kaunsa object itne kam waqt mein itni radio energy phenk sakta hai, aur wo object kahan hai. Flash itna chhota hota hai ki use dobara dekhne ka mauka milna guarantee nahi hota."
+        },
+        {
+          "heading": "2007: purane data mein pehla example",
+          "text": "2007 mein Duncan Lorimer aur colleagues ne Parkes telescope ke archive data se ek fast radio burst report kiya. Yaani signal naye observation se nahi, pehle se record ho chuke data ko dobara padhne se mila. Isse ek baat clear ho gayi: aise bursts ho rahe hain, aur purane archives mein bhi chhup sakte hain. Ye first reported example tha."
+        },
+        {
+          "heading": "Source dhoondhna kyun difficult hai",
+          "text": "Burst brief hota hai, isliye telescope ko uska exact sky position aur possible host galaxy identify karna challenging ho sakta hai. Kuch FRBs repeat karte hain, kuch ke repeat detections nahi mile. Important: one-off appearance alone se ye prove nahi hota ki source kabhi repeat nahi karega — observation coverage limited ho sakti hai, yaani hum us waqt dekh hi nahi rahe the."
+        },
+        {
+          "heading": "2020 ka clue: apni hi galaxy mein",
+          "text": "2020 mein CHIME team ne Milky Way ke ek magnetar se associated intense radio burst observe kiya. Ye isliye important tha kyunki ab source hamari apni galaxy mein tha, aur wo object pehle se known tha. Isse evidence mila ki at least kuch FRB-like bursts magnetars se aa sakte hain — ek general mechanism ka pehla concrete link."
+        },
+        {
+          "heading": "Magnetar kya hota hai",
+          "text": "Magnetar ek neutron star hai jiska magnetic field exceptionally strong hota hai. Neutron star khud ek massive star ke collapse ke baad bana behad dense object hai. Radio waves invisible electromagnetic waves hain — unki wavelength aankhon se visible nahi hoti, isliye ye flashes humein directly dikhte nahi, sirf sensitive radio telescopes par record hote hain."
+        },
+        {
+          "heading": "Jo abhi settled nahi",
+          "text": "Har observed FRB ka source aur exact emission mechanism settled nahi hai. 2020 wala clue kehta hai ki kuch bursts magnetars se aa sakte hain — sab nahi. Alien message assume karna evidence se beyond hai; aisa koi signal nahi mila jo us interpretation ko support kare. Sensitive radio telescopes aur follow-up observations se source ka location aur environment constrain karne ki koshish chalti rehti hai."
+        }
+      ],
+      "real_world_connection": "Radio telescopes transient signals ko study karke extreme cosmic objects samajhte hain — wahi technique supernovae aur gamma-ray bursts ke follow-up mein use hoti hai. Aur FRBs ka case batata hai ki purane data archives ko dobara padhne se nayi discovery nikal sakti hai.",
+      "reality_check": {
+        "established": "Magnetars kam se kam kuch fast radio bursts produce kar sakte hain — 2020 ka Milky Way observation iska evidence hai.",
+        "misconception": "Har fast radio burst ka same source proven nahi hai, aur alien origin established nahi."
+      },
+      "status": "Proven: some magnetar-linked bursts; other origins under study",
+      "sources": [
+        {
+          "title": "CHIME/FRB — magnetar radio burst in the Milky Way (Nature 2020)",
+          "url": "https://www.nature.com/articles/s41586-020-2863-y"
+        }
+      ]
+    }
+  },
+  {
+    "day": 59,
+    "month": 2,
+    "expectedKind": "proven",
+    "category": "Medicine",
+    "card": {
+      "title": "Agar infection ke liye virus zaroori nahi, to bimaari kaise phailti hai?",
+      "hook": "Origami ka paper galat fold ho to behaviour badal jaata hai. 1982 mein Prusiner ne hypothesis rakhi: galat folded protein bhi infection ki tarah phail sakta hai.",
+      "cta": "Puri kahani padhein"
+    },
+    "detail": {
+      "real_life_scene": "Origami ka paper sahi fold ho to shape kaam karta hai; galat fold se behaviour badal sakta hai. Proteins ke saath bhi wahi hota hai — aur ek galat fold doosre proteins ko bhi apna shape badalne par majboor kar sakta hai.",
+      "central_question": "Kya protein ki shape infectious disease mein role play kar sakti hai?",
+      "explanation": [
+        {
+          "heading": "Problem: infection ka matlab virus ya bacteria maana jaata tha",
+          "text": "Bacteria aur viruses ke baare mein hum aksar sunte hain, aur infectious disease ka standard picture yahi tha: koi organism body mein aata hai aur multiply hota hai. Par kuch rare diseases ka pattern ismein fit nahi hota tha — unmein transmission dikhta tha, phir bhi expected infectious agent nahi milta tha. Scrapie jaisi conditions isi puzzle ka hissa thin."
+        },
+        {
+          "heading": "Protein ka fold hi uska kaam decide karta hai",
+          "text": "Proteins body ke working molecules hain, aur unka kaam unki shape par depend karta hai. Sahi folded protein apna role karta hai; galat folded protein alag behaviour dikha sakta hai. Prion diseases mein ek abnormal folded form normal prion protein ki shape badalne se linked hota hai — yaani problem protein ke bane hone mein nahi, uske fold hone ke tareeqe mein hai."
+        },
+        {
+          "heading": "1982: Prusiner ka hypothesis",
+          "text": "Stanley Prusiner ne 1982 mein proteinaceous infectious particles ka hypothesis publish kiya, scrapie disease se associated. Yaani infectious agent ek protein ho sakta hai — bina nucleic acid wale organism ke. Ye us waqt ka accepted picture ke khilaf tha. Subsequent research ne prion protein ki key role ko support kiya, aur hypothesis ek established field ban gaya."
+        },
+        {
+          "heading": "Chain reaction aur brain par effect",
+          "text": "Jab abnormal form normal prion protein ko convert karta hai, to ek chain reaction ban sakti hai jisme abnormal forms accumulate hote jaate hain. Prion diseases brain ko damage kar sakti hain aur neurological symptoms cause karti hain. Different prion diseases inherited, sporadic ya acquired routes se arise ho sakti hain, depending on condition — isliye har case ka raasta ek jaisa nahi hota."
+        },
+        {
+          "heading": "Practical nateeja: sterilisation kaafi nahi",
+          "text": "Is finding ne infection ke baare mein idea expand kiya — disease transmission ka mechanism har case mein virus ya bacteria jaisa nahi hota. Iska ek seedha practical asar ye hai ki normal sterilisation methods har prion risk ke liye adequate nahi hote, aur healthcare facilities special protocols follow karti hain. Ye detail isi biology se aati hai: protein ka galat fold aam disinfection se hamesha nahi sudharta."
+        },
+        {
+          "heading": "Kya nahi keh sakte",
+          "text": "Prion diseases rare but serious hain — par har misfolded protein infectious prion nahi hota, aur har brain disease prion disease nahi. Specific proteins ki folding aur disease mechanisms research ka subject hain. Everyday fear se diagnosis nahi hota: symptoms ya risk ki chinta ho to qualified doctor se baat karein, na ki online patterns par khud faisla karein."
+        }
+      ],
+      "real_world_connection": "Rare but serious neurological diseases aur infection-control research mein prions important hain — hospital sterilisation protocols isi wajah se badle. Aur ye case batata hai ki 'infection' ki definition khud evidence ke saath badal sakti hai.",
+      "reality_check": {
+        "established": "Prion protein certain transmissible neurodegenerative diseases mein central role play karta hai.",
+        "misconception": "Har misfolded protein ya har brain disease infectious prion disease nahi hoti."
+      },
+      "status": "Proven: prion protein is central; not every misfolded protein is one",
+      "sources": [
+        {
+          "title": "Nature Reviews — prion research review",
+          "url": "https://www.nature.com/articles/nri1437"
+        }
+      ]
+    }
+  }
+]

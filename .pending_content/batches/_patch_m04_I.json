@@ -1,0 +1,209 @@
+[
+  {
+    "day": 106,
+    "month": 4,
+    "expectedKind": "proven",
+    "hook": "Teleportation sunte hi lagta hai insaan ek jagah se doosri jagah pahunch jaayega. 1997 ke experiment ne state transfer ki — object nahi.",
+    "real_life_scene": "1997 mein Dik Bouwmeester, Anton Zeilinger aur colleagues ne ek photon ki quantum state doosre photon par transfer karte hue report kiya. State gayi, particle travel nahi hua.",
+    "status": "Proven: quantum states transfer hote hain, objects ya log nahi",
+    "b": [
+      {
+        "i": 3,
+        "h": "State ko perfect copy karna allowed kyun nahi"
+      },
+      {
+        "i": 4,
+        "h": "Entanglement, measurement, phir classical message"
+      },
+      {
+        "i": 5,
+        "h": "Light se fast signalling possible nahi"
+      }
+    ]
+  },
+  {
+    "day": 107,
+    "month": 4,
+    "expectedKind": "proven",
+    "hook": "1928 mein ek Indian team ne scattered light ka ek chhota hissa alag wavelength par dekha. Sawaal tha: molecule se takraane ke baad rang badal sakta hai?",
+    "real_life_scene": "1928 mein C. V. Raman aur K. S. Krishnan ne Kolkata mein light scattering study ki aur scattered light ke ek chhote hisse ko alag wavelength par report kiya. Do saal baad Raman ko Physics Nobel mila.",
+    "status": "Proven: Raman effect real hai; aaj spectroscopy ka standard tool",
+    "b": [
+      {
+        "i": 0,
+        "h": "1928: scattered light ka naya hissa"
+      },
+      {
+        "i": 1,
+        "h": "Scattering mein energy ka exchange"
+      },
+      {
+        "i": 2,
+        "h": "Transparent cheez ke molecules ka pata kaise chale"
+      },
+      {
+        "i": 3,
+        "h": "Elastic aur inelastic scattering ka farq"
+      },
+      {
+        "i": 4,
+        "h": "Spectroscopy mein use, weak signal ki limit"
+      }
+    ]
+  },
+  {
+    "day": 108,
+    "month": 4,
+    "expectedKind": "divided",
+    "hook": "1930 mein Pluto mila aur decades tak ninth planet kaha gaya. 2006 mein ek definition ne label badal diya — Pluto ke saath space mein kuch nahi badla tha.",
+    "real_life_scene": "2006 mein International Astronomical Union ne planets ki definition adopt ki aur Pluto ko dwarf planet category mein rakha. Kuch astronomers aaj bhi is definition se disagree karte hain.",
+    "status": "Divided: 2006 IAU definition chalti hai, kai astronomers reject karte hain",
+    "b": [
+      {
+        "i": 0,
+        "h": "1930 ki discovery, 2006 ka label"
+      },
+      {
+        "i": 1,
+        "h": "IAU ke teen conditions Pluto par kaise lagte hain"
+      },
+      {
+        "i": 2,
+        "h": "Kuiper Belt ki population ne sawaal badla"
+      },
+      {
+        "i": 3,
+        "h": "Orbital neighbourhood clear karne ka matlab"
+      },
+      {
+        "i": 4,
+        "h": "Ye label classification hai, physics nahi"
+      },
+      {
+        "i": 5,
+        "h": "Exoplanets par wahi test fit nahi hota"
+      }
+    ]
+  },
+  {
+    "day": 109,
+    "month": 4,
+    "expectedKind": "proven",
+    "hook": "Bina watch dekhe roz ek hi time par neend kyun aati hai? Jawab body ke andar chalti ek roughly 24-hour clock mein hai, jo genes se bani feedback loops se chalti hai.",
+    "real_life_scene": "1984 mein research teams ne fruit flies mein period gene isolate kiya, aur 2017 mein Jeffrey Hall, Michael Rosbash aur Michael Young ko is kaam par Nobel Prize mila.",
+    "status": "Proven: internal clock real hai; light aur schedule use reset karte hain",
+    "b": [
+      {
+        "i": 0,
+        "h": "1984: period gene, 2017: Nobel"
+      },
+      {
+        "i": 1,
+        "h": "Roughly 24-hour cycle ka matlab"
+      },
+      {
+        "i": 2,
+        "h": "Clock mismatch hone par body par asar"
+      },
+      {
+        "i": 3,
+        "h": "Feedback loop clock ko chalati hai"
+      },
+      {
+        "i": 4,
+        "h": "Brain ka master clock aur tissue clocks"
+      }
+    ]
+  },
+  {
+    "day": 110,
+    "month": 4,
+    "expectedKind": "proven",
+    "hook": "1953 ki surgery epilepsy rokne ke liye thi. Baad mein H.M. kal ki baat yaad nahi rakh paaye, phir bhi nayi skills seekhte rahe — ye farq memory ka model badal gaya.",
+    "real_life_scene": "1953 mein Henry Molaison ki brain surgery hui, aur 1957 mein William Scoville aur Brenda Milner ne unki memory difficulties report ki. Research mein unhe H.M. kaha gaya.",
+    "status": "Proven: medial temporal lobe new declarative memories ke liye zaroori",
+    "b": [
+      {
+        "i": 0,
+        "h": "1953 ki surgery, 1957 ki report"
+      },
+      {
+        "i": 1,
+        "h": "Ek ability gayi, doosri bani rahi"
+      },
+      {
+        "i": 2,
+        "h": "Memory ek single storage box nahi hai"
+      },
+      {
+        "i": 3,
+        "h": "Surgery ke baad kya preserved raha"
+      },
+      {
+        "i": 4,
+        "h": "Ek case study kitna prove kar sakti hai"
+      }
+    ]
+  },
+  {
+    "day": 111,
+    "month": 4,
+    "expectedKind": "proven",
+    "title": "1977 mein space mein ek disc bheji gayi — koi use padh payega?",
+    "hook": "Do spacecraft par ek gold-plated disc bheji gayi. Sawaal ye tha: agar kabhi koi finder mile, to wo disc ka encoding samajh payega?",
+    "real_life_scene": "1977 mein NASA ne Voyager 1 aur 2 par gold-plated records attach kiye. Carl Sagan ki chairmanship wali team ne images, music, natural sounds aur 55 languages ki greetings select ki.",
+    "status": "Proven: records Voyager par hain; unka milna aur padha jaana alag baat",
+    "b": [
+      {
+        "i": 0,
+        "h": "1977: Voyager par Golden Record"
+      },
+      {
+        "i": 1,
+        "h": "Ye physical disc hai, broadcast nahi"
+      },
+      {
+        "i": 2,
+        "h": "Message bhejne ka maksad kya tha"
+      },
+      {
+        "i": 3,
+        "h": "Cover ki instructions kaise kaam karti hain"
+      },
+      {
+        "i": 4,
+        "h": "Ek disc par Earth ko represent karna"
+      }
+    ]
+  },
+  {
+    "day": 112,
+    "month": 4,
+    "expectedKind": "proven",
+    "hook": "April 1970 mein Apollo 13 ka oxygen tank phata. Uske baad cabin mein carbon dioxide badhne lagi — aur spare filters round hole mein fit hi nahi hote the.",
+    "real_life_scene": "April 1970 mein Apollo 13 ke explosion ke baad Jim Lovell, Jack Swigert aur Fred Haise ko lunar module ko lifeboat ki tarah use karna pada, jahan carbon dioxide dangerous level par badhne lagi.",
+    "status": "Proven: makeshift adapter ne CO2 hataya; return kai fixes se hua",
+    "b": [
+      {
+        "i": 0,
+        "h": "April 1970: tank phata, CO2 badhne lagi"
+      },
+      {
+        "i": 1,
+        "h": "Square canister round opening mein"
+      },
+      {
+        "i": 2,
+        "h": "Oxygen hona enough kyun nahi tha"
+      },
+      {
+        "i": 3,
+        "h": "Lithium hydroxide aur onboard inventory"
+      },
+      {
+        "i": 4,
+        "h": "Ek trick se return possible nahi hua"
+      }
+    ]
+  }
+]
