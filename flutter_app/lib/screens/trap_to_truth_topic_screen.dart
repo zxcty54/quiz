@@ -24,7 +24,7 @@ class TrapToTruthTopicScreen extends StatefulWidget {
   final ConceptSubtopic subtopic;
 
   /// Burnt orange, against the Confusion Buster's indigo.
-  static const Color accent = Color(0xFFC2410C);
+  static const Color accent = Color(0xFF0D9488);
 
   /// The "students get this wrong" block uses a different colour so it does not
   /// read as part of the same card.
