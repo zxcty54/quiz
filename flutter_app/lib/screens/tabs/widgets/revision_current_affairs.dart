@@ -3,19 +3,13 @@ import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import '../../../models/question_model.dart';
 import '../../revision_practice_screen.dart';
+import 'current_affairs_months.dart';
 
 // --- Content Proxy (Private content_base ka darwaza: Cloudflare Worker) ---
 const String _contentProxyBase =
     'https://content-proxy.nitesh-skyhigh.workers.dev';
 const String _contentAppKey = 'mt_4bd7ba22c736af380d9d3905';
 
-
-class MonthAffairConfig {
-  final String label;
-  final String fileName;
-
-  const MonthAffairConfig({required this.label, required this.fileName});
-}
 
 class RevisionCurrentAffairsCard extends StatefulWidget {
   final bool isDark;
@@ -27,31 +21,54 @@ class RevisionCurrentAffairsCard extends StatefulWidget {
       _RevisionCurrentAffairsCardState();
 }
 
-class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard> {
-  // Python script ke generated files ke anusaar months
-  final List<MonthAffairConfig> _months = const [
-    MonthAffairConfig(label: "September 2026", fileName: "september_2026.json"),
-    MonthAffairConfig(label: "August 2026", fileName: "august_2026.json"),
-    MonthAffairConfig(label: "July 2026", fileName: "july_2026.json"),
-    MonthAffairConfig(label: "June 2026", fileName: "june_2026.json"),
-  ];
-
+class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard>
+    with WidgetsBindingObserver {
+  late List<MonthAffairConfig> _months;
   late MonthAffairConfig _selectedMonth;
   bool _isLoadingCounts = true;
+  bool _countsUnavailable = false;
+  int _countRequest = 0;
   int _nationalCount = 0;
   int _biharCount = 0;
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    _months = currentAffairsMonths(DateTime.now());
     _selectedMonth = _months.first;
+    _fetchMonthCounts(_selectedMonth);
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed) return;
+    final updated = currentAffairsMonths(DateTime.now());
+    if (updated.first.fileName == _months.first.fileName) return;
+    final wasLatest = _selectedMonth.fileName == _months.first.fileName;
+    final previous = _selectedMonth.fileName;
+    setState(() {
+      _months = updated;
+      _selectedMonth = wasLatest
+          ? updated.first
+          : updated.firstWhere((month) => month.fileName == previous,
+              orElse: () => updated.first);
+    });
     _fetchMonthCounts(_selectedMonth);
   }
 
   // Real-time Counts: Python metadata (national_total, bihar_total) ko direct read karta hai
   Future<void> _fetchMonthCounts(MonthAffairConfig month) async {
+    final request = ++_countRequest;
     setState(() {
       _isLoadingCounts = true;
+      _countsUnavailable = false;
       _nationalCount = 0;
       _biharCount = 0;
     });
@@ -78,7 +95,7 @@ class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard>
         } catch (_) {}
       }
 
-      if (res != null && res.statusCode == 200 && mounted) {
+      if (res != null && res.statusCode == 200 && mounted && request == _countRequest) {
         String body = utf8.decode(res.bodyBytes).trim();
         if (body.startsWith('\uFEFF')) body = body.substring(1).trim();
 
@@ -100,9 +117,10 @@ class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard>
       debugPrint("Error loading counts for ${month.fileName}: $e");
     }
 
-    if (mounted) {
+    if (mounted && request == _countRequest) {
       setState(() {
         _isLoadingCounts = false;
+        _countsUnavailable = true;
       });
     }
   }
@@ -247,8 +265,8 @@ class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard>
                     borderRadius: BorderRadius.circular(4),
                     border: Border.all(color: const Color(0xFF16A34A).withValues(alpha: 0.4)),
                   ),
-                  child: const Text('2026 EDITION',
-                      style: TextStyle(
+                  child: Text('${_selectedMonth.label.split(' ').last} EDITION',
+                      style: const TextStyle(
                           fontSize: 9,
                           fontWeight: FontWeight.bold,
                           color: Color(0xFF16A34A))),
@@ -311,6 +329,12 @@ class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard>
               ),
             ],
           ),
+          if (_countsUnavailable)
+            TextButton.icon(
+              onPressed: () => _fetchMonthCounts(_selectedMonth),
+              icon: const Icon(Icons.refresh, size: 16),
+              label: const Text('Data abhi available nahi ya connection problem — retry'),
+            ),
           const SizedBox(height: 12),
 
           // 🌐 National & Global Row
@@ -319,7 +343,7 @@ class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard>
             icon: '🌐',
             title: 'National & Global Affairs',
             subtitle: 'Awards, Sports, Govt Schemes, Summits',
-            count: _isLoadingCounts ? '...' : '$_nationalCount Qs',
+            count: _isLoadingCounts ? '...' : (_countsUnavailable ? '—' : '$_nationalCount Qs'),
             color: const Color(0xFF2563EB),
             itemBg: itemBg,
             itemBorder: itemBorder,
@@ -342,7 +366,7 @@ class _RevisionCurrentAffairsCardState extends State<RevisionCurrentAffairsCard>
             icon: '📍',
             title: 'Bihar Special Current Affairs',
             subtitle: 'BPSC, Bihar Budget, Schemes & State News',
-            count: _isLoadingCounts ? '...' : '$_biharCount Qs',
+            count: _isLoadingCounts ? '...' : (_countsUnavailable ? '—' : '$_biharCount Qs'),
             color: const Color(0xFF059669),
             itemBg: itemBg,
             itemBorder: itemBorder,
