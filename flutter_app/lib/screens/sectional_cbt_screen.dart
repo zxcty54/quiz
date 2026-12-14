@@ -1518,17 +1518,6 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                     // ==================================================
                     // OPTIONS
                     // ==================================================
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 8),
-                      child: Text('${_rules.label}: +${_rules.correctMarks} / −${_rules.wrongPenalty == 1 / 3 ? '1/3' : _rules.wrongPenalty}${_rules.provisional ? ' • reference only' : ''}\n$_rulesSource',
-                          style: const TextStyle(fontSize: 12)),
-                    ),
-                    if (_rules.explicitSkip)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 8),
-                        child: Text('Skip ke liye ${_rules.skipLetter} chunein. Blank penalty: $_blankPenalty.',
-                            style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
-                      ),
                     ...List.generate(
                       currentOptions.length,
                       (optIdx) {
