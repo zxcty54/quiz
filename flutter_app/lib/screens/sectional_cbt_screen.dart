@@ -11,6 +11,7 @@ import '../widgets/latex_text.dart';
 import '../widgets/cbt_widgets.dart';
 import '../services/user_stats_service.dart';
 import '../services/cbt_progress_service.dart';
+import '../services/mock_rules_service.dart';
 import '../utils/subtopic_engine.dart';
 import '../utils/mock_exam_rules.dart';
 import 'creator_profile_screen.dart';
@@ -50,16 +51,24 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
   bool _preparingRules = true;
   late MockExamRules _rules;
   String? _sharedProfile;
+  String _rulesSource = 'Built-in rules';
 
   bool _isExplicitSkip(int? answer) => _rules.explicitSkip && answer == 4;
   int get _attemptedCount => _userAnswers.values.where((a) => !_isExplicitSkip(a)).length;
   int get _explicitSkipCount => _userAnswers.values.where(_isExplicitSkip).length;
   int get _blankCount => widget.questions.length - _userAnswers.length;
+  double get _blankPenalty => _rules.blankPenaltyOverride ?? (_rules.explicitSkip ? _rules.wrongPenalty : 0);
 
   List<String> _optionsFor(Question q) {
     final options = List<String>.from(q.getOptions(_isHindi));
     if (_rules.explicitSkip && options.length == 4) {
       options.add(_isHindi ? 'उत्तर नहीं देना है' : 'Not attempted');
+    }
+    // Some content includes an explicit E even when this profile does not use it.
+    if (!_rules.explicitSkip && options.length == 5 && q.answerIndex < 4) {
+      final last = options.last.toLowerCase();
+      if (last.contains('not attempt') || last.contains('unattempt') ||
+          last.contains('उत्तर नहीं') || last.contains('प्रयास नहीं')) options.removeLast();
     }
     return options;
   }
@@ -88,7 +97,45 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         if (_sharedProfile == null) { Navigator.pop(context); return; }
       }
     }
-    _rules = MockExamRules.forPath(widget.subFolder, sharedProfile: _sharedProfile);
+    final builtIn = MockExamRules.forPath(widget.subFolder, sharedProfile: _sharedProfile);
+    final isSectionalPath = widget.subFolder.toLowerCase().startsWith('sectional_mock/');
+    final loaded = isSectionalPath && !MockExamRules.isShared(widget.subFolder)
+        ? await MockRulesService.load()
+        : const LoadedMockRules(null, 'Built-in rules');
+    if (!mounted) return;
+    final remoteRules = loaded.config?.forPath(widget.subFolder);
+    var isFull = remoteRules != null
+        ? loaded.config!.isFull(widget.subFolder)
+        : MockExamRules.isFull(widget.subFolder);
+    _rules = remoteRules ?? builtIn;
+    _rulesSource = remoteRules != null || loaded.config == null
+        ? loaded.source : 'Built-in rules (no remote profile)';
+    if (saved?['status'] == 'IN_PROGRESS') {
+      final snapshot = MockRulesService.fromSnapshot(saved?['ruleSnapshot']);
+      if (snapshot != null) {
+        _rules = snapshot;
+        _rulesSource = '${saved?["rulesSource"] ?? "Saved rules"} • resumed';
+      } else {
+        final restart = await showDialog<bool>(context: context, barrierDismissible: false,
+          builder: (ctx) => AlertDialog(
+            title: const Text('Mock rules have changed'),
+            content: const Text('This older attempt has no saved marking profile. Resume with the previous built-in rules and remaining time, or restart using current rules?'),
+            actions: [
+              TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Resume old rules')),
+              TextButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Restart current rules')),
+            ],
+          ));
+        if (!mounted) return;
+        if (restart == true) {
+          await CbtProgressService.clearProgress(_testKey);
+          if (!mounted) return;
+        } else {
+          _rules = builtIn;
+          _rulesSource = 'Previous built-in rules • resumed';
+          isFull = MockExamRules.isFull(widget.subFolder);
+        }
+      }
+    }
     if (_rules.explicitSkip) {
       final unsupported = widget.questions.any((q) {
         final options = q.getOptions(false);
@@ -110,21 +157,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         return;
       }
     }
-    if (saved?['status'] == 'IN_PROGRESS' && saved?['rulesVersion'] != 1) {
-      final restart = await showDialog<bool>(context: context, barrierDismissible: false,
-        builder: (ctx) => AlertDialog(
-          title: const Text('Mock rules have changed'),
-          content: const Text('Old progress may have the previous 25-minute timer and scoring. Resume with its remaining time, or restart with the new rules?'),
-          actions: [
-            TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Resume')),
-            TextButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Restart')),
-          ],
-        ));
-      if (!mounted) return;
-      if (restart == true) await CbtProgressService.clearProgress(_testKey);
-      if (!mounted) return;
-    }
-    _totalTimeSeconds = (MockExamRules.isFull(widget.subFolder) ? _rules.fullMinutes : 25) * 60;
+    _totalTimeSeconds = (isFull ? _rules.fullMinutes : _rules.sectionalMinutes) * 60;
     _timeLeft.value = _totalTimeSeconds;
     setState(() => _preparingRules = false);
     await _loadSavedProgressAndStart();
@@ -243,7 +276,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       totalQuestions: widget.questions.length,
       markedForReview: _markedForReview,
       scoringProfile: _sharedProfile,
-      rulesVersion: 1,
+      rulesVersion: 2,
+      ruleSnapshot: MockRulesService.snapshot(_rules),
+      rulesSource: _rulesSource,
     );
   }
 
@@ -437,7 +472,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         title: const Text("Submit Mock Test?"),
         content: Text(
           "Attempted: $_attemptedCount / ${widget.questions.length}\n"
-          "${_rules.explicitSkip ? 'E selected: $_explicitSkipCount; blank: $_blankCount (penalty applies)' : 'Skipped: $_blankCount'}\n"
+          "${_rules.explicitSkip ? 'E selected: $_explicitSkipCount; blank: $_blankCount (penalty: ${_rules.blankPenaltyOverride ?? _rules.wrongPenalty} each)' : 'Blank: $_blankCount (penalty: $_blankPenalty each)'}\n"
           "Review par rakhe: ${_markedForReview.length}",
         ),
         actions: [
@@ -656,8 +691,10 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       correct: correctCount,
       wrong: wrongCount,
       total: widget.questions.length,
-      rulesVersion: 1,
+      rulesVersion: 2,
       scoringProfile: _rules.id,
+      ruleSnapshot: MockRulesService.snapshot(_rules),
+      rulesSource: _rulesSource,
     );
 
     final client =
@@ -1500,14 +1537,14 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                     // ==================================================
                     Padding(
                       padding: const EdgeInsets.only(bottom: 8),
-                      child: Text('${_rules.label}: +${_rules.correctMarks} / −${_rules.wrongPenalty == 1 / 3 ? '1/3' : _rules.wrongPenalty}${_rules.provisional ? ' • reference only' : ''}',
+                      child: Text('${_rules.label}: +${_rules.correctMarks} / −${_rules.wrongPenalty == 1 / 3 ? '1/3' : _rules.wrongPenalty}${_rules.provisional ? ' • reference only' : ''}\n$_rulesSource',
                           style: const TextStyle(fontSize: 12)),
                     ),
                     if (_rules.explicitSkip)
-                      const Padding(
-                        padding: EdgeInsets.only(bottom: 8),
-                        child: Text('Skip ke liye E chunein. Blank aur wrong par 1/3 penalty.',
-                            style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: 8),
+                        child: Text('Skip ke liye E chunein. Blank penalty: ${_rules.blankPenaltyOverride ?? _rules.wrongPenalty}.',
+                            style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
                       ),
                     ...List.generate(
                       currentOptions.length,
@@ -2111,6 +2148,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
               textAlign: TextAlign.center,
               style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
             ),
+            Text(_rulesSource, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11)),
             if (_rules.provisional)
               const Text('Practice reference only; verify the applicable notification.', textAlign: TextAlign.center),
             const SizedBox(height: 16),
@@ -2226,10 +2264,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                       height: 20,
                     ),
 
-                    if (_rules.explicitSkip) ...[
+                    if (_rules.explicitSkip)
                       _scoreRow("E selected (no penalty)", "$_explicitSkipCount"),
-                      _scoreRow("Blank (penalty applies)", "$_blankCount"),
-                    ],
+                    _scoreRow("Blank penalty", "$_blankCount × $_blankPenalty"),
 
                     _scoreRow(
                       "Your Final Score",

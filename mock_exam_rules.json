@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "revision": "2026-10-v1",
+  "profiles": {
+    "bpsc": {
+      "label": "BPSC CCE Prelims (E option)",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "explicit_skip": true,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "aedo": {
+      "label": "AEDO Prelims (+1 reference; E option)",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "explicit_skip": true,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": true
+    },
+    "rrb": {
+      "label": "RRB NTPC / Group D CBT",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 90,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "alp": {
+      "label": "RRB ALP CBT-1",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 60,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "ssc_cgl": {
+      "label": "SSC CGL Tier 1",
+      "correct": 2,
+      "wrong_penalty": 0.5,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 60,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "ssc_gd": {
+      "label": "SSC GD CBE",
+      "correct": 2,
+      "wrong_penalty": 0.25,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 60,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "bssc": {
+      "label": "BSSC CGL / Inter Prelims",
+      "correct": 4,
+      "wrong_penalty": 1,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 135,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "ldc": {
+      "label": "BSSC LDC: Inter-level reference (unverified)",
+      "correct": 4,
+      "wrong_penalty": 1,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 135,
+      "sectional_minutes": 25,
+      "provisional": true
+    },
+    "amin": {
+      "label": "Bihar Amin: DLRS reference (unverified)",
+      "correct": 4,
+      "wrong_penalty": 1,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 135,
+      "sectional_minutes": 25,
+      "provisional": true
+    },
+    "btsc": {
+      "label": "BTSC Hostel Manager CBT",
+      "correct": 2,
+      "wrong_penalty": 0.5,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "si": {
+      "label": "Bihar SI Prelims",
+      "correct": 2,
+      "wrong_penalty": 0.2,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false
+    },
+    "constable": {
+      "label": "Bihar Police Constable written",
+      "correct": 1,
+      "wrong_penalty": 0,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false
+    }
+  },
+  "routes": {
+    "sectional_mock/bpsc/cce/": "bpsc",
+    "sectional_mock/bpsc/aedo/": "aedo",
+    "sectional_mock/rrb/ntpc/": "rrb",
+    "sectional_mock/rrb/ntpc_graduate/": "rrb",
+    "sectional_mock/rrb/group_d/": "rrb",
+    "sectional_mock/rrb/alp/": "alp",
+    "sectional_mock/ssc/cgl/": "ssc_cgl",
+    "sectional_mock/ssc/gd/": "ssc_gd",
+    "sectional_mock/bssc/cgl/": "bssc",
+    "sectional_mock/bssc/inter/": "bssc",
+    "sectional_mock/bssc/ldc/": "ldc",
+    "sectional_mock/btsc/hostel_manager/": "btsc",
+    "sectional_mock/bihar_si/": "si",
+    "sectional_mock/bihar_constable/": "constable",
+    "sectional_mock/bihar_amin/": "amin"
+  },
+  "full_paths": [
+    "sectional_mock/bpsc/cce/full/",
+    "sectional_mock/rrb/ntpc/full/",
+    "sectional_mock/rrb/ntpc_graduate/full/",
+    "sectional_mock/rrb/group_d/full/",
+    "sectional_mock/rrb/alp/full/",
+    "sectional_mock/ssc/cgl/full/",
+    "sectional_mock/ssc/gd/full/",
+    "sectional_mock/bssc/cgl/full/",
+    "sectional_mock/bssc/inter/full/",
+    "sectional_mock/bssc/ldc/full/",
+    "sectional_mock/btsc/hostel_manager/full/",
+    "sectional_mock/bihar_si/full/",
+    "sectional_mock/bihar_constable/full/",
+    "sectional_mock/bihar_amin/full/",
+    "sectional_mock/bpsc/aedo/prelims/"
+  ]
+}

@@ -16,6 +16,8 @@ class CbtProgressService {
     Set<int>? markedForReview,
     String? scoringProfile,
     int? rulesVersion,
+    Map<String, dynamic>? ruleSnapshot,
+    String? rulesSource,
   }) async {
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -27,6 +29,8 @@ class CbtProgressService {
         'status': 'IN_PROGRESS',
         if (scoringProfile != null) 'scoringProfile': scoringProfile,
         if (rulesVersion != null) 'rulesVersion': rulesVersion,
+        if (ruleSnapshot != null) 'ruleSnapshot': ruleSnapshot,
+        if (rulesSource != null) 'rulesSource': rulesSource,
         'currentIndex': currentIndex,
         'userAnswers': answersMap,
         'remainingSeconds': remainingSeconds,
@@ -48,11 +52,15 @@ class CbtProgressService {
     required int total,
     int? rulesVersion,
     String? scoringProfile,
+    Map<String, dynamic>? ruleSnapshot,
+    String? rulesSource,
   }) async {
     try {
       final prefs = await SharedPreferences.getInstance();
       final data = {
         'status': 'COMPLETED',
+        if (ruleSnapshot != null) 'ruleSnapshot': ruleSnapshot,
+        if (rulesSource != null) 'rulesSource': rulesSource,
         if (rulesVersion != null) 'rulesVersion': rulesVersion,
         if (scoringProfile != null) 'scoringProfile': scoringProfile,
         'score': score,

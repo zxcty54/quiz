@@ -8,13 +8,16 @@ class MockExamRules {
   final bool explicitSkip;
   final int fullMinutes;
   final bool provisional;
+  final double? blankPenaltyOverride;
+  final int sectionalMinutes;
 
   const MockExamRules(this.id, this.label, this.correctMarks, this.wrongPenalty,
-      this.fullMinutes, {this.explicitSkip = false, this.provisional = false});
+      this.fullMinutes, {this.explicitSkip = false, this.provisional = false,
+      this.blankPenaltyOverride, this.sectionalMinutes = 25});
 
   double score(int correct, int wrong, int blank) =>
       correct * correctMarks - wrong * wrongPenalty -
-      (explicitSkip ? blank * wrongPenalty : 0);
+      blank * (blankPenaltyOverride ?? (explicitSkip ? wrongPenalty : 0));
 
   static const bpsc = MockExamRules('bpsc', 'BPSC CCE Prelims (E option)', 1, 1 / 3, 120, explicitSkip: true);
   // The supplied AEDO notice gives 150 prelim marks but not the question count.
