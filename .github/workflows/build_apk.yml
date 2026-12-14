@@ -298,7 +298,23 @@ jobs:
             exit "$analyze_status"
           fi
           if [ -d test ] && find test -type f -name '*_test.dart' -print -quit | grep -q .; then
-            flutter test --no-pub
+            set +e
+            flutter test --no-pub --reporter json > "$RUNNER_TEMP/flutter-test-results.json"
+            test_status=$?
+            set -e
+            python3 - "$RUNNER_TEMP/flutter-test-results.json" <<'PY_TEST_RESULTS'
+          import json, pathlib, sys
+          for line in pathlib.Path(sys.argv[1]).read_text(errors='replace').splitlines():
+              try:
+                  event = json.loads(line)
+              except ValueError:
+                  continue
+              if event.get('type') == 'error':
+                  text = str(event.get('error', 'Test failure')) + '\n' + str(event.get('stackTrace', ''))
+                  text = text[-6000:].replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+                  print(f'::error title=Flutter test failure::{text}')
+          PY_TEST_RESULTS
+            if [ "$test_status" -ne 0 ]; then exit "$test_status"; fi
           else
             echo "No project Flutter tests; skipping unit tests."
           fi
