@@ -53,25 +53,14 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
   String? _sharedProfile;
   String _rulesSource = 'Built-in rules';
 
-  bool _isExplicitSkip(int? answer) => _rules.explicitSkip && answer == 4;
+  bool _isExplicitSkip(int? answer) => _rules.explicitSkip && answer == _rules.skipIndex;
   int get _attemptedCount => _userAnswers.values.where((a) => !_isExplicitSkip(a)).length;
   int get _explicitSkipCount => _userAnswers.values.where(_isExplicitSkip).length;
   int get _blankCount => widget.questions.length - _userAnswers.length;
   double get _blankPenalty => _rules.blankPenaltyOverride ?? (_rules.explicitSkip ? _rules.wrongPenalty : 0);
 
-  List<String> _optionsFor(Question q) {
-    final options = List<String>.from(q.getOptions(_isHindi));
-    if (_rules.explicitSkip && options.length == 4) {
-      options.add(_isHindi ? 'उत्तर नहीं देना है' : 'Not attempted');
-    }
-    // Some content includes an explicit E even when this profile does not use it.
-    if (!_rules.explicitSkip && options.length == 5 && q.answerIndex < 4) {
-      final last = options.last.toLowerCase();
-      if (last.contains('not attempt') || last.contains('unattempt') ||
-          last.contains('उत्तर नहीं') || last.contains('प्रयास नहीं')) options.removeLast();
-    }
-    return options;
-  }
+  List<String> _optionsFor(Question q) => _rules.displayOptions(
+      q.getOptions(_isHindi), hindi: _isHindi, answerIndex: q.answerIndex);
 
   Future<void> _prepareRules() async {
     final saved = await CbtProgressService.getTestStatus(_testKey);
@@ -137,19 +126,13 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       }
     }
     if (_rules.explicitSkip) {
-      final unsupported = widget.questions.any((q) {
-        final options = q.getOptions(false);
-        if (q.answerIndex < 0 || q.answerIndex >= 4) return true;
-        if (options.length == 4) return false;
-        if (options.length != 5) return true;
-        final fifth = options[4].toLowerCase();
-        return !fifth.contains('not attempt') && !fifth.contains('unattempt') &&
-            !fifth.contains('उत्तर नहीं') && !fifth.contains('प्रयास नहीं');
-      });
+      final unsupported = widget.questions.any((q) =>
+          !_rules.supportsOptions(q.getOptions(false), q.answerIndex) ||
+          !_rules.supportsOptions(q.getOptions(true), q.answerIndex));
       if (unsupported) {
         await showDialog<void>(context: context, barrierDismissible: false,
           builder: (ctx) => AlertDialog(
-            title: const Text('Cannot apply BPSC E rule'),
+            title: const Text('Cannot apply skip-option rule'),
             content: const Text('This set has an incompatible answer format. No score has been calculated.'),
             actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Close'))],
           ));
@@ -472,7 +455,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         title: const Text("Submit Mock Test?"),
         content: Text(
           "Attempted: $_attemptedCount / ${widget.questions.length}\n"
-          "${_rules.explicitSkip ? 'E selected: $_explicitSkipCount; blank: $_blankCount (penalty: ${_rules.blankPenaltyOverride ?? _rules.wrongPenalty} each)' : 'Blank: $_blankCount (penalty: $_blankPenalty each)'}\n"
+          "${_rules.explicitSkip ? '${_rules.skipLetter} selected: $_explicitSkipCount; blank: $_blankCount (penalty: $_blankPenalty each)' : 'Blank: $_blankCount (penalty: $_blankPenalty each)'}\n"
           "Review par rakhe: ${_markedForReview.length}",
         ),
         actions: [
@@ -1298,7 +1281,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                         _currentIndex,
                     userAnswers:
                         _userAnswers,
-                    explicitSkipIndex: _rules.explicitSkip ? 4 : null,
+                    explicitSkipIndex: _rules.explicitSkip ? _rules.skipIndex : null,
                     markedForReview:
                         _markedForReview,
                     onSelectQuestion:
@@ -1543,7 +1526,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                     if (_rules.explicitSkip)
                       Padding(
                         padding: const EdgeInsets.only(bottom: 8),
-                        child: Text('Skip ke liye E chunein. Blank penalty: ${_rules.blankPenaltyOverride ?? _rules.wrongPenalty}.',
+                        child: Text('Skip ke liye ${_rules.skipLetter} chunein. Blank penalty: $_blankPenalty.',
                             style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
                       ),
                     ...List.generate(
@@ -2265,7 +2248,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                     ),
 
                     if (_rules.explicitSkip)
-                      _scoreRow("E selected (no penalty)", "$_explicitSkipCount"),
+                      _scoreRow("${_rules.skipLetter} selected (no penalty)", "$_explicitSkipCount"),
                     _scoreRow("Blank penalty", "$_blankCount × $_blankPenalty"),
 
                     _scoreRow(

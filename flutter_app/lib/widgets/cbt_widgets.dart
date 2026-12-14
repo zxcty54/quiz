@@ -35,7 +35,7 @@ class CbtPaletteDrawer extends StatelessWidget {
         children: [
           const Text("QUESTION PALETTE", style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
           if (explicitSkipIndex != null)
-            const Text('Green: answered  •  Orange: E  •  White: blank  •  Purple: review', style: TextStyle(fontSize: 11)),
+            Text('Green: answered  •  Orange: ${String.fromCharCode(65 + explicitSkipIndex!)} skip  •  White: blank  •  Purple: review', style: const TextStyle(fontSize: 11)),
           const SizedBox(height: 12),
           Expanded(
             child: GridView.builder(

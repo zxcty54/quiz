@@ -51,6 +51,19 @@ void main() {
     expect(loaded.source, contains('Built-in'));
   });
 
+
+  test('JSON controls a new final skip option and added answer option', () {
+    final profile = (data['profiles'] as Map)['bpsc'] as Map;
+    profile['skip_index'] = 5;
+    profile['skip_label_en'] = 'Do not answer';
+    final rules = MockRulesConfig.parse(data).profiles['bpsc']!;
+    final options = ['A', 'B', 'C', 'D', 'E'];
+    expect(rules.supportsOptions(options, 4), isTrue);
+    expect(rules.displayOptions(options, hindi: false, answerIndex: 4).last, 'Do not answer');
+    expect(rules.skipLetter, 'F');
+    expect(MockRulesService.fromSnapshot(MockRulesService.snapshot(rules))!.skipIndex, 5);
+    expect(rules.supportsOptions(['A', 'B', 'C', 'D'], 0), isFalse);
+  });
   test('snapshot retains rules after remote changes', () {
     final original = MockRulesConfig.parse(data).forPath('sectional_mock/bihar_si/full/set1.json')!;
     final snapshot = MockRulesService.snapshot(original);

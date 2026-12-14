@@ -10,10 +10,41 @@ class MockExamRules {
   final bool provisional;
   final double? blankPenaltyOverride;
   final int sectionalMinutes;
+  /// Zero-based index for a dedicated skip option; it must be the last option.
+  final int skipIndex;
+  final String skipLabelEn;
+  final String skipLabelHi;
 
   const MockExamRules(this.id, this.label, this.correctMarks, this.wrongPenalty,
       this.fullMinutes, {this.explicitSkip = false, this.provisional = false,
-      this.blankPenaltyOverride, this.sectionalMinutes = 25});
+      this.blankPenaltyOverride, this.sectionalMinutes = 25, this.skipIndex = 4,
+      this.skipLabelEn = 'Not Attempted', this.skipLabelHi = 'प्रयास नहीं किया गया'});
+
+  String get skipLetter => String.fromCharCode(65 + skipIndex);
+
+  bool isSkipLabel(String label) {
+    final text = label.trim().toLowerCase();
+    return text == skipLabelEn.trim().toLowerCase() || text == skipLabelHi.trim().toLowerCase() ||
+        text.contains('not attempt') || text.contains('unattempt') ||
+        text.contains('उत्तर नहीं') || text.contains('प्रयास नहीं');
+  }
+
+  bool supportsOptions(List<String> options, int answerIndex) {
+    if (!explicitSkip) return true;
+    if (answerIndex < 0 || answerIndex >= skipIndex) return false;
+    if (options.length == skipIndex) return true;
+    return options.length == skipIndex + 1 && isSkipLabel(options[skipIndex]);
+  }
+
+  List<String> displayOptions(List<String> original, {required bool hindi, required int answerIndex}) {
+    final options = List<String>.from(original);
+    if (explicitSkip && options.length == skipIndex) {
+      options.add(hindi ? skipLabelHi : skipLabelEn);
+    } else if (!explicitSkip && options.length > 1 && answerIndex < options.length - 1 && isSkipLabel(options.last)) {
+      options.removeLast();
+    }
+    return options;
+  }
 
   double score(int correct, int wrong, int blank) =>
       correct * correctMarks - wrong * wrongPenalty -

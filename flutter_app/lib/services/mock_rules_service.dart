@@ -33,12 +33,21 @@ class MockRulesConfig {
         raw['sectional_minutes'] < 1 || raw['sectional_minutes'] > 360) {
       throw const FormatException('Invalid profile');
     }
+    final skipIndex = raw['skip_index'] ?? 4;
+    final skipEn = raw['skip_label_en'] ?? 'Not Attempted';
+    final skipHi = raw['skip_label_hi'] ?? 'प्रयास नहीं किया गया';
+    if (skipIndex is! int || skipIndex < 1 || skipIndex > 25 ||
+        skipEn is! String || skipEn.trim().isEmpty || skipEn.length > 120 ||
+        skipHi is! String || skipHi.trim().isEmpty || skipHi.length > 120) {
+      throw const FormatException('Invalid skip option');
+    }
     return MockExamRules(id, raw['label'] as String,
         _amount(raw['correct'], positive: true), _amount(raw['wrong_penalty'], positive: false),
         raw['full_minutes'] as int,
         explicitSkip: raw['explicit_skip'] as bool, provisional: raw['provisional'] as bool,
         blankPenaltyOverride: _amount(raw['blank_penalty'], positive: false),
-        sectionalMinutes: raw['sectional_minutes'] as int);
+        sectionalMinutes: raw['sectional_minutes'] as int,
+        skipIndex: skipIndex, skipLabelEn: skipEn, skipLabelHi: skipHi);
   }
 
   factory MockRulesConfig.parse(dynamic data) {
@@ -100,6 +109,7 @@ class MockRulesService {
     'id': r.id, 'label': r.label, 'correct': r.correctMarks, 'wrong_penalty': r.wrongPenalty,
     'blank_penalty': r.blankPenaltyOverride ?? (r.explicitSkip ? r.wrongPenalty : 0),
     'explicit_skip': r.explicitSkip, 'provisional': r.provisional,
+    'skip_index': r.skipIndex, 'skip_label_en': r.skipLabelEn, 'skip_label_hi': r.skipLabelHi,
     'full_minutes': r.fullMinutes, 'sectional_minutes': r.sectionalMinutes,
   };
 
