@@ -7,6 +7,7 @@ void main() {
   test('BPSC applies exact one third to wrong and blank, not E', () {
     final rules = MockExamRules.forPath('sectional_mock/bpsc/aedo/prelims/set1.json');
     expect(rules.explicitSkip, isTrue);
+    expect(rules.provisional, isTrue);
     expect(rules.score(10, 2, 1), closeTo(9, 1e-10));
     expect(rules.score(0, 0, 3), closeTo(-1, 1e-10));
     expect(MockExamRules.forPath('sectional_mock/bpsc/cce/full/set1.json').explicitSkip, isTrue);

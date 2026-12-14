@@ -16,7 +16,9 @@ class MockExamRules {
       correct * correctMarks - wrong * wrongPenalty -
       (explicitSkip ? blank * wrongPenalty : 0);
 
-  static const bpsc = MockExamRules('bpsc', 'BPSC objective (E option)', 1, 1 / 3, 120, explicitSkip: true);
+  static const bpsc = MockExamRules('bpsc', 'BPSC CCE Prelims (E option)', 1, 1 / 3, 120, explicitSkip: true);
+  // The supplied AEDO notice gives 150 prelim marks but not the question count.
+  static const aedo = MockExamRules('aedo', 'AEDO Prelims (+1 reference; E option)', 1, 1 / 3, 120, explicitSkip: true, provisional: true);
   static const rrb = MockExamRules('rrb', 'RRB CBT', 1, 1 / 3, 90);
   static const alp = MockExamRules('alp', 'RRB ALP CBT-1', 1, 1 / 3, 60);
   static const sscCgl = MockExamRules('ssc_cgl', 'SSC CGL Tier 1', 2, 0.5, 60);
@@ -34,6 +36,7 @@ class MockExamRules {
   static MockExamRules forPath(String path, {String? sharedProfile}) {
     final p = path.toLowerCase();
     if (isShared(p)) return sharedProfile == 'rrb' ? rrb : sscCgl;
+    if (p.contains('sectional_mock/bpsc/aedo/')) return aedo;
     if (p.contains('sectional_mock/bpsc/')) return bpsc;
     if (p.contains('sectional_mock/bssc/ldc/')) return ldc;
     if (p.contains('sectional_mock/bssc/') || p.contains('sectional_mock/bssc_')) return bssc;
