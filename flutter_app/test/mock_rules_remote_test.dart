@@ -34,7 +34,7 @@ void main() {
   });
 
   test('valid online version is cached, invalid version falls back to cache', () async {
-    final online = MockClient((_) async => http.Response(jsonEncode(data), 200));
+    final online = MockClient((_) async => http.Response.bytes(utf8.encode(jsonEncode(data)), 200));
     final a = await MockRulesService.load(client: online);
     expect(a.source, startsWith('Online'));
     expect(a.config!.forPath('sectional_mock/bihar_si/full/set1.json')!.wrongPenalty, .2);
