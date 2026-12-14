@@ -14,6 +14,8 @@ class CbtProgressService {
     required int remainingSeconds,
     required int totalQuestions,
     Set<int>? markedForReview,
+    String? scoringProfile,
+    int? rulesVersion,
   }) async {
     try {
       final prefs = await SharedPreferences.getInstance();
@@ -23,6 +25,8 @@ class CbtProgressService {
 
       final data = {
         'status': 'IN_PROGRESS',
+        if (scoringProfile != null) 'scoringProfile': scoringProfile,
+        if (rulesVersion != null) 'rulesVersion': rulesVersion,
         'currentIndex': currentIndex,
         'userAnswers': answersMap,
         'remainingSeconds': remainingSeconds,
@@ -42,11 +46,15 @@ class CbtProgressService {
     required int correct,
     required int wrong,
     required int total,
+    int? rulesVersion,
+    String? scoringProfile,
   }) async {
     try {
       final prefs = await SharedPreferences.getInstance();
       final data = {
         'status': 'COMPLETED',
+        if (rulesVersion != null) 'rulesVersion': rulesVersion,
+        if (scoringProfile != null) 'scoringProfile': scoringProfile,
         'score': score,
         'correct': correct,
         'wrong': wrong,

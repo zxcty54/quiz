@@ -407,7 +407,8 @@ class _SectionalExamScreenState extends State<SectionalExamScreen> {
 
     String statusText;
     if (isDone) {
-      statusText = '✓ Done • Score ${_fmtScore(data?['score'])} • ${data?['correct'] ?? 0}/${data?['total'] ?? 0} sahi';
+      final legacy = data?['rulesVersion'] != 1;
+      statusText = '✓ Done • ${legacy ? 'Old-rule score' : 'Score'} ${_fmtScore(data?['score'])} • ${data?['correct'] ?? 0}/${data?['total'] ?? 0} sahi';
     } else if (isInProgress) {
       statusText = '⏳ In-Progress • Q${(data?['currentIndex'] ?? 0) + 1} se resume hoga';
     } else {

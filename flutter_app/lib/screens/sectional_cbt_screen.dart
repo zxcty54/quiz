@@ -12,6 +12,7 @@ import '../widgets/cbt_widgets.dart';
 import '../services/user_stats_service.dart';
 import '../services/cbt_progress_service.dart';
 import '../utils/subtopic_engine.dart';
+import '../utils/mock_exam_rules.dart';
 import 'creator_profile_screen.dart';
 
 class SectionalCbtScreen extends StatefulWidget {
@@ -46,6 +47,89 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
   Timer? _qTimer;
 
   bool _isHindi = false;
+  bool _preparingRules = true;
+  late MockExamRules _rules;
+  String? _sharedProfile;
+
+  bool _isExplicitSkip(int? answer) => _rules.explicitSkip && answer == 4;
+  int get _attemptedCount => _userAnswers.values.where((a) => !_isExplicitSkip(a)).length;
+  int get _explicitSkipCount => _userAnswers.values.where(_isExplicitSkip).length;
+  int get _blankCount => widget.questions.length - _userAnswers.length;
+
+  List<String> _optionsFor(Question q) {
+    final options = List<String>.from(q.getOptions(_isHindi));
+    if (_rules.explicitSkip && options.length == 4) {
+      options.add(_isHindi ? 'उत्तर नहीं देना है' : 'Not attempted');
+    }
+    return options;
+  }
+
+  Future<void> _prepareRules() async {
+    final saved = await CbtProgressService.getTestStatus(_testKey);
+    if (!mounted) return;
+    if (MockExamRules.isShared(widget.subFolder)) {
+      final savedProfile = saved?['scoringProfile'];
+      if (saved?['status'] == 'IN_PROGRESS' && (savedProfile == 'rrb' || savedProfile == 'ssc_cgl')) {
+        _sharedProfile = savedProfile as String;
+      } else {
+        _sharedProfile = await showDialog<String>(
+          context: context,
+          barrierDismissible: false,
+          builder: (ctx) => AlertDialog(
+            title: const Text('Choose exam marking'),
+            content: const Text('This practice set is shared. Choose the exam whose scoring you want.'),
+            actions: [
+              TextButton(onPressed: () => Navigator.pop(ctx, 'ssc_cgl'), child: const Text('SSC CGL Tier 1')),
+              TextButton(onPressed: () => Navigator.pop(ctx, 'rrb'), child: const Text('RRB NTPC CBT-1')),
+            ],
+          ),
+        );
+        if (!mounted) return;
+        if (_sharedProfile == null) { Navigator.pop(context); return; }
+      }
+    }
+    _rules = MockExamRules.forPath(widget.subFolder, sharedProfile: _sharedProfile);
+    if (_rules.explicitSkip) {
+      final unsupported = widget.questions.any((q) {
+        final options = q.getOptions(false);
+        if (q.answerIndex < 0 || q.answerIndex >= 4) return true;
+        if (options.length == 4) return false;
+        if (options.length != 5) return true;
+        final fifth = options[4].toLowerCase();
+        return !fifth.contains('not attempt') && !fifth.contains('unattempt') &&
+            !fifth.contains('उत्तर नहीं') && !fifth.contains('प्रयास नहीं');
+      });
+      if (unsupported) {
+        await showDialog<void>(context: context, barrierDismissible: false,
+          builder: (ctx) => AlertDialog(
+            title: const Text('Cannot apply BPSC E rule'),
+            content: const Text('This set has an incompatible answer format. No score has been calculated.'),
+            actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: const Text('Close'))],
+          ));
+        if (mounted) Navigator.pop(context);
+        return;
+      }
+    }
+    if (saved?['status'] == 'IN_PROGRESS' && saved?['rulesVersion'] != 1) {
+      final restart = await showDialog<bool>(context: context, barrierDismissible: false,
+        builder: (ctx) => AlertDialog(
+          title: const Text('Mock rules have changed'),
+          content: const Text('Old progress may have the previous 25-minute timer and scoring. Resume with its remaining time, or restart with the new rules?'),
+          actions: [
+            TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('Resume')),
+            TextButton(onPressed: () => Navigator.pop(ctx, true), child: const Text('Restart')),
+          ],
+        ));
+      if (!mounted) return;
+      if (restart == true) await CbtProgressService.clearProgress(_testKey);
+      if (!mounted) return;
+    }
+    _totalTimeSeconds = (MockExamRules.isFull(widget.subFolder) ? _rules.fullMinutes : 25) * 60;
+    _timeLeft.value = _totalTimeSeconds;
+    setState(() => _preparingRules = false);
+    await _loadSavedProgressAndStart();
+    if (mounted) await _saveCurrentProgressImmediate();
+  }
 
   final Map<int, int> _userAnswers = {};
   final Set<int> _markedForReview = {};
@@ -72,7 +156,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         widget.subFolder.contains('bpsc') ||
         widget.subFolder.contains('bihar_si');
 
-    _loadSavedProgressAndStart();
+    _prepareRules();
     _checkBookmarkStatus();
     _fetchCoachingDetails();
   }
@@ -97,8 +181,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       if (!mounted) return;
 
       setState(() {
-        _currentIndex =
-            progressData['currentIndex'] ?? 0;
+        final savedIndex = progressData['currentIndex'];
+        _currentIndex = savedIndex is int && savedIndex >= 0 && savedIndex < widget.questions.length
+            ? savedIndex : 0;
 
         _totalTimeSeconds =
             progressData['remainingSeconds'] ??
@@ -127,8 +212,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
             final parsedVal =
                 int.tryParse(val.toString());
 
-            if (parsedKey != null &&
-                parsedVal != null) {
+            if (parsedKey != null && parsedVal != null &&
+                parsedKey >= 0 && parsedKey < widget.questions.length &&
+                parsedVal >= 0 && parsedVal < _optionsFor(widget.questions[parsedKey]).length) {
               _userAnswers[parsedKey] = parsedVal;
             }
           });
@@ -156,6 +242,8 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       remainingSeconds: _totalTimeSeconds,
       totalQuestions: widget.questions.length,
       markedForReview: _markedForReview,
+      scoringProfile: _sharedProfile,
+      rulesVersion: 1,
     );
   }
 
@@ -348,8 +436,8 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         ),
         title: const Text("Submit Mock Test?"),
         content: Text(
-          "Attempted: ${_userAnswers.length} / ${widget.questions.length}\n"
-          "Bache hue: ${widget.questions.length - _userAnswers.length}\n"
+          "Attempted: $_attemptedCount / ${widget.questions.length}\n"
+          "${_rules.explicitSkip ? 'E selected: $_explicitSkipCount; blank: $_blankCount (penalty applies)' : 'Skipped: $_blankCount'}\n"
           "Review par rakhe: ${_markedForReview.length}",
         ),
         actions: [
@@ -409,7 +497,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       final userAns = _userAnswers[i];
 
       final currentOptions =
-          q.getOptions(_isHindi);
+          _optionsFor(q);
 
       final bool isCorrect =
           userAns != null &&
@@ -418,7 +506,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       final String selectedText =
           userAns != null
               ? currentOptions[userAns]
-              : 'Skipped';
+              : (_rules.explicitSkip ? 'Blank (penalty)' : 'Skipped');
 
       final String correctText =
           currentOptions[q.answerIndex];
@@ -441,6 +529,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         'correct_idx': q.answerIndex,
         'correct_option': correctText,
         'is_correct': isCorrect,
+        'response_status': userAns == null ? 'blank' : (_isExplicitSkip(userAns) ? 'explicit_skip' : (isCorrect ? 'correct' : 'wrong')),
         'time_spent': _questionTimers[i] ?? 0,
         'explanation': q.explanation,
         'subtopic': detectedConcept,
@@ -448,7 +537,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       });
 
       // Only attempted questions count here
-      if (userAns != null) {
+      if (userAns != null && !_isExplicitSkip(userAns)) {
         topicAttempted[detectedConcept] =
             (topicAttempted[detectedConcept] ?? 0) + 1;
 
@@ -556,28 +645,10 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
 
     await UserStatsService.recordMockTest(
       questionsAttempted:
-          _userAnswers.length,
+          _attemptedCount,
     );
 
-    double score = 0.0;
-
-    if (widget.subFolder.contains('bssc')) {
-      score =
-          (correctCount * 4) -
-              (wrongCount * 1.0);
-    } else if (widget.subFolder.contains('bpsc')) {
-      score =
-          (correctCount * 1.0) -
-              (wrongCount * 0.33);
-    } else if (widget.subFolder.contains('bihar_si')) {
-      score =
-          (correctCount * 2.0) -
-              (wrongCount * 0.40);
-    } else {
-      score =
-          (correctCount * 1.0) -
-              (wrongCount * 0.25);
-    }
+    final double score = _rules.score(correctCount, wrongCount, _blankCount);
 
     await CbtProgressService.markCompleted(
       testId: _testKey,
@@ -585,6 +656,8 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       correct: correctCount,
       wrong: wrongCount,
       total: widget.questions.length,
+      rulesVersion: 1,
+      scoringProfile: _rules.id,
     );
 
     final client =
@@ -692,9 +765,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         }
 
         final double accuracyPct =
-            _userAnswers.isNotEmpty
+            _attemptedCount > 0
                 ? (correctCount /
-                        _userAnswers.length) *
+                        _attemptedCount) *
                     100
                 : 0.0;
 
@@ -713,7 +786,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
           'accuracy_percent':
               accuracyPct.round(),
           'attempted_count':
-              _userAnswers.length,
+              _attemptedCount,
           'correct_count':
               correctCount,
           'wrong_count':
@@ -1052,6 +1125,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (_preparingRules) {
+      return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    }
     if (_isExamSubmitted) {
       return _buildResultReportScreen();
     }
@@ -1067,7 +1143,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
         currentQ.getText(_isHindi);
 
     final List<String> currentOptions =
-        currentQ.getOptions(_isHindi);
+        _optionsFor(currentQ);
 
     final List<String>? statements =
         _isHindi
@@ -1185,6 +1261,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                         _currentIndex,
                     userAnswers:
                         _userAnswers,
+                    explicitSkipIndex: _rules.explicitSkip ? 4 : null,
                     markedForReview:
                         _markedForReview,
                     onSelectQuestion:
@@ -1421,7 +1498,17 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                     // ==================================================
                     // OPTIONS
                     // ==================================================
-
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 8),
+                      child: Text('${_rules.label}: +${_rules.correctMarks} / −${_rules.wrongPenalty == 1 / 3 ? '1/3' : _rules.wrongPenalty}${_rules.provisional ? ' • reference only' : ''}',
+                          style: const TextStyle(fontSize: 12)),
+                    ),
+                    if (_rules.explicitSkip)
+                      const Padding(
+                        padding: EdgeInsets.only(bottom: 8),
+                        child: Text('Skip ke liye E chunein. Blank aur wrong par 1/3 penalty.',
+                            style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600)),
+                      ),
                     ...List.generate(
                       currentOptions.length,
                       (optIdx) {
@@ -1948,6 +2035,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       (qIdx, userAns) {
         if (qIdx >= 0 &&
             qIdx < widget.questions.length) {
+          if (_isExplicitSkip(userAns)) return;
           if (userAns ==
               widget.questions[qIdx]
                   .answerIndex) {
@@ -1959,56 +2047,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       },
     );
 
-    final int attempted =
-        _userAnswers.length;
-
-    final int skipped =
-        total - attempted;
-
-    double score = 0.0;
-
-    double cutoffTarget = 22.00;
-
-    String examName =
-        "SSC / Central Exams";
-
-    if (widget.subFolder.contains('bssc')) {
-      score =
-          (correct * 4) -
-              (wrong * 1.0);
-
-      cutoffTarget = 88.00;
-
-      examName =
-          "BSSC Graduate Level";
-    } else if (widget.subFolder.contains('bpsc')) {
-      score =
-          (correct * 1.0) -
-              (wrong * 0.33);
-
-      cutoffTarget = 21.00;
-
-      examName =
-          "BPSC Prelims";
-    } else if (widget.subFolder.contains('bihar_si')) {
-      score =
-          (correct * 2.0) -
-              (wrong * 0.40);
-
-      cutoffTarget = 130.00;
-
-      examName =
-          "Bihar SI Prelims";
-    } else {
-      score =
-          (correct * 1.0) -
-              (wrong * 0.25);
-
-      cutoffTarget = 22.00;
-    }
-
-    final bool isCleared =
-        score >= cutoffTarget;
+    final int attempted = _attemptedCount;
+    final int skipped = total - attempted;
+    final double score = _rules.score(correct, wrong, _blankCount);
 
     final coachingName =
         _coachingInfo?['name'] ??
@@ -2037,8 +2078,8 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
             .where(
               (index) =>
                   index >= 0 &&
-                  index <
-                      widget.questions.length,
+                  index < widget.questions.length &&
+                  !_isExplicitSkip(_userAnswers[index]),
             )
             .toList()
           ..sort();
@@ -2066,19 +2107,12 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
             const SizedBox(height: 8),
 
             Text(
-              isCleared
-                  ? "CUTOFF CLEARED!"
-                  : "FAILED TO CLEAR CUTOFF",
-              style: TextStyle(
-                fontSize: 18,
-                fontWeight:
-                    FontWeight.bold,
-                color: isCleared
-                    ? Colors.green
-                    : Colors.red,
-              ),
+              'Raw score • ${_rules.label}',
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
             ),
-
+            if (_rules.provisional)
+              const Text('Practice reference only; verify the applicable notification.', textAlign: TextAlign.center),
             const SizedBox(height: 16),
 
             CbtPieChartCard(
@@ -2192,10 +2226,10 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
                       height: 20,
                     ),
 
-                    _scoreRow(
-                      "Exam Cutoff",
-                      "$cutoffTarget Marks ($examName)",
-                    ),
+                    if (_rules.explicitSkip) ...[
+                      _scoreRow("E selected (no penalty)", "$_explicitSkipCount"),
+                      _scoreRow("Blank (penalty applies)", "$_blankCount"),
+                    ],
 
                     _scoreRow(
                       "Your Final Score",
