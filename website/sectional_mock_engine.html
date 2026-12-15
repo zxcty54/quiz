@@ -293,7 +293,23 @@ async function loadRules(){
 function skipLabel(text,r){const s=String(text||'').trim().toLowerCase();return s===r.skip_label_en.toLowerCase()||s===r.skip_label_hi.toLowerCase()||s.includes('not attempt')||s.includes('unattempt')||s.includes('उत्तर नहीं')||s.includes('प्रयास नहीं');}
 function baseOptions(q,lang){let values=lang==='qh'?(q.oh||q.oe||q.o||q.options):(q.oe||q.oh||q.o||q.options);return Array.isArray(values)?values.map(x=>String(x).split('|')[0].trim()):[];}
 function optionList(q,lang){const arr=baseOptions(q,lang);if(rules.explicit_skip&&arr.length===rules.skip_index)arr.push(lang==='qh'?rules.skip_label_hi:rules.skip_label_en);else if(!rules.explicit_skip&&!rules.legacy&&arr.length>1&&q.a<arr.length-1&&skipLabel(arr[arr.length-1],rules))arr.pop();return arr;}
-function validQuestions(qs,r){return qs.every(q=>{if(!q||!Number.isInteger(q.a)||q.a<0)return false;return ['qe','qh'].every(lang=>{const a=baseOptions(q,lang);if(!a.length||q.a>=a.length)return false;if(!r.explicit_skip)return true;return q.a<r.skip_index&&(a.length===r.skip_index||(a.length===r.skip_index+1&&skipLabel(a[r.skip_index],r)));});});}
+function questionError(q,r){
+ if(!q||!Number.isInteger(q.a)||q.a<0)return 'invalid answer index';
+ if(r.explicit_skip&&q.skip_index!=null&&q.skip_index!==r.skip_index)return 'question skip index differs from the rule';
+ for(const lang of ['qe','qh']){
+  const a=baseOptions(q,lang);
+  if(!a.length||q.a>=a.length)return 'answer index outside '+lang+' options';
+  if(!r.explicit_skip)continue;
+  if(q.a>=r.skip_index)return 'correct answer occupies the skip position';
+  if(a.length===r.skip_index)continue;
+  if(a.length!==r.skip_index+1)return 'option count does not match skip position';
+  // Content can explicitly identify its skip slot even if the displayed text varies.
+  if(q.skip_index===r.skip_index||skipLabel(a[r.skip_index],r))continue;
+  return 'last '+lang+' option is not identified as skip';
+ }
+ return null;
+}
+function validQuestions(qs,r){return qs.every(q=>!questionError(q,r));}
 function isExplicitSkip(value){return rules.explicit_skip&&value===rules.skip_index;}
 function safeRich(input){const tpl=document.createElement('template');tpl.innerHTML=String(input==null?'':input).replace(/\\n/g,'<br>');const allowed=new Set(['B','STRONG','I','EM','U','BR','SUB','SUP','P','DIV','SPAN','UL','OL','LI','TABLE','TBODY','THEAD','TR','TD','TH']);function clean(node){for(const child of Array.from(node.childNodes)){if(child.nodeType!==1)continue;if(['SCRIPT','STYLE','IFRAME','OBJECT','EMBED'].includes(child.tagName)){child.remove();continue;}clean(child);if(!allowed.has(child.tagName)){child.replaceWith(...Array.from(child.childNodes));continue;}for(const attr of Array.from(child.attributes))child.removeAttribute(attr.name);}}clean(tpl.content);return tpl.innerHTML;}
 function escapeText(text){const d=document.createElement('div');d.textContent=String(text==null?'':text);return d.innerHTML;}
@@ -322,7 +338,8 @@ async function loadQuiz(){
   if(previous){rules=previous;rulesSource=(saved.ruleSource||'Saved rules')+' • resumed';loadSaved(saved);}
   else {const restart=confirm('This older attempt has no saved marking profile. OK = restart with current rules; Cancel = resume with previous website rules and remaining time.');if(restart){storeRemove(progressKey);}else{rules=legacyRule();rulesSource='Previous website rules • resumed';loadSaved(saved);}}
  }
- if(!validQuestions(questions,rules)){showLoadError('Question options or answer keys do not match the configured marking profile. Please correct the content or rules.');return;}
+ const badIndex=questions.findIndex(q=>questionError(q,rules));
+ if(badIndex!==-1){showLoadError('Question '+(badIndex+1)+' cannot be loaded safely: '+questionError(questions[badIndex],rules)+'. Please check the question and marking profile.');return;}
  userAnswers=userAnswers.map((v,i)=>Number.isInteger(v)&&v>=0&&i<questions.length&&v<optionList(questions[i],currentLang).length?v:null);
  for(let i=0;i<questions.length;i++)if(!Number.isFinite(questionTimers[i]))questionTimers[i]=0;
  currentIdx=0;examStarted=true;initPalette();showQuestion();updateTimerDisplay();saveProgress();startTimer();
