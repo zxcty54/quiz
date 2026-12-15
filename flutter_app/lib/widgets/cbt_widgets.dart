@@ -11,6 +11,7 @@ class CbtPaletteDrawer extends StatelessWidget {
   final int totalQuestions;
   final int currentIndex;
   final Map<int, int> userAnswers;
+  final int? explicitSkipIndex;
   final Set<int> markedForReview;
   final Function(int index) onSelectQuestion;
 
@@ -19,6 +20,7 @@ class CbtPaletteDrawer extends StatelessWidget {
     required this.totalQuestions,
     required this.currentIndex,
     required this.userAnswers,
+    this.explicitSkipIndex,
     required this.markedForReview,
     required this.onSelectQuestion,
   });
@@ -32,6 +34,8 @@ class CbtPaletteDrawer extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const Text("QUESTION PALETTE", style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+          if (explicitSkipIndex != null)
+            Text('Green: answered  •  Orange: ${String.fromCharCode(65 + explicitSkipIndex!)} skip  •  White: blank  •  Purple: review', style: const TextStyle(fontSize: 11)),
           const SizedBox(height: 12),
           Expanded(
             child: GridView.builder(
@@ -42,7 +46,8 @@ class CbtPaletteDrawer extends StatelessWidget {
               ),
               itemCount: totalQuestions,
               itemBuilder: (context, index) {
-                final isAnswered = userAnswers.containsKey(index);
+                final isSkipped = explicitSkipIndex != null && userAnswers[index] == explicitSkipIndex;
+                final isAnswered = userAnswers.containsKey(index) && !isSkipped;
                 final isReview = markedForReview.contains(index);
                 final isCurrent = currentIndex == index;
 
@@ -51,6 +56,9 @@ class CbtPaletteDrawer extends StatelessWidget {
 
                 if (isReview) {
                   btnColor = const Color(0xFF8E44AD);
+                  textColor = Colors.white;
+                } else if (isSkipped) {
+                  btnColor = Colors.orange.shade700;
                   textColor = Colors.white;
                 } else if (isAnswered) {
                   btnColor = const Color(0xFF2ED573);
