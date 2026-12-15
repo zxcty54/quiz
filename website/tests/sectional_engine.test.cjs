@@ -1,0 +1,20 @@
+const {JSDOM} = require('jsdom');
+const fs=require('fs'),assert=require('assert');
+const html=fs.readFileSync(require('path').join(__dirname, '..', 'sectional_mock_engine.html'),'utf8');
+const config=JSON.parse(fs.readFileSync(require('path').join(__dirname, '..', '..', 'mock_exam_rules.json'),'utf8'));
+function response(data,ok=true){return {ok,status:ok?200:404,text:async()=>JSON.stringify(data),json:async()=>data};}
+function question(){return {qe:'Test question',qh:'सवाल',oe:['One','Two','Three','Four','Not Attempted'],oh:['एक','दो','तीन','चार','प्रयास नहीं किया गया'],a:0,e:'Explanation'};}
+async function run(sub,qs,configOverride=config,previous=null){
+ const dom=new JSDOM(html,{url:'https://example.test/p/english.html?sub='+encodeURIComponent(sub)+'&set=set1',runScripts:'dangerously',pretendToBeVisual:true,beforeParse(w){w.fetch=async u=>u.includes('mock_exam_rules.json')?response(configOverride):response(qs);w.confirm=()=>true;if(previous)w.localStorage.setItem('q_data_'+sub+'set1',JSON.stringify(previous));}});
+ await new Promise(resolve=>setTimeout(resolve,120));return dom;
+}
+(async()=>{
+ let d=await run('sectional_mock/bpsc/aedo/prelims',[question(),question(),question(),question()]);let w=d.window;assert.equal(w.document.querySelector('#timer').textContent,'120:00');
+ let opts=()=>w.document.querySelectorAll('.option-btn');opts()[0].click();w.handleNext();opts()[1].click();w.handleNext();opts()[4].click();w.handleNext();w.endQuiz();
+ assert.equal(w.document.querySelector('#res-score').textContent,'0.33');assert.equal(w.document.querySelector('#stat-correct').textContent,'1');assert.equal(w.document.querySelector('#stat-wrong').textContent,'1');assert.equal(w.document.querySelector('#stat-explicit-skip').textContent,'1');assert.equal(w.document.querySelector('#stat-blank').textContent,'1');d.window.close();
+ d=await run('sectional_mock/bihar_si/full',[{qe:'Test',oe:['a','b','c','d'],a:0},{qe:'Test',oe:['a','b','c','d'],a:0}]);w=d.window;assert.equal(w.document.querySelector('#timer').textContent,'120:00');w.document.querySelectorAll('.option-btn')[0].click();w.handleNext();w.document.querySelectorAll('.option-btn')[1].click();w.endQuiz();assert.equal(w.document.querySelector('#res-score').textContent,'1.80');d.window.close();
+ const changed=JSON.parse(JSON.stringify(config));changed.profiles.aedo.wrong_penalty=0.5;changed.profiles.aedo.blank_penalty=0.25;changed.profiles.aedo.skip_index=5;changed.profiles.aedo.skip_label_en='Skip';changed.profiles.aedo.skip_label_hi='छोड़ें';const q={qe:'Test',qh:'सवाल',oe:['a','b','c','d','e'],oh:['a','b','c','d','e'],a:4};d=await run('sectional_mock/bpsc/aedo/prelims',[q,q,q],changed);w=d.window;assert.equal(w.document.querySelectorAll('.option-btn').length,6);w.document.querySelectorAll('.option-btn')[4].click();w.handleNext();w.document.querySelectorAll('.option-btn')[5].click();w.endQuiz();assert.equal(w.document.querySelector('#res-score').textContent,'0.75');d.window.close();
+ const oldSnapshot={id:'aedo',label:'Old rules',correct:1,wrong_penalty:1/3,blank_penalty:1/3,explicit_skip:true,provisional:true,full_minutes:120,sectional_minutes:25,skip_index:4,skip_label_en:'Not Attempted',skip_label_hi:'प्रयास नहीं किया गया'};d=await run('sectional_mock/bpsc/aedo/prelims',[question(),question()],changed,{a:[0,null],t:99,ruleSnapshot:oldSnapshot,ruleSource:'Old'});w=d.window;assert.equal(w.document.querySelector('#timer').textContent,'1:39');assert.equal(w.document.querySelectorAll('.option-btn').length,5);w.endQuiz();assert.equal(w.document.querySelector('#res-score').textContent,'0.67');d.window.close();
+ d=await run('sectional_mock/new_exam/full',[question()]);w=d.window;assert.match(w.document.querySelector('#question-render-wrapper').textContent,/profile not configured/);w.endQuiz();assert.equal(w.document.querySelector('#result-screen').style.display,'');d.window.close();
+ console.log('PASS: BPSC score, SI score, configurable F, saved snapshot, unmapped route');
+})().catch(e=>{console.error(e);process.exit(1)});

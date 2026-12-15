@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Professional Exam Dashboard - MockTester</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+<style>
+:root{--primary:#2575fc;--wrong:#ff4757;--correct:#2ed573;--review:#8e44ad;--warning:#e67e22;--text-main:#1e293b;--border-color:#e2e8f0}
+#header-wrapper,.sidebar-wrapper,.footer-wrapper,#header,.nav-menu,.mobile-nav,.tabs-outer,.ignis-para{display:none!important;opacity:0!important;visibility:hidden!important}
+body,html{margin:0;padding:0;width:100%;height:100%;font-family:'Segoe UI',sans-serif;background:#fff;color:var(--text-main)}
+.exam-overlay{position:fixed;inset:0;background:#fff;z-index:2147483647;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box}
+.brand-header-strip{height:35px;background:#1e293b;color:#fff;display:flex;align-items:center;padding:0 20px;font-weight:800;font-size:13px;letter-spacing:1.2px;flex-shrink:0}
+.workspace-wrapper{display:flex;flex:1;min-height:0;width:100%}.quiz-section{flex:3;display:flex;flex-direction:column;border-right:1px solid #e2e8f0;min-width:0;min-height:0}.top-bar{height:50px;padding:0 20px;background:#f8fafc;border-bottom:2px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-shrink:0}.content-area{flex:1;padding:20px 40px;overflow-y:auto;box-sizing:border-box;-webkit-overflow-scrolling:touch}
+.palette-sidebar{flex:1;min-width:300px;max-width:350px;background:#fff;padding:20px;display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden}.palette-sidebar h3{font-size:13px;color:#475569;font-weight:800;margin:0}.palette-mobile-header{display:none}.palette-scroll-content{flex:1;overflow-y:auto;padding-bottom:10px}.palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:15px}.p-item{height:36px;border:1px solid #e2e8f0;border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:700;cursor:pointer;background:#fff;font-size:13px}.p-current{border:2px solid var(--primary);color:var(--primary);background:#f0f7ff}.p-answered{background:var(--correct)!important;color:white!important;border:none}.p-skipped{background:var(--warning)!important;color:white!important;border:none}.p-review{background:var(--review)!important;color:white!important;border:none}
+.cloze-para-display{background:#f1f5f9;border-left:5px solid var(--primary);padding:15px;margin-bottom:15px;border-radius:8px;font-size:15px;line-height:1.5;color:#334155}.question-text{font-size:18px;font-weight:700;margin-bottom:15px;line-height:1.4;text-align:left}.bpsc-statements-box{background:#f8fafc;border:1px solid var(--border-color);border-left:4px solid var(--primary);padding:14px 18px;margin:15px 0 25px;border-radius:0 8px 8px 0;text-align:left}.bpsc-statement-row{font-size:15.5px;line-height:1.6;margin-bottom:10px;font-weight:500}.option-btn{display:block;width:100%;padding:12px 15px;margin:8px 0;border:1px solid #e2e8f0;border-radius:10px;background:#fff;text-align:left;cursor:pointer;font-size:15px}.selected{background:#eff6ff!important;border:2px solid var(--primary)!important;font-weight:600;color:#1e40af}
+.bottom-nav{height:60px;padding:0 20px;border-top:1px solid #e2e8f0;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:5px;flex-shrink:0}.btn{padding:10px 18px;border-radius:6px;border:none;cursor:pointer;font-weight:700;font-size:13px}.btn-next{background:var(--primary);color:white}.btn-prev{background:#cbd5e1;color:#1e293b}.btn-submit{background:var(--correct);color:white;width:100%;padding:12px;border-radius:8px;font-size:15px}.btn:disabled{opacity:.5;cursor:not-allowed}
+#result-screen{display:none;position:fixed;inset:0;background:#fff;z-index:2147483647;padding:25px;text-align:center;box-sizing:border-box;overflow-y:auto}.result-layout-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:0 auto;text-align:left}.score-card,.analysis-card{border:1px solid #e2e8f0;border-radius:12px;padding:20px;background:#f8fafc;box-sizing:border-box}.score-row{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:15px}.score-val{font-weight:800}.analysis-box{margin-bottom:12px;padding:10px;border-radius:6px;font-weight:600;font-size:14px}.analysis-strong{background:#e6f4ea;color:#137333;border-left:4px solid var(--correct)}.analysis-weak{background:#fce8e6;color:#c5221f;border-left:4px solid var(--wrong)}.report-box{max-width:900px;margin:30px auto;text-align:left}.answer-item{background:#fff;border:1px solid #e2e8f0;padding:20px;border-radius:12px;margin-bottom:15px}.exp-text{background:#f1f5f9;padding:14px;border-radius:8px;margin-top:10px;font-size:14px;line-height:1.5}.badge{display:inline-block;padding:3px 8px;font-size:11px;font-weight:700;border-radius:4px;margin-left:5px;background:#e0f2fe;color:var(--primary)}.wiki-inline-panel{margin-top:14px;padding:12px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px}.notice{font-size:12px;color:#475569;line-height:1.45}
+@media(max-width:900px){.workspace-wrapper{flex-direction:column}.quiz-section{flex:1;border:0}.content-area{padding:15px 15px 85px}.top-bar{height:44px;padding:0 10px}.question-text{font-size:16.5px}.bottom-nav{height:60px;padding:0 10px}.bottom-nav .btn{padding:10px 7px;font-size:12px;flex:1}.result-layout-grid{grid-template-columns:1fr}.palette-sidebar{position:fixed;top:0;right:-100%;width:85vw;max-width:320px;height:100vh;z-index:2147483647;padding:0 15px 20px;box-shadow:-8px 0 30px rgba(15,23,42,.15);transition:right .3s}.palette-sidebar.mobile-open{right:0}.palette-mobile-header{display:flex;justify-content:space-between;align-items:center;height:50px;border-bottom:1px solid #f1f5f9;margin-bottom:15px}.palette-grid{grid-template-columns:repeat(4,1fr)}.p-item{height:40px}.palette-sidebar .btn-submit{display:none}}
+</style>
+</head>
+<body>
+<div class="exam-overlay" id="exam-ui">
+ <div class="brand-header-strip">MOCKTESTER.ONLINE</div>
+ <div class="workspace-wrapper">
+  <div class="quiz-section">
+   <div class="top-bar"><div id="timer" style="font-size:18px;font-weight:bold;color:var(--wrong)">--:--</div><button class="btn" onclick="toggleLanguage()">HINDI / ENG</button><button class="btn" id="mobile-palette-toggle" style="display:none" onclick="toggleMobilePalette()">View Grid</button><button class="btn" style="background:#fee2e2;color:#dc2626" onclick="exitTest()">EXIT</button></div>
+   <div class="content-area" id="scroll-target"><div id="para-container" class="cloze-para-display" style="display:none"></div><div id="question-render-wrapper"><div class="question-text" id="question-title">Loading Mock Test...</div></div><div id="options-container"></div></div>
+   <div class="bottom-nav"><button class="btn btn-prev" onclick="prevQuestion()">PREVIOUS</button><button class="btn" style="background:var(--correct);color:white" onclick="endQuiz()">SUBMIT TEST</button><button class="btn btn-next" id="next-btn" onclick="handleNext()">SAVE &amp; NEXT</button></div>
+  </div>
+  <div class="palette-sidebar"><div class="palette-mobile-header"><strong>CHOOSE QUESTION</strong><button class="btn" onclick="toggleMobilePalette()">CLOSE</button></div><div class="palette-scroll-content"><h3>QUESTION PALETTE</h3><p id="sub-info" style="font-size:11px;color:var(--primary);font-weight:bold;text-transform:uppercase"></p><div class="palette-grid" id="palette-box"></div></div><button class="btn btn-submit" onclick="endQuiz()">SUBMIT TEST</button></div>
+ </div>
+</div>
+<div id="result-screen"><h1 style="color:var(--primary);font-size:26px">Performance Summary</h1><div class="result-layout-grid"><div class="score-card">
+ <div class="score-row"><span>Total Questions:</span><span id="stat-total" class="score-val">0</span></div><div class="score-row"><span>Attempted:</span><span id="stat-attempted" class="score-val">0</span></div><div class="score-row"><span>Correct Answers:</span><span id="stat-correct" class="score-val" style="color:var(--correct)">0</span></div><div class="score-row"><span>Wrong Answers:</span><span id="stat-wrong" class="score-val" style="color:var(--wrong)">0</span></div><div class="score-row" id="skip-row" style="display:none"><span id="skip-label">Skipped:</span><span id="stat-explicit-skip" class="score-val">0</span></div><div class="score-row"><span>Blank:</span><span id="stat-blank" class="score-val">0</span></div><div class="score-row"><span>Blank penalty:</span><span id="stat-blank-penalty" class="score-val">0</span></div><hr><div class="score-row" style="font-size:18px"><span>Your Raw Score:</span><span id="res-score" class="score-val" style="color:var(--primary)">0.00</span></div><div id="rule-source" class="notice"></div>
+ </div><div class="analysis-card"><h3 style="margin-top:0;color:#475569">Subject Strength Analysis</h3><div id="strong-topics-box" class="analysis-box analysis-strong"></div><div id="weak-topics-box" class="analysis-box analysis-weak"></div><div class="notice">Indicative analysis based on keywords in question text.</div></div></div><div class="report-box" id="detailed-reports"></div><div style="padding-bottom:50px"><button class="btn btn-next" onclick="clearDataAndReload()">RE-ATTEMPT</button><button class="btn btn-prev" onclick="window.location.href='/'">HOME</button></div></div>
+<script>
+'use strict';
+const BUNDLED_CONFIG = {
+  "schema_version": 1,
+  "revision": "2026-10-v1",
+  "profiles": {
+    "bpsc": {
+      "label": "BPSC CCE Prelims (E option)",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "explicit_skip": true,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "aedo": {
+      "label": "AEDO Prelims (+1 reference; E option)",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "explicit_skip": true,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": true,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "rrb": {
+      "label": "RRB NTPC / Group D CBT",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 90,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "alp": {
+      "label": "RRB ALP CBT-1",
+      "correct": 1,
+      "wrong_penalty": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 60,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "ssc_cgl": {
+      "label": "SSC CGL Tier 1",
+      "correct": 2,
+      "wrong_penalty": 0.5,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 60,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "ssc_gd": {
+      "label": "SSC GD CBE",
+      "correct": 2,
+      "wrong_penalty": 0.25,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 60,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "bssc": {
+      "label": "BSSC CGL / Inter Prelims",
+      "correct": 4,
+      "wrong_penalty": 1,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 135,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "ldc": {
+      "label": "BSSC LDC: Inter-level reference (unverified)",
+      "correct": 4,
+      "wrong_penalty": 1,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 135,
+      "sectional_minutes": 25,
+      "provisional": true,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "amin": {
+      "label": "Bihar Amin: DLRS reference (unverified)",
+      "correct": 4,
+      "wrong_penalty": 1,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 135,
+      "sectional_minutes": 25,
+      "provisional": true,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "btsc": {
+      "label": "BTSC Hostel Manager CBT",
+      "correct": 2,
+      "wrong_penalty": 0.5,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "si": {
+      "label": "Bihar SI Prelims",
+      "correct": 2,
+      "wrong_penalty": 0.2,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    },
+    "constable": {
+      "label": "Bihar Police Constable written",
+      "correct": 1,
+      "wrong_penalty": 0,
+      "blank_penalty": 0,
+      "explicit_skip": false,
+      "full_minutes": 120,
+      "sectional_minutes": 25,
+      "provisional": false,
+      "skip_index": 4,
+      "skip_label_en": "Not Attempted",
+      "skip_label_hi": "प्रयास नहीं किया गया"
+    }
+  },
+  "routes": {
+    "sectional_mock/bpsc/cce/": "bpsc",
+    "sectional_mock/bpsc/aedo/": "aedo",
+    "sectional_mock/rrb/ntpc/": "rrb",
+    "sectional_mock/rrb/ntpc_graduate/": "rrb",
+    "sectional_mock/rrb/group_d/": "rrb",
+    "sectional_mock/rrb/alp/": "alp",
+    "sectional_mock/ssc/cgl/": "ssc_cgl",
+    "sectional_mock/ssc/gd/": "ssc_gd",
+    "sectional_mock/bssc/cgl/": "bssc",
+    "sectional_mock/bssc/inter/": "bssc",
+    "sectional_mock/bssc/ldc/": "ldc",
+    "sectional_mock/btsc/hostel_manager/": "btsc",
+    "sectional_mock/bihar_si/": "si",
+    "sectional_mock/bihar_constable/": "constable",
+    "sectional_mock/bihar_amin/": "amin"
+  },
+  "full_paths": [
+    "sectional_mock/bpsc/cce/full/",
+    "sectional_mock/rrb/ntpc/full/",
+    "sectional_mock/rrb/ntpc_graduate/full/",
+    "sectional_mock/rrb/group_d/full/",
+    "sectional_mock/rrb/alp/full/",
+    "sectional_mock/ssc/cgl/full/",
+    "sectional_mock/ssc/gd/full/",
+    "sectional_mock/bssc/cgl/full/",
+    "sectional_mock/bssc/inter/full/",
+    "sectional_mock/bssc/ldc/full/",
+    "sectional_mock/btsc/hostel_manager/full/",
+    "sectional_mock/bihar_si/full/",
+    "sectional_mock/bihar_constable/full/",
+    "sectional_mock/bihar_amin/full/",
+    "sectional_mock/bpsc/aedo/prelims/"
+  ]
+};
+const RULES_URL = 'https://raw.githubusercontent.com/zxcty54/content_base/main/mock_exam_rules.json';
+const BASE_RAW = 'https://raw.githubusercontent.com/zxcty54/content_base/main/';
+const BASE_CDN = 'https://cdn.jsdelivr.net/gh/zxcty54/content_base@main/';
+const RULES_CACHE = 'mocktester_rules_valid_v1';
+const params = new URLSearchParams(window.location.search);
+const quizSub = (params.get('sub') || params.get('topic') || 'english').replace(/^\/+|\/+$/g,'');
+const quizSet = params.get('set') || '';
+const progressKey = 'q_data_' + quizSub + quizSet;
+let questions=[], puzzleLibrary={}, currentIdx=0, userAnswers=[], markedForReview=[], questionTimers=[];
+let timeLeft=25*60, currentLang=/bpsc|bssc|bihar_si|revolt|panchayati/i.test(quizSub)?'qh':'qe';
+let rules=null, rulesSource='', examStarted=false, submitted=false, timerHandle=null;
+function storeGet(key){try{return localStorage.getItem(key);}catch(e){return null;}}
+function storeSet(key,value){try{localStorage.setItem(key,value);}catch(e){}}
+function storeRemove(key){try{localStorage.removeItem(key);}catch(e){}}
+function amount(v,positive){let n;if(typeof v==='number')n=v;else if(v && typeof v==='object' && Number.isInteger(v.numerator) && Number.isInteger(v.denominator) && v.denominator>0)n=v.numerator/v.denominator;else throw Error('Invalid marks');if(!Number.isFinite(n)||n<0||n>100||(positive && n===0))throw Error('Invalid marks');return n;}
+function validateProfile(id,p){
+ if(!id||id.length>80||!p||typeof p!=='object'||typeof p.label!=='string'||!p.label.trim()||p.label.length>120||typeof p.explicit_skip!=='boolean'||typeof p.provisional!=='boolean'||!Number.isInteger(p.full_minutes)||p.full_minutes<1||p.full_minutes>360||!Number.isInteger(p.sectional_minutes)||p.sectional_minutes<1||p.sectional_minutes>360)throw Error('Invalid profile');
+ const index=p.skip_index==null?4:p.skip_index, en=p.skip_label_en==null?'Not Attempted':p.skip_label_en, hi=p.skip_label_hi==null?'प्रयास नहीं किया गया':p.skip_label_hi;
+ if(!Number.isInteger(index)||index<1||index>25||typeof en!=='string'||!en.trim()||en.length>120||typeof hi!=='string'||!hi.trim()||hi.length>120)throw Error('Invalid skip option');
+ return {id:id,label:p.label,correct:amount(p.correct,true),wrong_penalty:amount(p.wrong_penalty,false),blank_penalty:amount(p.blank_penalty,false),explicit_skip:p.explicit_skip,provisional:p.provisional,full_minutes:p.full_minutes,sectional_minutes:p.sectional_minutes,skip_index:index,skip_label_en:en,skip_label_hi:hi,legacy:p.legacy===true};
+}
+function validateConfig(raw){
+ if(!raw||raw.schema_version!==1||typeof raw.revision!=='string'||!raw.revision.trim()||raw.revision.length>80||!raw.profiles||typeof raw.profiles!=='object'||Array.isArray(raw.profiles)||!raw.routes||typeof raw.routes!=='object'||Array.isArray(raw.routes)||!Array.isArray(raw.full_paths))throw Error('Invalid configuration');
+ const profiles={};for(const [id,p] of Object.entries(raw.profiles))profiles[id]=validateProfile(id,p);
+ if(!Object.keys(profiles).length||Object.keys(profiles).length>100)throw Error('Invalid profiles');
+ const routes={};for(const [path,id] of Object.entries(raw.routes)){if(!validPrefix(path)||typeof id!=='string'||!profiles[id])throw Error('Invalid route');routes[path]=id;}
+ if(!Object.keys(routes).length||Object.keys(routes).length>200||raw.full_paths.length>200||raw.full_paths.some(p=>!validPrefix(p)))throw Error('Invalid paths');
+ return {revision:raw.revision,profiles:profiles,routes:routes,full_paths:raw.full_paths.slice()};
+}
+function validPrefix(p){return typeof p==='string'&&p.startsWith('sectional_mock/')&&p.endsWith('/')&&p===p.toLowerCase()&&!p.includes('..');}
+function resolveProfile(config,path){const p=path.toLowerCase().replace(/^\/+/, '')+'/';let best='';for(const prefix of Object.keys(config.routes))if(p.startsWith(prefix)&&prefix.length>best.length)best=prefix;return best?config.profiles[config.routes[best]]:null;}
+function fullMock(config,path){const p=path.toLowerCase()+'/';return config.full_paths.some(prefix=>p.startsWith(prefix));}
+async function fetchWithTimeout(url,ms){const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),ms);try{return await fetch(url,{cache:'no-store',signal:controller.signal});}finally{clearTimeout(timer);}}
+async function loadRules(){
+ try{const res=await fetchWithTimeout(RULES_URL+'?v='+Date.now(),5000);if(!res.ok)throw Error('HTTP '+res.status);const text=await res.text();if(text.length>200000)throw Error('Too large');const config=validateConfig(JSON.parse(text));storeSet(RULES_CACHE,text);return {config:config,source:'Online • '+config.revision};}catch(e){}
+ try{const text=storeGet(RULES_CACHE);if(text){const config=validateConfig(JSON.parse(text));return {config:config,source:'Cached • '+config.revision+' (may be outdated)'};}}catch(e){}
+ const config=validateConfig(BUNDLED_CONFIG);return {config:config,source:'Built-in rules (offline / config unavailable)'};
+}
+function skipLabel(text,r){const s=String(text||'').trim().toLowerCase();return s===r.skip_label_en.toLowerCase()||s===r.skip_label_hi.toLowerCase()||s.includes('not attempt')||s.includes('unattempt')||s.includes('उत्तर नहीं')||s.includes('प्रयास नहीं');}
+function baseOptions(q,lang){let values=lang==='qh'?(q.oh||q.oe||q.o||q.options):(q.oe||q.oh||q.o||q.options);return Array.isArray(values)?values.map(x=>String(x).split('|')[0].trim()):[];}
+function optionList(q,lang){const arr=baseOptions(q,lang);if(rules.explicit_skip&&arr.length===rules.skip_index)arr.push(lang==='qh'?rules.skip_label_hi:rules.skip_label_en);else if(!rules.explicit_skip&&!rules.legacy&&arr.length>1&&q.a<arr.length-1&&skipLabel(arr[arr.length-1],rules))arr.pop();return arr;}
+function validQuestions(qs,r){return qs.every(q=>{if(!q||!Number.isInteger(q.a)||q.a<0)return false;return ['qe','qh'].every(lang=>{const a=baseOptions(q,lang);if(!a.length||q.a>=a.length)return false;if(!r.explicit_skip)return true;return q.a<r.skip_index&&(a.length===r.skip_index||(a.length===r.skip_index+1&&skipLabel(a[r.skip_index],r)));});});}
+function isExplicitSkip(value){return rules.explicit_skip&&value===rules.skip_index;}
+function safeRich(input){const tpl=document.createElement('template');tpl.innerHTML=String(input==null?'':input).replace(/\\n/g,'<br>');const allowed=new Set(['B','STRONG','I','EM','U','BR','SUB','SUP','P','DIV','SPAN','UL','OL','LI','TABLE','TBODY','THEAD','TR','TD','TH']);function clean(node){for(const child of Array.from(node.childNodes)){if(child.nodeType!==1)continue;if(['SCRIPT','STYLE','IFRAME','OBJECT','EMBED'].includes(child.tagName)){child.remove();continue;}clean(child);if(!allowed.has(child.tagName)){child.replaceWith(...Array.from(child.childNodes));continue;}for(const attr of Array.from(child.attributes))child.removeAttribute(attr.name);}}clean(tpl.content);return tpl.innerHTML;}
+function escapeText(text){const d=document.createElement('div');d.textContent=String(text==null?'':text);return d.innerHTML;}
+function renderMath(el){if(typeof renderMathInElement==='function'&&el)renderMathInElement(el,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});}
+function formatQuestionStructure(text,statements){
+ text=String(text||'No Question Text Found');let rows=Array.isArray(statements)?statements.slice():[];
+ const newline=String.fromCharCode(10), literalNewline=String.fromCharCode(92)+'n'; if(!rows.length&&(text.includes(newline)||text.includes(literalNewline))){const lines=text.split(literalNewline).join(newline).split(newline);text=lines.shift();rows=lines.map(v=>v.trim()).filter(Boolean);}
+ let html='<div class="question-text">'+safeRich(text)+'</div>';
+ if(rows.length)html+='<div class="bpsc-statements-box">'+rows.map((v,i)=>'<div class="bpsc-statement-row">'+(!/^([1-9]\.|[a-z]\)|\([a-z]\))/i.test(String(v).trim())?(i+1)+'. ':'')+safeRich(v)+'</div>').join('')+'</div>';return html;
+}
+function getSaved(){try{const d=JSON.parse(storeGet(progressKey));return d&&typeof d==='object'?d:null;}catch(e){return null;}}
+function saveProgress(){if(!examStarted||submitted)return;storeSet(progressKey,JSON.stringify({a:userAnswers,r:markedForReview,t:timeLeft,timers:questionTimers,ruleSnapshot:rules,ruleSource:rulesSource}));}
+function loadSaved(saved){userAnswers=Array.isArray(saved.a)?saved.a:[];markedForReview=Array.isArray(saved.r)?saved.r:[];questionTimers=Array.isArray(saved.timers)?saved.timers:[];timeLeft=Number.isFinite(saved.t)&&saved.t>=0?Math.floor(saved.t):timeLeft;}
+function legacyRule(){let correct=1,wrong=.25;if(quizSub.includes('bssc')){correct=4;wrong=1;}else if(quizSub.includes('bpsc')){wrong=.33;}return validateProfile('legacy',{label:'Previous website practice rules',correct:correct,wrong_penalty:wrong,blank_penalty:0,explicit_skip:false,provisional:true,full_minutes:25,sectional_minutes:25,legacy:true});}
+async function loadQuiz(){
+ if(!/^[a-zA-Z0-9_\/-]+$/.test(quizSub)||quizSub.includes('..')||!/^[a-zA-Z0-9_-]*$/.test(quizSet)){showLoadError('Invalid mock path.');return;}
+ const ruleLoad=loadRules(),path=quizSet?quizSub+'/'+quizSet+'.json':quizSub+'.json';const urls=[BASE_RAW+path,BASE_CDN+path];if(!quizSet)urls.push(BASE_RAW+quizSub+'/set1.json');let data=null;
+ for(const url of urls){try{const res=await fetchWithTimeout(url+'?v='+Date.now(),6000);if(res.ok){data=await res.json();break;}}catch(e){}}
+ const loaded=await ruleLoad;if(!data){showLoadError('Load failed. Please check dataset path in content_base.');return;}
+ questions=Array.isArray(data)?data:data.questions;if(!Array.isArray(questions)||!questions.length){showLoadError('No questions found.');return;}
+ if(Array.isArray(data.puzzle_library))data.puzzle_library.forEach(p=>{if(p&&p.p_id)puzzleLibrary[p.p_id]=p;});
+ let selected=resolveProfile(loaded.config,quizSub);if(!selected&&quizSub.startsWith('sectional_mock/')){showLoadError('Marking profile not configured for this mock. Please update mock_exam_rules.json.');return;}
+ if(!selected){selected=legacyRule();rulesSource='Previous website practice rules (unconfigured path)';}else rulesSource=loaded.source;
+ rules=selected;timeLeft=(fullMock(loaded.config,quizSub)?rules.full_minutes:rules.sectional_minutes)*60;
+ const saved=getSaved();if(saved){let previous=null;try{if(saved.ruleSnapshot)previous=validateProfile(saved.ruleSnapshot.id,saved.ruleSnapshot);}catch(e){}
+  if(previous){rules=previous;rulesSource=(saved.ruleSource||'Saved rules')+' • resumed';loadSaved(saved);}
+  else {const restart=confirm('This older attempt has no saved marking profile. OK = restart with current rules; Cancel = resume with previous website rules and remaining time.');if(restart){storeRemove(progressKey);}else{rules=legacyRule();rulesSource='Previous website rules • resumed';loadSaved(saved);}}
+ }
+ if(!validQuestions(questions,rules)){showLoadError('Question options or answer keys do not match the configured marking profile. Please correct the content or rules.');return;}
+ userAnswers=userAnswers.map((v,i)=>Number.isInteger(v)&&v>=0&&i<questions.length&&v<optionList(questions[i],currentLang).length?v:null);
+ for(let i=0;i<questions.length;i++)if(!Number.isFinite(questionTimers[i]))questionTimers[i]=0;
+ currentIdx=0;examStarted=true;initPalette();showQuestion();updateTimerDisplay();saveProgress();startTimer();
+}
+function showLoadError(text){document.getElementById('question-render-wrapper').innerHTML='<div class="question-text">'+escapeText(text)+'</div>';document.getElementById('options-container').innerHTML='';}
+function showQuestion(){if(!examStarted||!questions[currentIdx])return;const q=questions[currentIdx],para=document.getElementById('para-container');let text=q[currentLang]||q.qe||q.q||q.question||'',statements=currentLang==='qh'?q.sh:q.se;
+ let puzzle=q.p_id&&puzzleLibrary[q.p_id]?(currentLang==='qh'?puzzleLibrary[q.p_id].ph:puzzleLibrary[q.p_id].pe):'';
+ if(puzzle){para.innerHTML=safeRich(puzzle);para.style.display='block';}else if(text.includes('<br/><br/>')){const pts=text.split('<br/><br/>');text=pts.shift();para.innerHTML=safeRich(pts.join('<br/><br/>'));para.style.display='block';}else{para.style.display='none';}
+ document.getElementById('question-render-wrapper').innerHTML=formatQuestionStructure(text,statements);const holder=document.getElementById('options-container');holder.innerHTML='';optionList(q,currentLang).forEach((opt,i)=>{const btn=document.createElement('button');btn.className='option-btn'+(userAnswers[currentIdx]===i?' selected':'');let display=opt;if(!display.startsWith('$')&&(display.includes('\\')||display.includes('^')||display.includes('{')))display='$'+display+'$';btn.innerHTML=safeRich(display);btn.onclick=()=>{userAnswers[currentIdx]=i;saveProgress();showQuestion();};holder.appendChild(btn);});
+ document.getElementById('scroll-target').scrollTop=0;updatePaletteUI();setTimeout(()=>renderMath(document.getElementById('scroll-target')),50);
+}
+function toggleLanguage(){currentLang=currentLang==='qe'?'qh':'qe';showQuestion();}
+function toggleMobilePalette(){document.querySelector('.palette-sidebar').classList.toggle('mobile-open');}
+function initPalette(){const box=document.getElementById('palette-box');box.innerHTML='';questions.forEach((_,i)=>{const item=document.createElement('button');item.className='p-item';item.id='p-item-'+i;item.textContent=i+1;item.onclick=()=>{currentIdx=i;showQuestion();if(window.innerWidth<=900)document.querySelector('.palette-sidebar').classList.remove('mobile-open');};box.appendChild(item);});updatePaletteUI();}
+function updatePaletteUI(){for(let i=0;i<questions.length;i++){const el=document.getElementById('p-item-'+i);if(!el)continue;el.className='p-item';if(i===currentIdx)el.classList.add('p-current');if(markedForReview.includes(i))el.classList.add('p-review');else if(isExplicitSkip(userAnswers[i]))el.classList.add('p-skipped');else if(Number.isInteger(userAnswers[i]))el.classList.add('p-answered');}}
+function updateTimerDisplay(){const m=Math.floor(timeLeft/60),s=timeLeft%60;document.getElementById('timer').textContent=m+':'+String(s).padStart(2,'0');}
+function startTimer(){clearInterval(timerHandle);if(timeLeft<=0){endQuiz(true);return;}timerHandle=setInterval(()=>{if(!examStarted||submitted)return;questionTimers[currentIdx]=(questionTimers[currentIdx]||0)+1;timeLeft=Math.max(0,timeLeft-1);updateTimerDisplay();if(timeLeft%5===0)saveProgress();if(timeLeft===0)endQuiz(true);},1000);}
+function handleNext(){if(!examStarted||submitted)return;if(currentIdx<questions.length-1){currentIdx++;showQuestion();}else endQuiz();}
+function prevQuestion(){if(examStarted&&currentIdx>0){currentIdx--;showQuestion();}}
+function clearDataAndReload(){storeRemove(progressKey);location.reload();}
+function exitTest(){if(confirm('Exit exam? Progress will be lost.')){storeRemove(progressKey);window.location.href='/';}}
+function isMathSubject(){return /aptitude|math|science|physics|chemistry|reasoning/.test(quizSub.toLowerCase());}
+function topicFor(q){
+ const t=((q.qe||'')+' '+(q.qh||'')+' '+(q.q||'')).toLowerCase();
+ if(/carbon|alcohol|acid|alkane|ester|compound|polymer|reaction|chemistry|यौगिक|अम्ल|क्षार|रसायन|अभिक्रिया/.test(t))return /carbon|alcohol|alkane|ether|ester|functional|organic|बेंजीन|अल्कोहल/.test(t)?'Organic Chemistry (कार्बनिक रसायन)':'Chemistry (रसायन विज्ञान)';
+ if(/cell|vitamin|disease|digestive|circulatory|blood|plant|botany|biology|कोशिका|विटामिन|रोग|हार्मोन|जीव विज्ञान/.test(t))return 'Biology (जीव विज्ञान)';
+ if(/light|lens|mirror|electricity|magnet|force|motion|physics|प्रकाश|दर्पण|विद्युत|चुंबक|बल|भौतिकी/.test(t))return 'Physics (भौतिकी)';
+ if(/gandhi|revolt|1857|mughal|akbar|ashoka|british|congress|history|इतिहास|आंदोलन|अकबर|अंग्रेज|सल्तनत/.test(t))return 'History (इतिहास)';
+ if(/article|parliament|constitution|president|rights|polity|अनुच्छेद|संविधान|संसद|राष्ट्रपति|अधिकार/.test(t))return 'Polity (राजव्यवस्था)';
+ if(/river|mountain|soil|map|climate|geography|नदी|पर्वत|मिट्टी|जलवायु|भूगोल/.test(t))return 'Geography (भूगोल)';
+ return quizSub.split('/').pop().replace(/%20|_/g,' ').toUpperCase();
+}
+function wikiPanel(i){return '<div class="wiki-inline-panel"><div class="notice" style="font-weight:bold;margin-bottom:8px">Got a short-trick or better logic? Share with the community!</div><div style="display:flex;gap:8px"><input id="wiki-input-'+i+'" placeholder="Type short shortcut, logic or name here..." style="flex:1;min-width:0;padding:6px"><button id="wiki-btn-'+i+'" onclick="submitInlineWikiContribution('+i+')">Submit</button></div><div id="wiki-status-'+i+'" class="notice"></div></div>';}
+async function submitInlineWikiContribution(i){const input=document.getElementById('wiki-input-'+i),btn=document.getElementById('wiki-btn-'+i),status=document.getElementById('wiki-status-'+i);if(!input||!input.value.trim()){alert('Please enter your shortcut trick first!');return;}btn.disabled=true;const body=new URLSearchParams({type:'wiki',fileSrc:quizSub+'/'+quizSet,question:String(questions[i].qe||questions[i].q||questions[i].qh||'').substring(0,60),trick:input.value.trim(),userId:'Aspirant_'+i});try{await fetch('https://script.google.com/macros/s/AKfycbztbqpHH7H8LulJ36AsDBhSYmBVfmH-ONb6exJKCELIbqCbb6iptv43PrgO-y6-Jo8ULg/exec',{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body});status.textContent='Sent. Delivery could not be verified.';input.disabled=true;}catch(e){status.textContent='Could not send. Please try again.';btn.disabled=false;}}
+function endQuiz(auto){if(!examStarted||submitted)return;if(auto!==true){let blanks=questions.reduce((n,_,i)=>n+(!Number.isInteger(userAnswers[i])?1:0),0);if(!confirm('Submit final mock? Blank questions: '+blanks+'.'))return;}submitted=true;examStarted=false;clearInterval(timerHandle);if(document.exitFullscreen&&document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ let correct=0,wrong=0,explicit=0,blank=0,topics={},report='<h2>Review Answers</h2>';
+ questions.forEach((q,i)=>{const v=userAnswers[i],isBlank=!Number.isInteger(v),isSkip=!isBlank&&isExplicitSkip(v),isCorrect=!isBlank&&!isSkip&&v===q.a;const cat=topicFor(q);if(!topics[cat])topics[cat]={correct:0,total:0};if(isBlank)blank++;else if(isSkip)explicit++;else{topics[cat].total++;if(isCorrect){correct++;topics[cat].correct++;}else wrong++;}
+ const opts=optionList(q,currentLang),picked=isBlank?'Blank':isSkip?String.fromCharCode(65+rules.skip_index)+' — '+(opts[v]||'Skipped'):(opts[v]||'Unavailable');const text=q[currentLang]||q.qe||q.q||q.question||'',statements=currentLang==='qh'?q.sh:q.se;const explanation=currentLang==='qh'?(q.eh||q.e||q.explanation||q.ee):(q.ee||q.e||q.explanation||q.eh);
+ report+='<div class="answer-item"><div class="notice">'+escapeText(cat)+'</div><b>Q'+(i+1)+'.</b> '+formatQuestionStructure(text,statements)+'<div style="color:'+(isCorrect?'green':isBlank||isSkip?'#64748b':'red')+';font-weight:700">Your Answer: '+safeRich(picked)+(isCorrect&&questionTimers[i]>0&&questionTimers[i]<=7?' <span class="badge" style="background:#ffeacc;color:#e67e22">Fluke / तुक्का Detected</span>':'')+'</div><div style="color:green;font-weight:700">Correct Answer: '+safeRich(opts[q.a]||'Unavailable')+'</div><span class="badge">Your Time: '+(questionTimers[i]||0)+'s</span><span class="badge" style="background:#f0fdf4;color:#16a34a">Topper Time: '+(isMathSubject()?45:25)+'s</span><div class="exp-text"><b>Explanation / व्याख्या:</b> '+safeRich(explanation||'N/A')+wikiPanel(i)+'</div></div>';});
+ const score=correct*rules.correct-wrong*rules.wrong_penalty-blank*rules.blank_penalty;const put=(id,v)=>document.getElementById(id).textContent=String(v);put('stat-total',questions.length);put('stat-attempted',correct+wrong);put('stat-correct',correct);put('stat-wrong',wrong);put('stat-blank',blank);put('stat-blank-penalty',(blank*rules.blank_penalty).toFixed(2));put('res-score',score.toFixed(2));if(rules.explicit_skip){document.getElementById('skip-row').style.display='flex';put('skip-label',String.fromCharCode(65+rules.skip_index)+' selected (no penalty):');put('stat-explicit-skip',explicit);}put('rule-source',rules.label+' • '+rulesSource+(rules.provisional?' • Reference only; verify official notice.':''));
+ const strong=[],weak=[];Object.keys(topics).forEach(k=>{if(!topics[k].total)return;(topics[k].correct/topics[k].total>=.7?strong:weak).push(k);});put('strong-topics-box','Strong Areas: '+(strong.join(', ')||'None detected yet.'));put('weak-topics-box','Weak Areas: '+(weak.join(', ')||'None detected.'));document.getElementById('detailed-reports').innerHTML=report;document.getElementById('exam-ui').style.display='none';document.getElementById('result-screen').style.display='block';storeRemove(progressKey);setTimeout(()=>renderMath(document.getElementById('result-screen')),50);
+}
+window.onload=function(){document.getElementById('sub-info').textContent='MockTester '+quizSub.toUpperCase().replace(/_/g,' ')+(quizSet?' - '+quizSet.toUpperCase():'');if(window.innerWidth<=900)document.getElementById('mobile-palette-toggle').style.display='inline-block';loadQuiz();document.body.addEventListener('click',()=>{const el=document.documentElement;if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});},{once:true});document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')handleNext();if(e.key==='ArrowLeft')prevQuestion();});};
+</script>
+</body>
+</html>
