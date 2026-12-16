@@ -9,6 +9,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../models/question_model.dart';
 import '../widgets/latex_text.dart';
 import '../widgets/cbt_widgets.dart';
+import '../widgets/mock_instructions_screen.dart';
 import '../services/user_stats_service.dart';
 import '../services/cbt_progress_service.dart';
 import '../services/mock_rules_service.dart';
@@ -49,6 +50,8 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
 
   bool _isHindi = false;
   bool _preparingRules = true;
+  bool _instructionsAccepted = false;
+  bool _resumingAttempt = false;
   late MockExamRules _rules;
   String? _sharedProfile;
   String _rulesSource = 'Built-in rules';
@@ -63,7 +66,12 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
       q.getOptions(_isHindi), hindi: _isHindi, answerIndex: q.answerIndex);
 
   Future<void> _prepareRules() async {
-    final saved = await CbtProgressService.getTestStatus(_testKey);
+    var savedKey = _testKey;
+    var saved = await CbtProgressService.getTestStatus(savedKey);
+    if (saved == null && widget.mockId != null) {
+      savedKey = widget.testTitle;
+      saved = await CbtProgressService.getTestStatus(savedKey);
+    }
     if (!mounted) return;
     if (MockExamRules.isShared(widget.subFolder)) {
       final savedProfile = saved?['scoringProfile'];
@@ -116,7 +124,8 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
           ));
         if (!mounted) return;
         if (restart == true) {
-          await CbtProgressService.clearProgress(_testKey);
+          await CbtProgressService.clearProgress(savedKey);
+          saved = null;
           if (!mounted) return;
         } else {
           _rules = builtIn;
@@ -142,9 +151,9 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
     }
     _totalTimeSeconds = (isFull ? _rules.fullMinutes : _rules.sectionalMinutes) * 60;
     _timeLeft.value = _totalTimeSeconds;
-    setState(() => _preparingRules = false);
-    await _loadSavedProgressAndStart();
-    if (mounted) await _saveCurrentProgressImmediate();
+    _resumingAttempt = saved?['status'] == 'IN_PROGRESS';
+    await _loadSavedProgress(saved);
+    if (mounted) setState(() => _preparingRules = false);
   }
 
   final Map<int, int> _userAnswers = {};
@@ -181,16 +190,7 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
   // LOAD SAVED PROGRESS
   // ============================================================
 
-  Future<void> _loadSavedProgressAndStart() async {
-    Map<String, dynamic>? saved =
-        await CbtProgressService.getTestStatus(_testKey);
-
-    if (saved == null && widget.mockId != null) {
-      saved = await CbtProgressService.getTestStatus(
-        widget.testTitle,
-      );
-    }
-
+  Future<void> _loadSavedProgress(Map<String, dynamic>? saved) async {
     if (saved != null && saved['status'] == 'IN_PROGRESS') {
       final progressData = saved;
 
@@ -240,8 +240,13 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
 
     // Resume hue sawal par bookmark ka nishan taja kar lo
     _checkBookmarkStatus();
+  }
 
+  void _startExam() {
+    if (_instructionsAccepted || _preparingRules) return;
+    setState(() => _instructionsAccepted = true);
     _startTimers();
+    _saveCurrentProgressImmediate();
   }
 
   // ============================================================
@@ -1147,6 +1152,17 @@ class _SectionalCbtScreenState extends State<SectionalCbtScreen> {
   Widget build(BuildContext context) {
     if (_preparingRules) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    }
+    if (!_instructionsAccepted) {
+      return MockInstructionsScreen(
+        testTitle: widget.testTitle,
+        questionCount: widget.questions.length,
+        remainingSeconds: _totalTimeSeconds,
+        rules: _rules,
+        rulesSource: _rulesSource,
+        isResuming: _resumingAttempt,
+        onStart: _startExam,
+      );
     }
     if (_isExamSubmitted) {
       return _buildResultReportScreen();
