@@ -11,7 +11,7 @@
 :root{--primary:#2575fc;--wrong:#ff4757;--correct:#2ed573;--review:#8e44ad;--warning:#e67e22;--text-main:#1e293b;--border-color:#e2e8f0}
 #header-wrapper,.sidebar-wrapper,.footer-wrapper,#header,.nav-menu,.mobile-nav,.tabs-outer,.ignis-para{display:none!important;opacity:0!important;visibility:hidden!important}
 body,html{margin:0;padding:0;width:100%;height:100%;font-family:'Segoe UI',sans-serif;background:#fff;color:var(--text-main)}
-.exam-overlay{position:fixed;inset:0;background:#fff;z-index:2147483647;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box}
+.exam-overlay{position:fixed;inset:0;background:#fff;z-index:2147483645;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box}
 .brand-header-strip{height:35px;background:#1e293b;color:#fff;display:flex;align-items:center;padding:0 20px;font-weight:800;font-size:13px;letter-spacing:1.2px;flex-shrink:0}
 .workspace-wrapper{display:flex;flex:1;min-height:0;width:100%}.quiz-section{flex:3;display:flex;flex-direction:column;border-right:1px solid #e2e8f0;min-width:0;min-height:0}.top-bar{height:50px;padding:0 20px;background:#f8fafc;border-bottom:2px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-shrink:0}.content-area{flex:1;padding:20px 40px;overflow-y:auto;box-sizing:border-box;-webkit-overflow-scrolling:touch}
 .palette-sidebar{flex:1;min-width:300px;max-width:350px;background:#fff;padding:20px;display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden}.palette-sidebar h3{font-size:13px;color:#475569;font-weight:800;margin:0}.palette-mobile-header{display:none}.palette-scroll-content{flex:1;overflow-y:auto;padding-bottom:10px}.palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:15px}.p-item{height:36px;border:1px solid #e2e8f0;border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:700;cursor:pointer;background:#fff;font-size:13px}.p-current{border:2px solid var(--primary);color:var(--primary);background:#f0f7ff}.p-answered{background:var(--correct)!important;color:white!important;border:none}.p-skipped{background:var(--warning)!important;color:white!important;border:none}.p-review{background:var(--review)!important;color:white!important;border:none}
@@ -19,9 +19,15 @@ body,html{margin:0;padding:0;width:100%;height:100%;font-family:'Segoe UI',sans-
 .bottom-nav{height:60px;padding:0 20px;border-top:1px solid #e2e8f0;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:5px;flex-shrink:0}.btn{padding:10px 18px;border-radius:6px;border:none;cursor:pointer;font-weight:700;font-size:13px}.btn-next{background:var(--primary);color:white}.btn-prev{background:#cbd5e1;color:#1e293b}.btn-submit{background:var(--correct);color:white;width:100%;padding:12px;border-radius:8px;font-size:15px}.btn:disabled{opacity:.5;cursor:not-allowed}
 #result-screen{display:none;position:fixed;inset:0;background:#fff;z-index:2147483647;padding:25px;text-align:center;box-sizing:border-box;overflow-y:auto}.result-layout-grid{display:grid;grid-template-columns:1fr;gap:20px;max-width:900px;margin:0 auto;text-align:left}.score-card{border:1px solid #e2e8f0;border-radius:12px;padding:20px;background:#f8fafc;box-sizing:border-box}.score-row{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:15px}.score-val{font-weight:800}.report-box{max-width:900px;margin:30px auto;text-align:left}.answer-item{background:#fff;border:1px solid #e2e8f0;padding:20px;border-radius:12px;margin-bottom:15px}.exp-text{background:#f1f5f9;padding:14px;border-radius:8px;margin-top:10px;font-size:14px;line-height:1.5}.badge{display:inline-block;padding:3px 8px;font-size:11px;font-weight:700;border-radius:4px;margin-left:5px;background:#e0f2fe;color:var(--primary)}.wiki-inline-panel{margin-top:14px;padding:12px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px}.notice{font-size:12px;color:#475569;line-height:1.45}
 @media(max-width:900px){.workspace-wrapper{flex-direction:column}.quiz-section{flex:1;border:0}.content-area{padding:15px 15px 85px}.top-bar{height:44px;padding:0 10px}.question-text{font-size:16.5px}.bottom-nav{height:60px;padding:0 10px}.bottom-nav .btn{padding:10px 7px;font-size:12px;flex:1}.result-layout-grid{grid-template-columns:1fr}.palette-sidebar{position:fixed;top:0;right:-100%;width:85vw;max-width:320px;height:100vh;z-index:2147483647;padding:0 15px 20px;box-shadow:-8px 0 30px rgba(15,23,42,.15);transition:right .3s}.palette-sidebar.mobile-open{right:0}.palette-mobile-header{display:flex;justify-content:space-between;align-items:center;height:50px;border-bottom:1px solid #f1f5f9;margin-bottom:15px}.palette-grid{grid-template-columns:repeat(4,1fr)}.p-item{height:40px}.palette-sidebar .btn-submit{display:none}}
+.instruction-overlay{position:fixed;inset:0;z-index:2147483646;background:rgba(15,23,42,.72);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box}.instruction-overlay[hidden]{display:none}.instruction-dialog{width:100%;max-width:620px;max-height:90vh;overflow:auto;background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(0,0,0,.3);text-align:left;color:#1e293b}.instruction-head{padding:20px 24px;background:#173b80;color:#fff}.instruction-head h2{margin:4px 0;font-size:22px}.instruction-body{padding:20px 24px}.instruction-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.instruction-stat{background:#f1f5f9;border-radius:8px;padding:10px;font-size:14px}.instruction-stat b{display:block;font-size:16px;margin-top:4px}.instruction-list{padding-left:20px;line-height:1.6;font-size:14px}.instruction-warning{background:#fff7e6;color:#854d0e;padding:10px;border-radius:8px;font-size:13px;line-height:1.5}.instruction-footer{padding:0 24px 24px;text-align:right}.instruction-footer button{padding:12px 22px}@media(max-width:480px){.instruction-head,.instruction-body{padding:16px}.instruction-footer{padding:0 16px 16px}.instruction-grid{gap:6px}}
 </style>
 </head>
 <body>
+<div id="instruction-overlay" class="instruction-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="instruction-title">
+ <div class="instruction-dialog"><div class="instruction-head"><div>MOCKTESTER.ONLINE</div><h2 id="instruction-title">Test Instructions</h2><div id="instruction-profile"></div></div>
+ <div class="instruction-body"><div class="instruction-grid"><div class="instruction-stat">Questions<b id="instruction-count"></b></div><div class="instruction-stat">Time available<b id="instruction-time"></b></div><div class="instruction-stat">Correct answer<b id="instruction-correct"></b></div><div class="instruction-stat">Wrong answer<b id="instruction-wrong"></b></div></div>
+ <ul class="instruction-list"><li id="instruction-blank"></li><li id="instruction-skip"></li><li>Use the question palette to navigate. Select an option and use Save &amp; Next to continue.</li><li>The test submits automatically when time runs out. You may submit earlier using Submit Test.</li></ul><div class="instruction-warning" id="instruction-source"></div></div><div class="instruction-footer"><button class="btn btn-next" id="instruction-start" onclick="beginExam()">Start Test</button></div></div>
+</div>
 <div class="exam-overlay" id="exam-ui">
  <div class="brand-header-strip">MOCKTESTER.ONLINE</div>
  <div class="workspace-wrapper">
@@ -262,7 +268,7 @@ const quizSet = params.get('set') || '';
 const progressKey = 'q_data_' + quizSub + quizSet;
 let questions=[], puzzleLibrary={}, currentIdx=0, userAnswers=[], markedForReview=[], questionTimers=[];
 let timeLeft=25*60, currentLang=/bpsc|bssc|bihar_si|revolt|panchayati/i.test(quizSub)?'qh':'qe';
-let rules=null, rulesSource='', examStarted=false, submitted=false, timerHandle=null;
+let rules=null, rulesSource='', examStarted=false, submitted=false, timerHandle=null, readyToStart=false, resumedAttempt=false;
 function storeGet(key){try{return localStorage.getItem(key);}catch(e){return null;}}
 function storeSet(key,value){try{localStorage.setItem(key,value);}catch(e){}}
 function storeRemove(key){try{localStorage.removeItem(key);}catch(e){}}
@@ -335,15 +341,28 @@ async function loadQuiz(){
  if(!selected){selected=legacyRule();rulesSource='Previous website practice rules (unconfigured path)';}else rulesSource=loaded.source;
  rules=selected;timeLeft=(fullMock(loaded.config,quizSub)?rules.full_minutes:rules.sectional_minutes)*60;
  const saved=getSaved();if(saved){let previous=null;try{if(saved.ruleSnapshot)previous=validateProfile(saved.ruleSnapshot.id,saved.ruleSnapshot);}catch(e){}
-  if(previous){rules=previous;rulesSource=(saved.ruleSource||'Saved rules')+' • resumed';loadSaved(saved);}
-  else {const restart=confirm('This older attempt has no saved marking profile. OK = restart with current rules; Cancel = resume with previous website rules and remaining time.');if(restart){storeRemove(progressKey);}else{rules=legacyRule();rulesSource='Previous website rules • resumed';loadSaved(saved);}}
+  if(previous){resumedAttempt=true;rules=previous;rulesSource=(saved.ruleSource||'Saved rules')+' • resumed';loadSaved(saved);}
+  else {const restart=confirm('This older attempt has no saved marking profile. OK = restart with current rules; Cancel = resume with previous website rules and remaining time.');if(restart){storeRemove(progressKey);}else{resumedAttempt=true;rules=legacyRule();rulesSource='Previous website rules • resumed';loadSaved(saved);}}
  }
  const badIndex=questions.findIndex(q=>questionError(q,rules));
  if(badIndex!==-1){showLoadError('Question '+(badIndex+1)+' cannot be loaded safely: '+questionError(questions[badIndex],rules)+'. Please check the question and marking profile.');return;}
  userAnswers=userAnswers.map((v,i)=>Number.isInteger(v)&&v>=0&&i<questions.length&&v<optionList(questions[i],currentLang).length?v:null);
  for(let i=0;i<questions.length;i++)if(!Number.isFinite(questionTimers[i]))questionTimers[i]=0;
- currentIdx=0;examStarted=true;initPalette();showQuestion();updateTimerDisplay();saveProgress();startTimer();
+ currentIdx=0;updateTimerDisplay();showInstructions();
 }
+function formatMarks(n){if(Math.abs(n-1/3)<1e-9)return '1/3';if(Math.abs(n-2/3)<1e-9)return '2/3';return String(n);}
+function showInstructions(){
+ const put=(id,value)=>document.getElementById(id).textContent=value;
+ const minutes=Math.floor(timeLeft/60),seconds=timeLeft%60;
+ put('instruction-profile',rules.label+(resumedAttempt?' • Resuming saved attempt':''));
+ put('instruction-count',String(questions.length));put('instruction-time',minutes+' min '+String(seconds).padStart(2,'0')+' sec'+(resumedAttempt?' remaining':''));
+ put('instruction-correct','+'+formatMarks(rules.correct)+' marks');put('instruction-wrong',rules.wrong_penalty?'-'+formatMarks(rules.wrong_penalty)+' marks':'No negative marking');
+ put('instruction-blank',rules.blank_penalty?'Unanswered / blank: -'+formatMarks(rules.blank_penalty)+' marks per question.':'Unanswered / blank: no penalty.');
+ put('instruction-skip',rules.explicit_skip?'Selecting option '+String.fromCharCode(65+rules.skip_index)+' (skip / not attempted): no penalty.':'No separate skip option applies to this test.');
+ put('instruction-source','Rules: '+rulesSource+(rules.provisional?' • Reference only; verify the official notice.':'')+'. '+(resumedAttempt?'Your saved answers, remaining time and saved marking rules will be used.':'The timer starts when you select Start Test.'));
+ readyToStart=true;document.getElementById('instruction-overlay').hidden=false;document.getElementById('instruction-start').focus();
+}
+function beginExam(){if(!readyToStart||examStarted||submitted)return;readyToStart=false;document.getElementById('instruction-overlay').hidden=true;const el=document.documentElement;if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});examStarted=true;initPalette();showQuestion();saveProgress();startTimer();}
 function showLoadError(text){document.getElementById('question-render-wrapper').innerHTML='<div class="question-text">'+escapeText(text)+'</div>';document.getElementById('options-container').innerHTML='';}
 function showQuestion(){if(!examStarted||!questions[currentIdx])return;const q=questions[currentIdx],para=document.getElementById('para-container');let text=q[currentLang]||q.qe||q.q||q.question||'',statements=currentLang==='qh'?q.sh:q.se;
  let puzzle=q.p_id&&puzzleLibrary[q.p_id]?(currentLang==='qh'?puzzleLibrary[q.p_id].ph:puzzleLibrary[q.p_id].pe):'';
@@ -372,7 +391,7 @@ function endQuiz(auto){if(!examStarted||submitted)return;if(auto!==true){let bla
  const score=correct*rules.correct-wrong*rules.wrong_penalty-blank*rules.blank_penalty;const put=(id,v)=>document.getElementById(id).textContent=String(v);put('stat-total',questions.length);put('stat-attempted',correct+wrong);put('stat-correct',correct);put('stat-wrong',wrong);put('stat-blank',blank);put('stat-blank-penalty',(blank*rules.blank_penalty).toFixed(2));put('res-score',score.toFixed(2));if(rules.explicit_skip){document.getElementById('skip-row').style.display='flex';put('skip-label',String.fromCharCode(65+rules.skip_index)+' selected (no penalty):');put('stat-explicit-skip',explicit);}put('rule-source',rules.label+' • '+rulesSource+(rules.provisional?' • Reference only; verify official notice.':''));
  document.getElementById('detailed-reports').innerHTML=report;document.getElementById('exam-ui').style.display='none';document.getElementById('result-screen').style.display='block';storeRemove(progressKey);setTimeout(()=>renderMath(document.getElementById('result-screen')),50);
 }
-window.onload=function(){document.getElementById('sub-info').textContent='MockTester '+quizSub.toUpperCase().replace(/_/g,' ')+(quizSet?' - '+quizSet.toUpperCase():'');if(window.innerWidth<=900)document.getElementById('mobile-palette-toggle').style.display='inline-block';loadQuiz();document.body.addEventListener('click',()=>{const el=document.documentElement;if(el.requestFullscreen)el.requestFullscreen().catch(()=>{});},{once:true});document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')handleNext();if(e.key==='ArrowLeft')prevQuestion();});};
+window.onload=function(){document.getElementById('sub-info').textContent='MockTester '+quizSub.toUpperCase().replace(/_/g,' ')+(quizSet?' - '+quizSet.toUpperCase():'');if(window.innerWidth<=900)document.getElementById('mobile-palette-toggle').style.display='inline-block';loadQuiz();document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')handleNext();if(e.key==='ArrowLeft')prevQuestion();});};
 </script>
 </body>
 </html>
